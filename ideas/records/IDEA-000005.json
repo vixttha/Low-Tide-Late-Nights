@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000005",
-  "title": "Mature 18+ Adult Themes with Strictly SFW Visuals",
-  "summary": "Target an 18+ mature narrative tone addressing real adult stakes, boundaries, alcohol, and emotional fallout while keeping all visual art strictly SFW (tasteful intimacy and fade-to-black).",
+  "title": "Mature Adult Themes and Tasteful Character Presentation",
+  "summary": "Adult characters, mature grounded themes, character-dependent tasteful fan service, no nudity or explicit sexual content; shared official and community content standards.",
   "kind": "product",
   "origin": {
     "created_by": "human",
@@ -21,21 +21,28 @@
     "content-policy"
   ],
   "benefits": [
-    "Allows realistic adult writing (career burnout, student debt, toxic communication, consent, honest vs deceptive relationships) without explicit NSFW content.",
-    "Keeps the open-source repository safe to host publicly, stream, and accept community contributions."
+    "Supports emotional depth and varied signature styles within the agreed content boundaries."
   ],
   "risks": [
-    "Community mod guidelines and schema validators must explicitly enforce age >= 18 and SFW visual boundaries."
+    "Age metadata alone cannot validate visual content; official distribution needs review and clear creator guidance."
   ],
   "related_ideas": [
     "IDEA-000002",
     "IDEA-000007",
     "IDEA-000011"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000005.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:24:03Z",
-    "reason": "Adopted per owner requirement that the game be 18+ mature without explicit NSFW visuals."
+    "reason": "Adopted per owner requirement that the game be 18+ mature without explicit NSFW visuals. Historical rationale retained; current record scope reconciled against the owner's subsequent design instructions. See pinned predecessor for previous wording."
   }
 }

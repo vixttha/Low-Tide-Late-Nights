@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000015",
-  "title": "GameBridge.cs Autoload & Runtime Mod Asset Loader",
-  "summary": "Provide the sole Godot 4 .NET Autoload singleton bridging LowTide.Core commands/events to GDScript scenes and caching external PNG textures at runtime.",
+  "title": "Presentation Bridge and Runtime Asset Management",
+  "summary": "Single validated Godot-to-core bridge with bounded runtime asset caches and shared wardrobe and expression resolution.",
   "kind": "integration",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,8 +12,9 @@
     "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "GDScript UI and 2D world scripts interact with game state exclusively via GameBridge methods and [Signal] emissions without direct SQLite, JSON, or Ink file access.",
-    "GameBridge loads and caches external PNG assets from content/base/ and mods/ via Image.LoadFromFile(), applying crisp Nearest-neighbor filtering for 48x48-grid pixel-art world sprites/tiles and smooth Linear/mipmapped filtering for detailed modern-anime portraits and phone imagery."
+    "Presentation issues commands and receives validated state/events through the bridge; no direct save or narrative state mutation.",
+    "External compatible assets use validated paths, limits and fallbacks; nearest filtering for pixel world, smooth filtering for anime portraits.",
+    "Support shared and character-specific visual variants, outfit layers and lazy loading; exact asset specifications remain proposed."
   ],
   "testing": {
     "status": "planned"

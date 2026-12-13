@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000020",
-  "title": "Walkable 2D Harbor Street Maps & Player Movement",
-  "summary": "Create top-down 48x48 pixel-art TileMapLayer zones for Harbor Street (Staff House, Boardwalk, Marina Pier, Lighthouse Bar) with PlayerController.gd movement, Y-sorted collisions, and walk-up hangout interactions.",
+  "title": "Walkable Pixel-Art Town and Modular Residences",
+  "summary": "Top-down 48x48 pixel tile world with authored modular interiors, paths, furniture, movement and contextual access.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "World maps use a standardized top-down 48x48 pixel-art tile grid with pixel-aligned camera follow, Y-sorted collisions, and interactive zone/door transitions (exact reference viewport resolution and integer scale factor remain open technical specs for Milestone 3/4 prototyping).",
-    "Approaching an interruptible active housemate displays an interaction prompt that launches the context-appropriate modern-anime portrait hangout scene via SceneRouter.gd and GameBridge.",
-    "Smartphone overlay toggles seamlessly over the 2D pixel-art world without advancing the discrete time slot or losing player position."
+    "Crisp 48x48 tile grid, consistent camera and collisions; exact viewport and sprite frame geometry remain proposals.",
+    "Homes accommodate player and assigned women, support shared/private rooms, furniture and privacy boundaries.",
+    "Travel time and location state remain consistent during movement, transitions and skips.",
+    "Walk-up interaction enters detailed anime presentation; phone navigation does not corrupt player position or time."
   ],
   "testing": {
     "status": "planned"

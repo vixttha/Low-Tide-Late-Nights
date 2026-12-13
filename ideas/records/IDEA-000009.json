@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000009",
-  "title": "Smartphone Photo Stories & Tagged Receipts Feed",
-  "summary": "Extend the smartphone data model with declarative stories.json triggers and a SQLite story_posts table where NPC photo stories, location tags, and tagged housemates emit known_facts when viewed by active housemates.",
+  "title": "Simulated Smartphone OS and Social Applications",
+  "summary": "Extensible in-game phone shell, private and group messages, NPC-to-NPC communications, contextual 3–5 reply choices, photo stories, notifications, planning and optional games with fictional rewards.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -21,21 +21,29 @@
     "modding"
   ],
   "benefits": [
-    "Backs the planned StoriesFeed UI and Polaroid shader with first-class JSON triggers and SQLite persistence.",
-    "Delivers organic 'receipts exist' moments when a housemate posts a photo from a hangout the player claimed not to attend."
+    "Supports asynchronous social tension and independent character communication.",
+    "Shared app platform permits new apps without rebuilding phone mechanics."
   ],
   "risks": [
-    "Adds an extra optional asset/JSON surface per character mod if not kept optional with clean text/filter fallbacks."
+    "Respect information visibility, timing, interruption and accessibility; app scope and reward economy require design."
   ],
   "related_ideas": [
     "IDEA-000001",
     "IDEA-000004",
     "IDEA-000007"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000009.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:56:33Z",
-    "reason": "Owner approved the declarative smartphone photo-stories and tagged-receipts persistence model in the catalog reconciliation plan."
+    "reason": "Owner approved the declarative smartphone photo-stories and tagged-receipts persistence model in the catalog reconciliation plan. Historical rationale retained; current record scope reconciled against subsequent owner instructions. See pinned predecessor for previous wording."
   }
 }

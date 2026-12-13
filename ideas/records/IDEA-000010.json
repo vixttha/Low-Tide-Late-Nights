@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000010",
-  "title": "Gossip Shareability Rules & Dynamic NPC Bond Shifts",
-  "summary": "Classify known_facts into mundane, romantic, and alibi shareability categories, reconcile gossip_trust tiers (70 for overnight fact sharing, 80 for joint alibi notes-comparison), cap propagation at 1 hop per fact per night (max 1 shared fact per pair per night), and update NPC-to-NPC bonds dynamically across the summer.",
+  "title": "Autonomous Relationships, Gossip and Group Dynamics",
+  "summary": "Characters independently form friendships, rivalries and romances; share information according to knowledge, trust, privacy, preferences and context, with bounded propagation and recorded causes.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -21,20 +21,28 @@
     "gossip"
   ],
   "benefits": [
-    "Prevents NPCs from gossiping trivial facts while ensuring alibi contradictions propagate reliably between close roommates.",
-    "Allows two women pursuing the player to grow closer as confidantes or drift into rivalry based on summer events."
+    "Group relationships emerge from independent bonds.",
+    "Information and memories produce meaningful consequences even without player presence."
   ],
   "risks": [
-    "Requires clear naming/schema conventions so community modders know how to mark custom facts as gossip-eligible."
+    "Avoid fixed universal thresholds and instantaneous cascades; preserve provenance and contextual uncertainty."
   ],
   "related_ideas": [
     "IDEA-000002",
     "IDEA-000004"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000010.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:56:33Z",
-    "reason": "Owner approved reconciled 70/80 gossip_trust tiers, fact shareability categories, 1-hop overnight anti-cascade limits, and dynamic NPC bond updates."
+    "reason": "Owner approved reconciled 70/80 gossip_trust tiers, fact shareability categories, 1-hop overnight anti-cascade limits, and dynamic NPC bond updates. Historical rationale retained; current record scope reconciled against subsequent owner instructions. See pinned predecessor for previous wording."
   }
 }

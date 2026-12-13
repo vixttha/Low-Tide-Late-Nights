@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000007",
-  "title": "Smartphone Messaging, Read-Receipt & Stories Engine",
-  "summary": "Trigger and resolve conditional 1-on-1 DMs, house group-chat events, pack-level shared messages, expiring replies with on_ignored penalties, and photo-story receipt facts.",
+  "title": "Contextual Messaging, Read Receipts and Social Stories",
+  "summary": "Independent player/NPC direct and group communications with authored contextual 3–5 reply choices, typing indicators, read states, delivery and stories.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000009"
   ],
   "acceptance_criteria": [
-    "Triggered message events enqueue once when non-repeatable, honor per-character texting_profile traits (response_delay_minutes, typing_speed_wpm, double_texts_when_anxious, leaves_read_receipts_on, punctuation_style), track read_by_player state, and apply reply stat/fact effects.",
-    "Unanswered messages expiring after remaining_slots == 0 evaluate trigger_if_read_and_unanswered and apply on_ignored penalties.",
-    "Supports character-owned DMs, multi-participant house_group_chat threads, pack-level shared events, and declarative stories.json photo-story posts that persist to SQLite and emit known_facts to viewing housemates."
+    "Support player-to-NPC, NPC-to-NPC and group channels including conversations without the player; privacy enforced per participant.",
+    "Select eligible authored replies based on personality, memories, knowledge, situation and dialogue intent; no free typing required.",
+    "Record actual sent text, delivery/read timestamps, source facts and contextual ignored-message consequences during simulated time and skips.",
+    "Stories and tags emit only appropriate visible information; calls and face-to-face communication share validated narrative effects."
   ],
   "testing": {
     "status": "planned"

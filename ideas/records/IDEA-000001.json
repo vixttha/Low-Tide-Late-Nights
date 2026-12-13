@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000001",
-  "title": "90-Day Coastal Staff-House Social Sim",
-  "summary": "Set Low Tide, Late Nights over a finite 90-day summer job in a coastal resort town, blending a live smartphone OS, face-to-face visual-novel hangouts, and 2D walkable maps.",
+  "title": "Living Coastal Summer Simulation",
+  "summary": "A living coastal social simulation with flexible player circumstances, smartphone communication, walkable maps, autonomous households and town life, and an initial 90-day chapter with a meaningful conclusion and conditional continuation.",
   "kind": "product",
   "origin": {
     "created_by": "joint",
@@ -21,11 +21,11 @@
     "slice-of-life"
   ],
   "benefits": [
-    "A hard 90-day summer countdown gives every daily time slot weight and prevents cozy slice-of-life pacing from stalling.",
-    "Combining physical hangout slots with asynchronous late-night texting keeps narrative tension active between work shifts."
+    "Focused and relaxed play share the same world rules.",
+    "Emergent social and daily-life events give the summer identity."
   ],
   "risks": [
-    "Requires careful pacing across 90 days (360 time slots) so mid-summer weeks neither drag nor starve the player of events."
+    "Pacing, starting dates, activity durations and continuation eligibility need design and balancing."
   ],
   "related_ideas": [
     "IDEA-000002",
@@ -33,10 +33,18 @@
     "IDEA-000004",
     "IDEA-000008"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000001.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:24:03Z",
-    "reason": "Approved as the foundational premise and title setting for Low Tide, Late Nights."
+    "reason": "Approved as the foundational premise and title setting for Low Tide, Late Nights. Historical rationale retained; current record scope reconciled against the owner's subsequent design instructions. See pinned predecessor for previous wording."
   }
 }

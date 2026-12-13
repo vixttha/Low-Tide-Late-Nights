@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000011",
-  "title": "Headless xUnit Stress Sims, Repo Docs & GitHub CI",
-  "summary": "Establish AGENTS.md, dual MIT/CC-BY-SA documentation, GitHub Actions ubuntu-latest CI, xUnit unit tests, and 1,000-run headless 90-day simulation tests.",
+  "title": "Headless Simulation Verification and Public CI",
+  "summary": "Plan deterministic scenario checks, content validation and public runner evidence without authorizing game implementation.",
   "kind": "workflow",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000011"
   ],
   "acceptance_criteria": [
-    "GitHub Actions workflow builds LowTide.Core and LowTide.Tests on ubuntu-latest and fails pull requests on any broken xUnit test or invalid JSON file in content/ or mods/.",
-    "Automated 1,000-playthrough headless simulation suite verifies zero deadlocks across Exclusive, Secret Harem, Open Harem, and Platonic/Solo fallback trajectories.",
-    "Repository includes AGENTS.md guardrails, dual-license notices (MIT LICENSE for code and CONTENT-LICENSE.md with CC-BY-SA-4.0 for official writing/art per IDEA-000011), and mods/README.md 18+ SFW contributor guidelines."
+    "Use free public GitHub-hosted runners for actual approved engineering checks; distinguish planned from executed evidence.",
+    "Test generation bounds, relationships, dialogue privacy, skipped time, mod safety, save continuity, event causality and deadlock recovery.",
+    "Keep tests linked to exact source revisions and actual results; no qualification, release or performance claim without evidence.",
+    "Document engine and content licensing separately; final official-content terms remain pending."
   ],
   "testing": {
     "status": "planned"

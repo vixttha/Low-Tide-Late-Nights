@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000017",
-  "title": "Smartphone OS Overlay & Shaders",
-  "summary": "Build the Godot 4 smartphone UI (PhoneShell, DmThreadView, GroupChatView, StoriesFeed, NotificationToast) with WPM-driven typing indicators, read receipts, and frosted-glass/photo shaders.",
+  "title": "Extensible Simulated Smartphone OS",
+  "summary": "Phone shell with shared app navigation, contacts, private/group messages, calls, stories, planning, maps, wallet, games and settings.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -13,9 +13,10 @@
     "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "Renders scrollable 1-on-1 DM threads, multi-woman house group chats, and photo stories with dynamic bubble sizing, character avatars, and instant unread badge counts.",
-    "Maps texting_profile.response_delay_minutes and typing_speed_wpm onto brief scaled real-time UI seconds during active play (flushing queued deliveries cleanly on slot transitions), honors NPC leaves_read_receipts_on and double_texts_when_anxious, and marks player-opened messages read.",
-    "Applies frosted_glass.gdshader behind the active phone overlay and story_filter.gdshader on in-game story photos."
+    "Use one in-game UI platform, not a real device OS, network stack or external service.",
+    "Apps share time, contacts, notification and permission services; messages and hidden information respect participant visibility.",
+    "Support navigation, notification control, accessibility, typing/read indicators and contextual timing during pause/skip.",
+    "Recreational and competitive game apps may grant bounded fictional currency rewards; app selection and balance remain detailed design work."
   ],
   "testing": {
     "status": "planned"

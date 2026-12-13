@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000009",
-  "title": "JSON Schema Validator & Dogfooded Mod Loader",
-  "summary": "Load and validate both content/base/ and community mods/ against JSON Schema v2020-12 definitions and cross-file integrity rules, skipping malformed mods with actionable error reports.",
+  "title": "Versioned Character Packages and Safe Mod Loader",
+  "summary": "Validate shared official/community character content with stable namespaced identities, schemas, manifests, explicit dependencies and safe assets.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "Validates character.json, schedule.json, messages.json, stories.json, and world packs against /schemas/*.schema.json, enforcing age >= 18, snake_case ID consistency, and valid canonical location IDs.",
-    "Enforces a strict declarative data-only security boundary for mods/ (JSON, .ink, PNG only—rejecting or ignoring executable DLL/script payloads) while loading content/base/ through the exact same ModLoader pipeline.",
-    "Malformed or duplicate-ID community mods log structured file/field diagnostics and are skipped without crashing startup."
+    "Official and mod characters use the same versioned declarative contract, including linked-character definitions and stable identity independent of name.",
+    "Validate adult age, references, required metadata, asset paths, dependency conflicts, size limits and schema versions; reject invalid content with actionable diagnostics.",
+    "No arbitrary DLL or GDScript execution in standard character mods; restricted narrative operations must use authoritative commands.",
+    "Only instantiate selected characters; no fixed template-library cap is asserted, subject to practical storage and resource limits."
   ],
   "testing": {
     "status": "planned"

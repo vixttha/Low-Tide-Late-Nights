@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000003",
-  "title": "Rotating 5-of-12 Summer Roster & Run 2+ Draft Mode",
-  "summary": "Populate full 90-day runs with 5 active housemates drawn from a 10-12 woman master pool (while supporting configurable smaller presets such as Milestone 2's 3-woman, 7-day vertical slice), unlocking targeted Draft Mode after Run 1 or via an optional mod-testing toggle.",
+  "title": "Extensible Character and World Generation",
+  "summary": "Draw 5–8 distinct featured women from 13 official templates including 12A and 12B and expandable community content. Start with 1–3 present; the remaining selected women arrive later. Cast is locked per generated world, with contextual departures and independent linked-character selection.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -21,21 +21,29 @@
     "progression"
   ],
   "benefits": [
-    "Keeps screen time focused on 5 housemates per run while multiplying replay value across different 5-woman combinations.",
-    "Run 2+ Draft Mode lets returning players guarantee 1-2 favorite women without making house chemistry completely static."
+    "Rarity affects eligibility and selection probability, never character worth or quality.",
+    "Returning-character preferences influence selection without guarantees in ordinary play."
   ],
   "risks": [
-    "Engine queries (rel, fact, roster, npc_bond) must strictly isolate active housemates (in_active_roster == 1) and parameterize target active roster size so 3-character milestone slices and 5-character full runs share identical code paths."
+    "Exact weights, arrival windows, capacities and linked-character modifiers are proposals pending design; distinguish selected, scheduled, present and departed."
   ],
   "related_ideas": [
     "IDEA-000001",
     "IDEA-000002",
     "IDEA-000007"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000003.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:24:03Z",
-    "reason": "Adopted to reward multiple playthroughs and multi-slot save experimentation."
+    "reason": "Adopted to reward multiple playthroughs and multi-slot save experimentation. Historical rationale retained; current record scope reconciled against the owner's subsequent design instructions. See pinned predecessor for previous wording."
   }
 }

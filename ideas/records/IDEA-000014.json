@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000014",
-  "title": "Dual-Style Visual Direction: 48x48 Pixel-Art World & Modern-Anime Portraits",
-  "summary": "Pair a top-down 48x48 pixel-art tile world for Harbor Street exploration with detailed modern-anime-style NPC portraits during character interactions and smartphone views, keeping all visuals strictly 18+ SFW while leaving exact sprite bounding boxes, frame counts/FPS, portrait canvas dimensions, and viewport scaling as open production specifications.",
+  "title": "Dual-Style Pixel Art and Detailed Anime Presentation",
+  "summary": "Top-down 48x48 pixel-art tile world and highly detailed realistic-proportion modern-anime interaction portraits; diverse body types, signature styles, modular wardrobes, character-selected outfits, shared and unique animations and tasteful fan service.",
   "kind": "product",
   "origin": {
     "created_by": "human",
@@ -22,12 +22,11 @@
     "art-pipeline"
   ],
   "benefits": [
-    "Combines tactile, nostalgic 48x48 top-down pixel-art world exploration with expressive, high-detail modern-anime character portraits during emotional hangouts and confrontations.",
-    "Establishes clear rendering rules early (Nearest texture filtering for pixel-art tiles/sprites vs Linear/mipmapped filtering for high-resolution portraits and phone imagery) without prematurely forcing character sprites into rigid 48x48 frames."
+    "Distinct exploration and social presentation within one game.",
+    "Reusable asset standards support official and community characters."
   ],
   "risks": [
-    "Requires cohesive color palettes, lighting shaders, and UI framing so transitions between the 48x48 pixel world, modern-anime portraits, and smartphone OS feel intentional.",
-    "Exact character sprite bounding frame sizes on the 48x48 world grid, walk/idle frame counts, animation speeds, portrait pixel resolutions, and extended expression lists remain open technical specifications until art prototyping."
+    "Sprite/portrait dimensions, expression count, layering, lighting, export, animation and viewport specifications remain proposals until reviewed."
   ],
   "related_ideas": [
     "IDEA-000001",
@@ -35,10 +34,18 @@
     "IDEA-000006",
     "IDEA-000007"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000014.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:56:33Z",
-    "reason": "Confirmed owner-established high-level visual direction (top-down 48x48 pixel-art world + detailed modern-anime interaction portraits), keeping low-level sprite/portrait dimensions and animation speeds open as technical production specs."
+    "reason": "Confirmed owner-established high-level visual direction (top-down 48x48 pixel-art world + detailed modern-anime interaction portraits), keeping low-level sprite/portrait dimensions and animation speeds open as technical production specs. Historical rationale retained; current record scope reconciled against subsequent owner instructions. See pinned predecessor for previous wording."
   }
 }

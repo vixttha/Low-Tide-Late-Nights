@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000002",
-  "title": "Emergent Exclusive, Secret Harem & Earned Open Harem Routes",
-  "summary": "Allow player honesty, time allocation, and housemate boundaries to organically steer playthroughs into Exclusive, high-stakes Secret Harem, diplomatic Open Harem, or Platonic/Solo Summer outcomes across five distinct bond stats (affection, trust, attraction, jealousy, suspicion) without a rigid start-menu toggle.",
+  "title": "Dynamic Relationship and Romance Network",
+  "summary": "Exclusive, secret multi-romance, consensual multi-romance and platonic/solo outcomes emerge from directional bonds, emotions, actual commitments, individual boundaries and the histories of player and NPC relationships.",
   "kind": "product",
   "origin": {
     "created_by": "joint",
@@ -21,11 +21,11 @@
     "agency"
   ],
   "benefits": [
-    "Supports wildly different tonal experiences in one systemic sandbox: deep 1-on-1 intimacy, psychological alibi juggling, or honest multi-partner diplomacy.",
-    "Respects character autonomy through per-character open_harem_willingness and incompatible_housemates rules."
+    "Supports changing individual relationships and NPC-to-NPC romance, conflict and reconciliation.",
+    "Shared emotional and relationship possibilities do not guarantee any outcome or override consent."
   ],
   "risks": [
-    "Requires deterministic transitions between stranger, friend, dating_unlabeled, exclusive, open, and post-confrontation estranged states, plus an uncommitted/platonic Day-N fallback ending so runs cannot deadlock."
+    "Separate emotions, beliefs, relationship values and agreements; prevent global route locks and compulsory romance."
   ],
   "related_ideas": [
     "IDEA-000001",
@@ -33,10 +33,18 @@
     "IDEA-000004",
     "IDEA-000005"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000002.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:24:03Z",
-    "reason": "Approved so solo players can naturally choose between focusing on one woman or pursuing secret/open harem routes."
+    "reason": "Approved so solo players can naturally choose between focusing on one woman or pursuing secret/open harem routes. Historical rationale retained; current record scope reconciled against the owner's subsequent design instructions. See pinned predecessor for previous wording."
   }
 }

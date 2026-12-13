@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000016",
-  "title": "InkRunner & Runtime .ink Mod Compiler",
-  "summary": "Compile raw .ink scripts from base content and community mods on boot, bind C# stat/fact external functions, stream dialogue lines and mood tags to Godot, and persist story state snapshots.",
+  "title": "Contextual Authored Narrative Runtime",
+  "summary": "Use authored Ink and reusable narrative fragments selected by actual context, personality, memories and relationships.",
   "kind": "integration",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Modified or newly added mod .ink files compile cleanly at startup with line-accurate error reporting on syntax errors.",
-    "Ink scripts can query bond stats/known_facts and mutate stats/facts through bound C# external functions.",
-    "Mid-scene Ink runtime state serializes into and restores from the SQLite ink_snapshots table without losing branch context."
+    "Compile and validate permitted content with clear errors; no runtime LLM or arbitrary mod script execution.",
+    "Player choices ordinarily offer 3–5 meaningful context-valid replies; autonomous NPC dialogue selects eligible intents and text.",
+    "Narrative effects use validated authoritative commands, not unrestricted stat/fact mutation; respect speaker knowledge and commitments.",
+    "Persist mid-scene state, actual dialogue and relevant event links; personal themes and milestones coexist with emergent stories."
   ],
   "testing": {
     "status": "planned"

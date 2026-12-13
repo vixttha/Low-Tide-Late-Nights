@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000004",
-  "title": "Autonomous NPC Schedule & Location Resolver",
-  "summary": "Resolve each active housemate's current location, activity, and interruptibility per time slot by evaluating priority-sorted conditional overrides before weekday/weekend defaults.",
+  "title": "Mechanical NPC Decision Engine and Schedules",
+  "summary": "Shared lightweight character brain combining stable traits, needs, emotions, memories, knowledge, goals and relationships with context-aware action selection and routines.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -11,9 +11,10 @@
     "IDEA-000004"
   ],
   "acceptance_criteria": [
-    "Overrides sort deterministically by descending priority so high-priority emotional states (such as locking a bedroom door at high suspicion) supersede weather and routine slots.",
-    "Falls back cleanly to weekday or weekend routine entries for morning, afternoon, evening, and late_night.",
-    "Resolved location IDs validate against the canonical world locations manifest."
+    "No mandatory runtime LLM, neural inference or cloud service.",
+    "Evaluate only eligible actions against needs, goals, resources, commitments, opportunities and known facts; proposed Utility AI with state machines and bounded planning.",
+    "Nearby detail and efficient background updates preserve meaningful outcomes; actions honor travel, interruption and participant reservations.",
+    "Independent NPCs initiate work, activities, invitations and conversations and adapt after actual consequences; avoid per-frame full re-evaluation."
   ],
   "testing": {
     "status": "planned"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000004",
-  "title": "Asymmetric Knowledge, Phone Receipts & Autonomous Gossip",
-  "summary": "Track exactly which facts each woman knows and who told her, pairing smartphone read receipts, ignored-text penalties, and behind-the-scenes NPC gossip networks.",
+  "title": "Character Knowledge, Memory and Social Information",
+  "summary": "Track observations, beliefs, source provenance, confidence, secrets, memories, communications and context-dependent information transfer. Characters act on their own knowledge, not omniscient world facts.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -21,11 +21,11 @@
     "ai-behavior"
   ],
   "benefits": [
-    "Turns passive choices like leaving a DM on read while on another date into first-class gameplay consequences.",
-    "Source-tracked known_facts enable grounded confrontation dialogue based on whether a woman saw something directly or heard it from a trusted roommate."
+    "Private messages, read receipts and gossip create grounded consequences.",
+    "Recorded event histories support post-conclusion review."
   ],
   "risks": [
-    "Requires declarative fact shareability categories, tiered gossip_trust thresholds (70 for overnight sharing, 80 for joint notes-comparison), and a 1-hop-per-night anti-cascade limit (IDEA-000010)."
+    "Prevent omniscient dialogue, rumor cascades, leaked private data and unbounded memory growth."
   ],
   "related_ideas": [
     "IDEA-000001",
@@ -33,10 +33,18 @@
     "IDEA-000009",
     "IDEA-000010"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000004.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:24:03Z",
-    "reason": "Adopted as the core social-tension mechanic preventing slice-of-life gameplay from feeling passive or consequence-free."
+    "reason": "Adopted as the core social-tension mechanic preventing slice-of-life gameplay from feeling passive or consequence-free. Historical rationale retained; current record scope reconciled against the owner's subsequent design instructions. See pinned predecessor for previous wording."
   }
 }

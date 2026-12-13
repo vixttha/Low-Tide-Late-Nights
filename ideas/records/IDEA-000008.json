@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDEA-000008",
-  "title": "Work Shifts, Money & Energy Scarcity Loop",
-  "summary": "Tie scheduled work shifts, player_money, and player_energy into daily time-slot choices with rent-free staff housing, optional shift-skipping trade-offs (lost pay + reliability friction), and non-lethal exhaustion penalties (oversleeping/reduced morning recovery at 0 energy rather than game-over).",
+  "title": "Interconnected Daily Life and Economy",
+  "summary": "Player and NPC employment, needs, money, activities, household expenses and autonomous businesses interact with time, weather and community events.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
@@ -21,20 +21,28 @@
     "game-design"
   ],
   "benefits": [
-    "Connects the player_energy and player_money columns already in slot_schema.sql to meaningful daily scheduling trade-offs.",
-    "Creates grounded reasons why saying yes to a 2 AM pier drive can cause oversleeping or fatigue the next morning."
+    "Multiple play styles can pursue personal, social and economic goals.",
+    "Activity outcomes and expenses affect future opportunities without mandatory repetitive grinding."
   ],
   "risks": [
-    "Overly punishing energy drain can turn a narrative social sim into repetitive stat grinding if shift/rest balance is too tight."
+    "Balance needs and prices; reserve participants and resources; prevent duplicate transactions and unavoidable resource deadlocks."
   ],
   "related_ideas": [
     "IDEA-000001",
     "IDEA-000002"
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000008.json"
+    }
+  ],
   "decision": {
     "decided_by": "owner",
     "decided_at": "2026-12-13T11:56:33Z",
-    "reason": "Owner approved coherent shift, money, and energy scarcity rules in the catalog reconciliation plan."
+    "reason": "Owner approved coherent shift, money, and energy scarcity rules in the catalog reconciliation plan. Historical rationale retained; current record scope reconciled against subsequent owner instructions. See pinned predecessor for previous wording."
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000012",
-  "title": "Harbor Street Locations, Jobs & World Events Data",
-  "summary": "Author base-game declarative JSON manifests for Harbor Street locations, summer work shifts, weather schedules, shared group-chat packs, and milestone summer festivals.",
+  "title": "Autonomous Town, Household, Activities and Economy",
+  "summary": "Model modular locations, household responsibilities, jobs, businesses, resources, weather and emergent activities and events.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -11,9 +11,10 @@
     "IDEA-000008"
   ],
   "acceptance_criteria": [
-    "Defines canonical Harbor Street locations (Staff House rooms, Boardwalk Cafe, Marina Pier, Bookstore, Lighthouse Bar, Beach) with indoor/outdoor weather metadata.",
-    "Defines summer job shifts and hangout venues/gifts with balanced money payouts and non-lethal energy costs matching rent-free staff housing rules.",
-    "Includes shared summer calendar events and group-chat packs supporting both the 7-day vertical slice milestone and full 90-day summer landmarks (Day 1 move-in, Day 45 Mid-Summer Bonfire, Day 90 departures)."
+    "Town businesses independently manage employees, schedules, finances, inventory, customers and relevant local conditions.",
+    "Shared activity definitions declare participants, location, duration, prerequisites, reservations and effects; player and NPCs can initiate/decline/reschedule.",
+    "Households support furniture, shared/private rooms, privacy, chores and configurable expense arrangements; vacant beds remain consistently allocated.",
+    "Seasonal traditions and emergent circumstances create events; avoid fixed mandatory Day 45/90 events or unconditional rent-free housing."
   ],
   "testing": {
     "status": "planned"

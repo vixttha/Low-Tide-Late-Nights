@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000022",
-  "title": "Cross-Platform Godot 4 .NET Release Packaging",
-  "summary": "Automate desktop release exports (Windows, Linux, macOS) in CI while keeping content/base/ and mods/ as external, user-accessible directories beside the game binary.",
+  "title": "Offline Desktop Packaging and Content Separation",
+  "summary": "Plan desktop distribution of the open engine, separately licensed official content and compatible community mods.",
   "kind": "workflow",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,8 +12,10 @@
     "IDEA-000011"
   ],
   "acceptance_criteria": [
-    "Tagged release workflow builds runnable Godot 4 .NET packages for Windows, Linux, and macOS.",
-    "Packaged builds ship external content/base/, schemas/, and an empty mods/ folder with README instructions so players can add or inspect mods without unpacking binaries."
+    "Future supported desktop targets and Godot/.NET export matrix require Code Stack verification before implementation.",
+    "Distribute clear mod schema, instructions and compatible external content without mandatory network or model service.",
+    "Keep engine MIT rights distinct from official creative content and third-party notices; official content license remains pending.",
+    "No release, package or executed game build is asserted."
   ],
   "testing": {
     "status": "planned"

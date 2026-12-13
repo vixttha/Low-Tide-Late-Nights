@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000008",
-  "title": "Per-Slot SQLite Save Repository & Atomic Checkpoints",
-  "summary": "Persist each save slot in a self-contained WAL-mode SQLite database with schema migrations, chat/story history, Ink snapshots, BackupDatabase checkpoints, and mod-drift detection.",
+  "title": "Per-Slot World Persistence and Replay History",
+  "summary": "Versioned SQLite saves, atomic checkpoints, cross-world isolation, generation records, conversation history and continuation.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -10,9 +10,10 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Creates and migrates per-slot WAL-mode SQLite databases with foreign_keys enabled across metadata, world_state, character_state (with explicit in_active_roster isolation), npc_bonds, known_facts, chat_channels/messages, story_posts, pending_message_events, completed_events, and ink_snapshots tables.",
-    "Maintains user://saves/slots_index.json for instantaneous save-menu rendering, user://saves/global_profile.json for cross-slot meta-progression (such as Run 1 completion), and atomic SQLite BackupDatabase chapter checkpoints.",
-    "Compares save_meta.mod_manifest_json against currently loaded mods on load to surface non-crashing missing-mod warnings."
+    "Persist selected roster, arrivals, relationships, emotions, needs, world events, conversations, schedules, decisions, RNG positions and narrative state.",
+    "Atomic checkpoints and schema migrations preserve recoverability; detect missing/changed mods with transparent compatibility behavior.",
+    "Keep new worlds separate; selected discoveries, templates and unlocks may persist via global profile; continuing worlds retain their own history.",
+    "Record actual private conversations and causally linked events for post-conclusion analysis; protect hidden information during ordinary play."
   ],
   "testing": {
     "status": "planned"

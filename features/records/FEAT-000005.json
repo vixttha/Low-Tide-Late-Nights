@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000005",
-  "title": "Asymmetric Knowledge & Autonomous Gossip Engine",
-  "summary": "Record source-tracked known_facts per character and propagate gossip-eligible facts overnight between active housemates whose gossip_trust meets shareability thresholds.",
+  "title": "Character Memory, Knowledge and Autonomous Gossip",
+  "summary": "Maintain directional beliefs, observed facts, source provenance, reliability, memories and contextual information sharing.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -11,9 +11,10 @@
     "IDEA-000010"
   ],
   "acceptance_criteria": [
-    "Each learned fact records learned_day, learned_slot, source_type (direct, phone, gossip, system), optional source_char_id, and shareability category (mundane, romantic, alibi).",
-    "On DayEndedEvent, GossipModule shares eligible romantic/alibi facts between active housemates with gossip_trust >= 70 (and triggers joint notes-comparison events at gossip_trust >= 80), capped at 1 hop per fact per night and at most 1 shared fact per pair per night to prevent instant house-wide cascades.",
-    "NPC-to-NPC friendship and gossip_trust initialize from starting_affinity_modifiers, shift dynamically in response to summer events and rivalries, and clamp between 0 and 100."
+    "Track source, timestamp, recipients, confidentiality and confidence; distinguish observed events from hearsay and interpretations.",
+    "Characters share only known eligible information, with personality, relationships, privacy and bounded propagation; no universal fixed 70/80 thresholds.",
+    "Important memories persist, ordinary memory can fade or summarize; actual event history remains available for authorized review.",
+    "NPC-NPC relationships change from real events, not omniscient access."
   ],
   "testing": {
     "status": "planned"

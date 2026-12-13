@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "id": "IDEA-000011",
-  "title": "Dual Open-Source Licensing (MIT Code + CC-BY-SA-4.0 Writing & Art)",
-  "summary": "License all engine, tooling, shader, and UI source code under MIT while licensing official base-game narrative writing and visual art assets under CC-BY-SA-4.0, paired with clear 18+ mature / strictly SFW contributor guidelines.",
+  "title": "Engine, Official Content and Community Licensing",
+  "summary": "Owner intends an open-source engine with separately protected official artwork. MIT remains the current engine license. Official writing, art and community content rights require explicit scope and distribution terms; do not apply CC-BY-SA to official assets by default.",
   "kind": "process",
   "origin": {
     "created_by": "joint",
     "source": "Open-source licensing note in Game_Concept_Ideas.txt and pre-Milestone-1 gap audit"
   },
-  "lifecycle_status": "adopted",
+  "lifecycle_status": "decision_ready",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -21,20 +21,23 @@
     "governance"
   ],
   "benefits": [
-    "Preserves permissive MIT reuse for the C# Microkernel and Godot UI code while ensuring attribution and share-alike protection for official character writing and artwork.",
-    "Sets unambiguous licensing and 18+ SFW visual rules for community pull requests and mod packs."
+    "Mod creators can use an open engine and retain applicable rights in their own compatible content."
   ],
   "risks": [
-    "Contributors submitting third-party art/fonts in PRs must attest license compatibility in CI/PR templates."
+    "Earlier CC-BY-SA proposal conflicts with the clarified protection goal. Final limited-use terms, writing scope and third-party rights review remain pending; no license change is asserted.",
+    "Prior decision and its recorded reason remain in the pinned predecessor; no current adopted official-content license is asserted."
   ],
   "related_ideas": [
     "IDEA-000005",
     "IDEA-000007"
   ],
-  "evidence": [],
-  "decision": {
-    "decided_by": "owner",
-    "decided_at": "2026-12-13T11:53:43Z",
-    "reason": "Owner explicitly approved dual licensing: MIT for code and CC-BY-SA-4.0 for official writing and art."
-  }
+  "evidence": [
+    {
+      "relation": "context",
+      "claim": "Previous canonical wording and decision history",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
+      "path": "ideas/records/IDEA-000011.json"
+    }
+  ]
 }

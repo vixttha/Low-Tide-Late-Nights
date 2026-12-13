@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000019",
-  "title": "Title Screen, Draft Mode UI & Multi-Slot Save Menu",
-  "summary": "Build Godot 4 menus for new-game onboarding, Run 2+ Roster Draft selection, and multi-slot save/checkpoint management with mod-drift warnings.",
+  "title": "Player Information, Progression and Save Menus",
+  "summary": "Onboarding, world presets, save management, cross-world unlocks, continuation, objectives, accessibility and post-conclusion review.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -11,9 +11,10 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Save slot cards render instantaneously from slots_index.json, displaying the active roster's housemate avatars (3 in vertical slice, 5 in full run), Day/TimeSlot, relationship_mode badge, and unread message count.",
-    "Supports Day 1 onboarding, Run 2+ (and mod-testing) Roster Draft selection, named save slots, chapter auto-checkpoint loading, and safe slot deletion.",
-    "Displays a clear non-crashing warning modal when loading a save whose mod_manifest_json references an uninstalled character mod."
+    "Ordinary returning-character preferences influence generation without guaranteeing a particular cast; exact picks are limited to explicit mod testing.",
+    "Save cards show actual roster, chapter time and relevant world status; missing content warnings are clear and non-crashing.",
+    "Support focused/relaxed play, optional objectives, adjustable pacing, journals, notifications, accessibility and appropriate guidance.",
+    "After explicit conclusion, review recorded private conversations, decisions, causes and outcomes; no omniscient leakage into continuing play."
   ],
   "testing": {
     "status": "planned"

@@ -4,17 +4,17 @@
 
 | ID | Idea | Lifecycle | Implementation |
 | --- | --- | --- | --- |
-| [IDEA-000001](records/IDEA-000001.json) | 90-Day Coastal Staff-House Social Sim | adopted | planned |
-| [IDEA-000002](records/IDEA-000002.json) | Emergent Exclusive, Secret Harem &amp; Earned Open Harem Routes | adopted | planned |
-| [IDEA-000003](records/IDEA-000003.json) | Rotating 5-of-12 Summer Roster &amp; Run 2+ Draft Mode | adopted | planned |
-| [IDEA-000004](records/IDEA-000004.json) | Asymmetric Knowledge, Phone Receipts &amp; Autonomous Gossip | adopted | planned |
-| [IDEA-000005](records/IDEA-000005.json) | Mature 18+ Adult Themes with Strictly SFW Visuals | adopted | planned |
-| [IDEA-000006](records/IDEA-000006.json) | Godot 4 .NET + Pure C# Microkernel Architecture | adopted | planned |
-| [IDEA-000007](records/IDEA-000007.json) | Dogfooded Zero-Code Modding &amp; Per-Slot SQLite Saves | adopted | planned |
-| [IDEA-000008](records/IDEA-000008.json) | Work Shifts, Money &amp; Energy Scarcity Loop | adopted | planned |
-| [IDEA-000009](records/IDEA-000009.json) | Smartphone Photo Stories &amp; Tagged Receipts Feed | adopted | planned |
-| [IDEA-000010](records/IDEA-000010.json) | Gossip Shareability Rules &amp; Dynamic NPC Bond Shifts | adopted | planned |
-| [IDEA-000011](records/IDEA-000011.json) | Dual Open-Source Licensing \(MIT Code + CC-BY-SA-4.0 Writing &amp; Art\) | adopted | planned |
+| [IDEA-000001](records/IDEA-000001.json) | Living Coastal Summer Simulation | adopted | planned |
+| [IDEA-000002](records/IDEA-000002.json) | Dynamic Relationship and Romance Network | adopted | planned |
+| [IDEA-000003](records/IDEA-000003.json) | Extensible Character and World Generation | adopted | planned |
+| [IDEA-000004](records/IDEA-000004.json) | Character Knowledge, Memory and Social Information | adopted | planned |
+| [IDEA-000005](records/IDEA-000005.json) | Mature Adult Themes and Tasteful Character Presentation | adopted | planned |
+| [IDEA-000006](records/IDEA-000006.json) | Modular Game Engine and Mechanical Intelligence | adopted | planned |
+| [IDEA-000007](records/IDEA-000007.json) | Reusable Character Content, Modding and World Persistence | adopted | planned |
+| [IDEA-000008](records/IDEA-000008.json) | Interconnected Daily Life and Economy | adopted | planned |
+| [IDEA-000009](records/IDEA-000009.json) | Simulated Smartphone OS and Social Applications | adopted | planned |
+| [IDEA-000010](records/IDEA-000010.json) | Autonomous Relationships, Gossip and Group Dynamics | adopted | planned |
+| [IDEA-000011](records/IDEA-000011.json) | Engine, Official Content and Community Licensing | decision\_ready | planned |
 | [IDEA-000012](records/IDEA-000012.json) | Hybrid Electron + Godot 4 Dual-Engine Runtime | rejected | not\_planned |
 | [IDEA-000013](records/IDEA-000013.json) | Separate Networked / Cloud Backend Server | rejected | not\_planned |
-| [IDEA-000014](records/IDEA-000014.json) | Dual-Style Visual Direction: 48x48 Pixel-Art World &amp; Modern-Anime Portraits | adopted | planned |
+| [IDEA-000014](records/IDEA-000014.json) | Dual-Style Pixel Art and Detailed Anime Presentation | adopted | planned |

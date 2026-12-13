@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000018",
-  "title": "Visual Novel Hangout & Confrontation Stage",
-  "summary": "Implement HangoutStage.tscn and PortraitLayer.gd in Godot 4 to stage face-to-face hangouts, confrontations, and Day 90 finales with detailed modern-anime-style NPC portraits driven by InkRunner.",
+  "title": "Pixel-to-Anime Contextual Interaction Stage",
+  "summary": "Present face-to-face and group interactions with detailed modern-anime portraits, expressive reactions and authored context-aware choices.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "Renders location backdrops and detailed modern-anime-style character portraits with smooth expression crossfades across mood tags (base neutral, amused, guarded, tense; exact canvas pixel dimensions and extended expression tags remain open production specs to finalize in art prototyping).",
-    "Displays dialogue log history and branching player choices while allowing incoming urgent phone notifications to buzz visibly mid-hangout.",
-    "Transitions cleanly back to the active world/time-slot loop and triggers an atomic SQLite auto-save checkpoint upon scene completion."
+    "Walking/exploration uses pixel art; character interaction presents detailed anime art with realistic proportions.",
+    "Expressions and dialogue reflect actual emotions, personality, circumstances and visible knowledge; support group and individual scenes.",
+    "Narrative choices invoke validated effects; urgent phone notices respect settings and timing.",
+    "Return consistently to the ongoing simulation; save narrative state and interaction records."
   ],
   "testing": {
     "status": "planned"

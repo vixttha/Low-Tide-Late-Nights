@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEAT-000003",
-  "title": "Declarative Condition Evaluator",
-  "summary": "Evaluate JSON rule arrays safely without eval() across world, rel, fact, roster, and npc_bond condition scopes.",
+  "title": "Safe Declarative Condition Evaluator",
+  "summary": "Evaluate typed, bounded content conditions using world, character, needs, relationship, knowledge, roster, activity and circumstance scopes.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -12,9 +12,10 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Supports ==, !=, >=, <=, >, and < comparison operators on world, rel, and npc_bond scopes without dynamic code execution.",
-    "Fact conditions accurately verify both has and lacks predicates against an active target character's known_facts set.",
-    "All rel, fact, roster, and npc_bond evaluations strictly enforce active-roster isolation (in_active_roster == 1), safely returning false when querying non-drafted characters."
+    "No arbitrary code execution; support documented comparisons and fact presence/absence with validated IDs.",
+    "Distinguish selected, scheduled, present and departed characters and avoid instantiating unselected templates.",
+    "NPC decision and dialogue conditions may only access information allowed by the character's knowledge and context.",
+    "Bound complexity and return clear diagnostics for invalid rules."
   ],
   "testing": {
     "status": "planned"
