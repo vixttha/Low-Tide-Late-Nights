@@ -13,7 +13,7 @@
 | [FEAT-000007](records/FEAT-000007.json) | Smartphone Messaging, Read-Receipt &amp; Stories Engine | planned | planned |
 | [FEAT-000008](records/FEAT-000008.json) | Per-Slot SQLite Save Repository &amp; Atomic Checkpoints | planned | planned |
 | [FEAT-000009](records/FEAT-000009.json) | JSON Schema Validator &amp; Dogfooded Mod Loader | planned | planned |
-| [FEAT-000010](records/FEAT-000010.json) | 5-of-12 Roster Draft &amp; Onboarding Survey Selector | planned | planned |
+| [FEAT-000010](records/FEAT-000010.json) | Configurable Active-Roster Draft &amp; Onboarding Survey Selector | planned | planned |
 | [FEAT-000011](records/FEAT-000011.json) | Headless xUnit Stress Sims, Repo Docs &amp; GitHub CI | planned | planned |
 | [FEAT-000012](records/FEAT-000012.json) | Harbor Street Locations, Jobs &amp; World Events Data | planned | planned |
 | [FEAT-000013](records/FEAT-000013.json) | 3-Woman 7-Day Playable Vertical Slice Pack | planned | planned |

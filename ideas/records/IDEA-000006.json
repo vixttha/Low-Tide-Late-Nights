@@ -22,7 +22,7 @@
   ],
   "benefits": [
     "Zero Godot imports in LowTide.Core enable millisecond CLI unit tests and 1,000-summer balance simulations on free GitHub Actions runners.",
-    "Priority-ordered EventBus and ISystemModule contracts isolate Clock, Gossip, Schedule, Economy, and Phone systems cleanly for contributors and total-conversion mods."
+    "Priority-ordered EventBus and compile-time ISystemModule contracts keep Clock, Gossip, Schedule, Economy, and Phone systems modular for open-source contributors without exposing players to untrusted runtime DLL execution."
   ],
   "risks": [
     "Requires disciplined signal/command wiring in GameBridge.cs and careful runtime compilation setup for Ink scripts."
@@ -30,7 +30,8 @@
   "related_ideas": [
     "IDEA-000007",
     "IDEA-000012",
-    "IDEA-000013"
+    "IDEA-000013",
+    "IDEA-000014"
   ],
   "evidence": [],
   "decision": {

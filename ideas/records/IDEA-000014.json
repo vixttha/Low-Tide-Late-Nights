@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000014",
+  "title": "Dual-Style Visual Direction: 48x48 Pixel-Art World & Modern-Anime Portraits",
+  "summary": "Pair a top-down 48x48 pixel-art tile world for Harbor Street exploration with detailed modern-anime-style NPC portraits during character interactions and smartphone views, keeping all visuals strictly 18+ SFW while leaving exact sprite bounding boxes, frame counts/FPS, portrait canvas dimensions, and viewport scaling as open production specifications.",
+  "kind": "product",
+  "origin": {
+    "created_by": "human",
+    "source": "Owner-established visual direction confirmed in multi-agent catalog reconciliation review"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "visual-direction",
+    "pixel-art",
+    "portraits",
+    "art-pipeline"
+  ],
+  "benefits": [
+    "Combines tactile, nostalgic 48x48 top-down pixel-art world exploration with expressive, high-detail modern-anime character portraits during emotional hangouts and confrontations.",
+    "Establishes clear rendering rules early (Nearest texture filtering for pixel-art tiles/sprites vs Linear/mipmapped filtering for high-resolution portraits and phone imagery) without prematurely forcing character sprites into rigid 48x48 frames."
+  ],
+  "risks": [
+    "Requires cohesive color palettes, lighting shaders, and UI framing so transitions between the 48x48 pixel world, modern-anime portraits, and smartphone OS feel intentional.",
+    "Exact character sprite bounding frame sizes on the 48x48 world grid, walk/idle frame counts, animation speeds, portrait pixel resolutions, and extended expression lists remain open technical specifications until art prototyping."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000007"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:56:33Z",
+    "reason": "Confirmed owner-established high-level visual direction (top-down 48x48 pixel-art world + detailed modern-anime interaction portraits), keeping low-level sprite/portrait dimensions and animation speeds open as technical production specs."
+  }
+}

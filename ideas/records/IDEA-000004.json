@@ -25,7 +25,7 @@
     "Source-tracked known_facts enable grounded confrontation dialogue based on whether a woman saw something directly or heard it from a trusted roommate."
   ],
   "risks": [
-    "Unfiltered gossip propagation can cause runaway suspicion cascades unless gated by gossip_trust thresholds and fact shareability tags."
+    "Requires declarative fact shareability categories, tiered gossip_trust thresholds (70 for overnight sharing, 80 for joint notes-comparison), and a 1-hop-per-night anti-cascade limit (IDEA-000010)."
   ],
   "related_ideas": [
     "IDEA-000001",

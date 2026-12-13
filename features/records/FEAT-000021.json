@@ -2,18 +2,19 @@
   "schema_version": 1,
   "id": "FEAT-000021",
   "title": "Autonomous 2D NPC Walkers, Audio & Weather Shaders",
-  "summary": "Populate 2D maps with NpcWalker.gd nodes positioned by ScheduleResolver using runtime mod sprite sheets, paired with time_of_day.gdshader, rain_ripples.gdshader, and AudioManager.gd.",
+  "summary": "Populate the 48x48 pixel-art 2D maps with NpcWalker.gd nodes positioned by ScheduleResolver using runtime pixel-art sprite sheets, paired with time_of_day.gdshader, rain_ripples.gdshader, and AudioManager.gd.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000001",
     "IDEA-000006",
-    "IDEA-000007"
+    "IDEA-000007",
+    "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "Active housemates spawn at their ScheduleResolver locations each time slot and animate 4-direction walk/idle cycles loaded from external base or mod PNG sprite sheets.",
-    "time_of_day.gdshader and rain_ripples.gdshader dynamically reflect morning, afternoon, golden-hour evening, late-night, and rainy/stormy world states.",
+    "Active housemates (in_active_roster == 1) spawn at their ScheduleResolver locations each time slot and animate 4-direction pixel-art walk/idle cycles loaded at runtime from external base or mod PNG sprite sheets (exact sprite frame bounding dimensions relative to the 48x48 tile grid, sheet layout, and animation FPS remain open production specs until art prototyping).",
+    "time_of_day.gdshader and rain_ripples.gdshader dynamically reflect morning, afternoon, golden-hour evening, late-night, and rainy/stormy world states without blurring crisp pixel-art edges.",
     "AudioManager.gd crossfades coastal ambient loops, weather audio, BGM, and smartphone vibration/notification cues."
   ],
   "testing": {

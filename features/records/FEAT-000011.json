@@ -13,8 +13,8 @@
   ],
   "acceptance_criteria": [
     "GitHub Actions workflow builds LowTide.Core and LowTide.Tests on ubuntu-latest and fails pull requests on any broken xUnit test or invalid JSON file in content/ or mods/.",
-    "Automated 1,000-playthrough headless simulation suite verifies zero deadlocks across Exclusive, Secret Harem, and Open Harem trajectories.",
-    "Repository includes AGENTS.md guardrails, CONTENT-LICENSE.md (CC-BY-SA-4.0), and mods/README.md contributor guidelines."
+    "Automated 1,000-playthrough headless simulation suite verifies zero deadlocks across Exclusive, Secret Harem, Open Harem, and Platonic/Solo fallback trajectories.",
+    "Repository includes AGENTS.md guardrails, dual-license notices (MIT LICENSE for code and CONTENT-LICENSE.md with CC-BY-SA-4.0 for official writing/art per IDEA-000011), and mods/README.md 18+ SFW contributor guidelines."
   ],
   "testing": {
     "status": "planned"

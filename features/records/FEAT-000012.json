@@ -11,9 +11,9 @@
     "IDEA-000008"
   ],
   "acceptance_criteria": [
-    "Defines canonical Harbor Street locations (Staff House rooms, Boardwalk Cafe, Marina Pier, Bookstore, Lighthouse Bar, Beach) with indoor/outdoor metadata.",
-    "Defines summer job shifts and hangout activities with balanced money payouts and energy costs.",
-    "Includes shared summer calendar events including Day 1 move-in, Day 45 Mid-Summer Bonfire, and Day 90 departure triggers."
+    "Defines canonical Harbor Street locations (Staff House rooms, Boardwalk Cafe, Marina Pier, Bookstore, Lighthouse Bar, Beach) with indoor/outdoor weather metadata.",
+    "Defines summer job shifts and hangout venues/gifts with balanced money payouts and non-lethal energy costs matching rent-free staff housing rules.",
+    "Includes shared summer calendar events and group-chat packs supporting both the 7-day vertical slice milestone and full 90-day summer landmarks (Day 1 move-in, Day 45 Mid-Summer Bonfire, Day 90 departures)."
   ],
   "testing": {
     "status": "planned"

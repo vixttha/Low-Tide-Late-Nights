@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "FEAT-000002",
   "title": "90-Day Clock, Weather & Economy Module",
-  "summary": "Manage the 90-day summer calendar across four daily time slots (morning, afternoon, evening, late_night), weekday/weekend transitions, weather rolls, shift payouts, energy drain/recovery, and overnight suspicion decay.",
+  "summary": "Manage a configurable summer calendar (default 90 days, supporting 7-day vertical slice presets) across four explicit action-driven daily time slots (morning, afternoon, evening, late_night), weather rolls, work-shift payouts, energy drain/exhaustion, and overnight suspicion decay.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
@@ -11,9 +11,9 @@
     "IDEA-000008"
   ],
   "acceptance_criteria": [
-    "Advancing from late_night increments the day counter to morning, triggers overnight suspicion decay per active character profile, and publishes DayEndedEvent.",
-    "Weekday and weekend detection deterministically resolves across Days 1 through 90 and marks summer completion after Day 90.",
-    "Work shifts and paid activities update player_money and clamp player_energy between 0 and 100 according to declarative job/activity rules."
+    "Time slots advance only on explicit slot-consuming actions (working a shift, completing a hangout, or resting)—never passively while walking 2D maps or reading phone messages.",
+    "Advancing from late_night increments the day counter to morning, applies overnight suspicion decay per active character profile, publishes DayEndedEvent, and transitions to the end-of-summer finale state at Day = season_length_days + 1 (default Day 91; Day 8 for a 7-day slice).",
+    "Scheduled shifts grant player_money and deduct player_energy (with rent-free staff housing, optional shift-skipping pay loss/friction facts, and non-lethal oversleep/recovery penalties when player_energy reaches 0)."
   ],
   "testing": {
     "status": "planned"

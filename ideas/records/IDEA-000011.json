@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "id": "IDEA-000011",
-  "title": "Dual Licensing (MIT + CC-BY-SA-4.0) & Mod Asset Standards",
-  "summary": "Pair the repository's MIT code license with CC-BY-SA-4.0 for official narrative/art assets, an explicit 18+ SFW contribution policy, and standardized PNG portrait and 4-direction sprite-sheet specs.",
+  "title": "Dual Open-Source Licensing (MIT Code + CC-BY-SA-4.0 Writing & Art)",
+  "summary": "License all engine, tooling, shader, and UI source code under MIT while licensing official base-game narrative writing and visual art assets under CC-BY-SA-4.0, paired with clear 18+ mature / strictly SFW contributor guidelines.",
   "kind": "process",
   "origin": {
     "created_by": "joint",
     "source": "Open-source licensing note in Game_Concept_Ideas.txt and pre-Milestone-1 gap audit"
   },
-  "lifecycle_status": "decision_ready",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -18,12 +18,11 @@
   "categories": [
     "open-source",
     "licensing",
-    "modding",
     "governance"
   ],
   "benefits": [
-    "Clarifies contributor rights for both engine code (MIT) and creative writing/character art (CC-BY-SA-4.0).",
-    "Gives mod authors exact pixel/grid templates so custom portraits and 2D walkers render cleanly without manual UI tweaking."
+    "Preserves permissive MIT reuse for the C# Microkernel and Godot UI code while ensuring attribution and share-alike protection for official character writing and artwork.",
+    "Sets unambiguous licensing and 18+ SFW visual rules for community pull requests and mod packs."
   ],
   "risks": [
     "Contributors submitting third-party art/fonts in PRs must attest license compatibility in CI/PR templates."
@@ -32,5 +31,10 @@
     "IDEA-000005",
     "IDEA-000007"
   ],
-  "evidence": []
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:53:43Z",
+    "reason": "Owner explicitly approved dual licensing: MIT for code and CC-BY-SA-4.0 for official writing and art."
+  }
 }

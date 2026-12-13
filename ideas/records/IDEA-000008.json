@@ -2,13 +2,13 @@
   "schema_version": 1,
   "id": "IDEA-000008",
   "title": "Work Shifts, Money & Energy Scarcity Loop",
-  "summary": "Define a declarative job-shift, money, and energy economy so working coastal shifts funds dates and gifts while constraining how many hangouts or late-night crises the player can attend.",
+  "summary": "Tie scheduled work shifts, player_money, and player_energy into daily time-slot choices with rent-free staff housing, optional shift-skipping trade-offs (lost pay + reliability friction), and non-lethal exhaustion penalties (oversleeping/reduced morning recovery at 0 energy rather than game-over).",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
     "source": "Pre-Milestone-1 architecture gap audit extending world_state player_energy and player_money"
   },
-  "lifecycle_status": "decision_ready",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -31,5 +31,10 @@
     "IDEA-000001",
     "IDEA-000002"
   ],
-  "evidence": []
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:56:33Z",
+    "reason": "Owner approved coherent shift, money, and energy scarcity rules in the catalog reconciliation plan."
+  }
 }

@@ -11,9 +11,9 @@
     "IDEA-000010"
   ],
   "acceptance_criteria": [
-    "Each learned fact records learned_day, learned_slot, source_type (direct, phone, gossip, system), and optional source_char_id.",
-    "On DayEndedEvent, GossipModule shares eligible alibi/romantic facts only between active housemate pairs meeting the required gossip_trust threshold and emits FactLearnedEvent.",
-    "NPC-to-NPC friendship and gossip_trust initialize from starting_affinity_modifiers and clamp cleanly between 0 and 100."
+    "Each learned fact records learned_day, learned_slot, source_type (direct, phone, gossip, system), optional source_char_id, and shareability category (mundane, romantic, alibi).",
+    "On DayEndedEvent, GossipModule shares eligible romantic/alibi facts between active housemates with gossip_trust >= 70 (and triggers joint notes-comparison events at gossip_trust >= 80), capped at 1 hop per fact per night and at most 1 shared fact per pair per night to prevent instant house-wide cascades.",
+    "NPC-to-NPC friendship and gossip_trust initialize from starting_affinity_modifiers, shift dynamically in response to summer events and rivalries, and clamp between 0 and 100."
   ],
   "testing": {
     "status": "planned"

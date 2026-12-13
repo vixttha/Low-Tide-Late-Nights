@@ -8,11 +8,12 @@
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000006",
-    "IDEA-000007"
+    "IDEA-000007",
+    "IDEA-000014"
   ],
   "acceptance_criteria": [
     "GDScript UI and 2D world scripts interact with game state exclusively via GameBridge methods and [Signal] emissions without direct SQLite, JSON, or Ink file access.",
-    "GameBridge loads and caches external PNG avatars, portraits, and sprite sheets from content/base/ and mods/ via Image.LoadFromFile() without requiring Godot editor re-imports."
+    "GameBridge loads and caches external PNG assets from content/base/ and mods/ via Image.LoadFromFile(), applying crisp Nearest-neighbor filtering for 48x48-grid pixel-art world sprites/tiles and smooth Linear/mipmapped filtering for detailed modern-anime portraits and phone imagery."
   ],
   "testing": {
     "status": "planned"

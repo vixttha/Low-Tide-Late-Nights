@@ -9,11 +9,11 @@
   "idea_ids": [
     "IDEA-000005",
     "IDEA-000007",
-    "IDEA-000011"
+    "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "Validates character.json, schedule.json, messages.json, stories.json, and world packs against /schemas/*.schema.json, enforcing age >= 18 and snake_case ID consistency.",
-    "Official base-game characters load through the exact same ModLoader pipeline as user-installed folders in mods/.",
+    "Validates character.json, schedule.json, messages.json, stories.json, and world packs against /schemas/*.schema.json, enforcing age >= 18, snake_case ID consistency, and valid canonical location IDs.",
+    "Enforces a strict declarative data-only security boundary for mods/ (JSON, .ink, PNG only—rejecting or ignoring executable DLL/script payloads) while loading content/base/ through the exact same ModLoader pipeline.",
     "Malformed or duplicate-ID community mods log structured file/field diagnostics and are skipped without crashing startup."
   ],
   "testing": {

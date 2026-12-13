@@ -2,19 +2,20 @@
   "schema_version": 1,
   "id": "FEAT-000014",
   "title": "Full 10-12 Woman Master Summer Roster",
-  "summary": "Expand content/base/characters/ to the full 10-12 woman master roster with cross-roster affinity matrices, adult narrative arcs, SFW portraits, and 4-direction walk sprite sheets.",
+  "summary": "Expand content/base/characters/ to the full 10-12 woman master summer roster with cross-roster affinity matrices, adult narrative arcs, detailed modern-anime SFW portraits, and top-down pixel-art walk sprite sheets.",
   "kind": "capability",
   "lifecycle_status": "planned",
   "implementation_status": "planned",
   "idea_ids": [
     "IDEA-000003",
     "IDEA-000005",
-    "IDEA-000011"
+    "IDEA-000011",
+    "IDEA-000014"
   ],
   "acceptance_criteria": [
-    "10 to 12 complete base character folders exist in content/base/characters/ and pass full schema, schedule, message, and Ink validation.",
-    "Cross-character starting_affinity_modifiers and incompatible_housemates produce distinct group-chat dynamics across randomized 5-woman draws.",
-    "Each character includes Exclusive, Open Harem (or explicit refusal), Confrontation, and Day 90 finale narrative branches conforming to the 18+ SFW visual standard."
+    "10 to 12 complete base character folders exist in content/base/characters/ and pass full schema, schedule, message, story, and Ink validation.",
+    "Cross-character starting_affinity_modifiers and incompatible_housemates produce distinct group-chat and gossip dynamics across randomized 5-woman draws.",
+    "Each character includes Exclusive, Open Harem (or explicit refusal), Confrontation, and Day 90 finale branches paired with modern-anime portraits and pixel-art world sprites conforming to the 18+ strictly SFW visual standard."
   ],
   "testing": {
     "status": "planned"

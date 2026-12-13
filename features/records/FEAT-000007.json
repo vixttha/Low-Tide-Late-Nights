@@ -12,9 +12,9 @@
     "IDEA-000009"
   ],
   "acceptance_criteria": [
-    "Triggered message events enqueue once when non-repeatable, track read_by_player state, and apply reply stat/fact effects when answered.",
+    "Triggered message events enqueue once when non-repeatable, honor per-character texting_profile traits (response_delay_minutes, typing_speed_wpm, double_texts_when_anxious, leaves_read_receipts_on, punctuation_style), track read_by_player state, and apply reply stat/fact effects.",
     "Unanswered messages expiring after remaining_slots == 0 evaluate trigger_if_read_and_unanswered and apply on_ignored penalties.",
-    "Supports character-owned DMs, multi-participant house_group_chat threads, and photo-story posts that emit known_facts to viewing housemates."
+    "Supports character-owned DMs, multi-participant house_group_chat threads, pack-level shared events, and declarative stories.json photo-story posts that persist to SQLite and emit known_facts to viewing housemates."
   ],
   "testing": {
     "status": "planned"

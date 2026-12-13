@@ -2,13 +2,13 @@
   "schema_version": 1,
   "id": "IDEA-000010",
   "title": "Gossip Shareability Rules & Dynamic NPC Bond Shifts",
-  "summary": "Attach shareability categories and minimum gossip_trust thresholds to known_facts while letting NPC-to-NPC friendship and gossip_trust evolve dynamically across the 90-day summer.",
+  "summary": "Classify known_facts into mundane, romantic, and alibi shareability categories, reconcile gossip_trust tiers (70 for overnight fact sharing, 80 for joint alibi notes-comparison), cap propagation at 1 hop per fact per night (max 1 shared fact per pair per night), and update NPC-to-NPC bonds dynamically across the summer.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
     "source": "Pre-Milestone-1 architecture gap audit specifying GossipModule propagation rules"
   },
-  "lifecycle_status": "decision_ready",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -31,5 +31,10 @@
     "IDEA-000002",
     "IDEA-000004"
   ],
-  "evidence": []
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:56:33Z",
+    "reason": "Owner approved reconciled 70/80 gossip_trust tiers, fact shareability categories, 1-hop overnight anti-cascade limits, and dynamic NPC bond updates."
+  }
 }

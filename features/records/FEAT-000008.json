@@ -10,9 +10,9 @@
     "IDEA-000007"
   ],
   "acceptance_criteria": [
-    "Creates and migrates per-slot SQLite databases with WAL mode and foreign_keys enabled across all metadata, world, bond, fact, chat, story, pending-event, and Ink snapshot tables.",
-    "Creates crash-safe mid-summer checkpoint copies via atomic SQLite backup and maintains fast slot-card metadata summaries.",
-    "Compares save_meta.mod_manifest_json against currently loaded mods on load to surface missing-mod warnings without corrupting the save."
+    "Creates and migrates per-slot WAL-mode SQLite databases with foreign_keys enabled across metadata, world_state, character_state (with explicit in_active_roster isolation), npc_bonds, known_facts, chat_channels/messages, story_posts, pending_message_events, completed_events, and ink_snapshots tables.",
+    "Maintains user://saves/slots_index.json for instantaneous save-menu rendering, user://saves/global_profile.json for cross-slot meta-progression (such as Run 1 completion), and atomic SQLite BackupDatabase chapter checkpoints.",
+    "Compares save_meta.mod_manifest_json against currently loaded mods on load to surface non-crashing missing-mod warnings."
   ],
   "testing": {
     "status": "planned"

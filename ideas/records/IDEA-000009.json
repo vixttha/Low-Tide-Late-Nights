@@ -2,13 +2,13 @@
   "schema_version": 1,
   "id": "IDEA-000009",
   "title": "Smartphone Photo Stories & Tagged Receipts Feed",
-  "summary": "Extend the smartphone data model beyond text DMs and group chats with a declarative photo-stories feed where location and housemate tags generate known_facts when viewed by other characters.",
+  "summary": "Extend the smartphone data model with declarative stories.json triggers and a SQLite story_posts table where NPC photo stories, location tags, and tagged housemates emit known_facts when viewed by active housemates.",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
     "source": "Pre-Milestone-1 architecture gap audit connecting StoriesFeed.gd and story_filter.gdshader to backend schemas"
   },
-  "lifecycle_status": "decision_ready",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -32,5 +32,10 @@
     "IDEA-000004",
     "IDEA-000007"
   ],
-  "evidence": []
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:56:33Z",
+    "reason": "Owner approved the declarative smartphone photo-stories and tagged-receipts persistence model in the catalog reconciliation plan."
+  }
 }

@@ -12,9 +12,9 @@
     "IDEA-000005"
   ],
   "acceptance_criteria": [
-    "Includes 3 contrasting 18+ base characters (e.g., Maya Chen, Tessa Brook, Chloe Vance) with distinct texting styles and exclusive/open/secret harem boundaries.",
-    "All character JSON and .ink files pass SchemaValidator and Ink compilation in CI with zero warnings.",
-    "Supports a complete end-to-end 7-day playable loop demonstrating honest loyalty, secret double-dating suspicion, gossip propagation, and a confrontation scene."
+    "Configures a SeasonConfig preset (target_active_roster_size = 3, season_length_days = 7) using the standard engine modules with 3 contrasting 18+ base characters (e.g., Maya Chen, Tessa Brook, Chloe Vance).",
+    "All character JSON, stories, and .ink files pass SchemaValidator and Ink compilation in CI with zero warnings.",
+    "Supports an end-to-end 7-day playable loop demonstrating honest loyalty, secret double-dating suspicion, 1-hop overnight gossip propagation, confrontation resolution, and slice-end summary."
   ],
   "testing": {
     "status": "planned"

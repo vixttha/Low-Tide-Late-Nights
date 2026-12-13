@@ -11,9 +11,9 @@
     "IDEA-000005"
   ],
   "acceptance_criteria": [
-    "Numeric player bond stats (affection, trust, attraction, jealousy, suspicion) clamp between 0 and 100 on all mutations.",
-    "Open-harem eligibility enforces each character's open_harem_willingness, minimum trust/affection, honesty flags, and incompatible_housemates constraints.",
-    "Crossing a character's confrontation_threshold triggers a confrontation event, and Day 90 deterministically resolves the earned ending state without deadlocks."
+    "All five numeric bond stats (affection, trust, attraction, jealousy, suspicion) clamp 0-100 with distinct mechanical roles: affection/trust gate emotional intimacy, attraction separates platonic friend routes from romantic dating_unlabeled routes, and jealousy amplifies secret-harem suspicion gains or prompts open-harem boundary check-ins.",
+    "Deterministically transitions global relationship_mode across undecided, exclusive (1 committed partner), secret_harem (2+ romantic routes without mutual open consent), and open_harem (2+ consenting open partners obeying open_harem_willingness, min_trust, min_affection, and incompatible_housemates).",
+    "Crossing confrontation_threshold triggers a confrontation resolving into either high-trust accountability repair or estranged status (preventing daily confrontation loops), and reaching season end without an exclusive or open commitment resolves a deterministic Platonic/Solo Summer fallback ending."
   ],
   "testing": {
     "status": "planned"
