@@ -10,6 +10,7 @@ public sealed class GameKernelTests
     [Fact]
     public async Task InitializesAscendingAndShutsDownInReverseOrder()
     {
+        var cancellationToken = TestContext.Current.CancellationToken;
         var calls = new List<string>();
         var kernel = CreateKernel();
 
@@ -17,14 +18,14 @@ public sealed class GameKernelTests
         kernel.RegisterModule(new RecordingModule("early", 0, calls));
         kernel.RegisterModule(new RecordingModule("middle", 10, calls));
 
-        await kernel.InitializeAsync();
+        await kernel.InitializeAsync(cancellationToken);
 
         Assert.Equal(GameKernelState.Initialized, kernel.State);
         Assert.Equal(
             new[] { "init:early", "init:middle", "init:late" },
             calls);
 
-        await kernel.ShutdownAsync();
+        await kernel.ShutdownAsync(cancellationToken);
 
         Assert.Equal(GameKernelState.Stopped, kernel.State);
         Assert.Equal(
@@ -43,16 +44,17 @@ public sealed class GameKernelTests
     [Fact]
     public async Task ShutdownDetachesModuleOwnedEventSubscriptions()
     {
+        var cancellationToken = TestContext.Current.CancellationToken;
         var bus = new EventBus();
         var calls = 0;
         var kernel = new GameKernel(new KernelContext(bus, new Pcg32RandomService(7)));
         kernel.RegisterModule(new SubscribingModule(() => calls++));
 
-        await kernel.InitializeAsync();
+        await kernel.InitializeAsync(cancellationToken);
         bus.Publish(new Ping());
         Assert.Equal(1, calls);
 
-        await kernel.ShutdownAsync();
+        await kernel.ShutdownAsync(cancellationToken);
         bus.Publish(new Ping());
 
         Assert.Equal(1, calls);
@@ -61,6 +63,7 @@ public sealed class GameKernelTests
     [Fact]
     public async Task FailedInitializationRollsBackAndDetachesFailingModule()
     {
+        var cancellationToken = TestContext.Current.CancellationToken;
         var bus = new EventBus();
         var calls = new List<string>();
         var failedHandlerCalls = 0;
@@ -70,7 +73,7 @@ public sealed class GameKernelTests
         kernel.RegisterModule(new FailingModule(calls, () => failedHandlerCalls++));
 
         await Assert.ThrowsAsync<InvalidOperationException>(
-            () => kernel.InitializeAsync().AsTask());
+            () => kernel.InitializeAsync(cancellationToken).AsTask());
 
         bus.Publish(new Ping());
 
@@ -82,17 +85,18 @@ public sealed class GameKernelTests
     }
 
     [Fact]
-    public void CannotRegisterModulesAfterInitializationBegins()
+    public async Task CannotRegisterModulesAfterInitialization()
     {
+        var cancellationToken = TestContext.Current.CancellationToken;
         var kernel = CreateKernel();
         kernel.RegisterModule(new RecordingModule("one", 0, []));
 
-        var initialize = kernel.InitializeAsync();
+        var initialize = kernel.InitializeAsync(cancellationToken);
 
         Assert.Throws<InvalidOperationException>(
             () => kernel.RegisterModule(new RecordingModule("two", 1, [])));
 
-        initialize.AsTask().GetAwaiter().GetResult();
+        await initialize;
     }
 
     private static GameKernel CreateKernel() =>
