@@ -1,0 +1,22 @@
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Godot generated files
+.godot/
+.import/
+
+# Local save data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: low-tide-ci
+  cancel-in-progress: false
+
+jobs:
+  build-test:
+    name: Build, test, and validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore
+        run: dotnet restore LowTide.sln
+
+      - name: Build
+        run: dotnet build LowTide.sln --configuration Release --no-restore
+
+      - name: Test
+        run: dotnet test LowTide.sln --configuration Release --no-build --no-restore
+
+      - name: Validate JSON files
+        run: python3 tools/validate_json.py

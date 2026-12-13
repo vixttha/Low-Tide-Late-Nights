@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/vixttha/Low-Tide-Late-Nights/main/schemas/messages.schema.json",
+  "title": "Smartphone messages and channel data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["channels"],
+  "properties": {
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "type", "participants", "messages"],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["dm", "house_group_chat"]
+          },
+          "participants": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "sender", "body"],
+              "properties": {
+                "id": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "sender": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "body": {
+                  "type": "string",
+                  "maxLength": 4000
+                },
+                "trigger_day": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "trigger_slot": {
+                  "$ref": "common.schema.json#/$defs/timeSlot"
+                },
+                "expires_after_slots": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "repeatable": {
+                  "type": "boolean",
+                  "default": false
+                },
+                "reply_effects": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["target_id", "stat", "amount"],
+                    "properties": {
+                      "target_id": {"$ref": "common.schema.json#/$defs/id"},
+                      "stat": {"type": "string", "minLength": 1},
+                      "amount": {"type": "integer"}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

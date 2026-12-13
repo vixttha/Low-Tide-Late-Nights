@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LowTide.Core", "src\LowTide.Core\LowTide.Core.csproj", "{F4C76E68-3EA2-4AC8-A782-90E242D74F15}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LowTide.Core.Tests", "tests\LowTide.Core.Tests\LowTide.Core.Tests.csproj", "{A73B84E0-15DC-4C57-A7C5-5B6B0D7AF665}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {F4C76E68-3EA2-4AC8-A782-90E242D74F15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {F4C76E68-3EA2-4AC8-A782-90E242D74F15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {F4C76E68-3EA2-4AC8-A782-90E242D74F15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {F4C76E68-3EA2-4AC8-A782-90E242D74F15}.Release|Any CPU.Build.0 = Release|Any CPU
+        {A73B84E0-15DC-4C57-A7C5-5B6B0D7AF665}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {A73B84E0-15DC-4C57-A7C5-5B6B0D7AF665}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {A73B84E0-15DC-4C57-A7C5-5B6B0D7AF665}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {A73B84E0-15DC-4C57-A7C5-5B6B0D7AF665}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

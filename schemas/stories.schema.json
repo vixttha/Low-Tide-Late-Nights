@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/vixttha/Low-Tide-Late-Nights/main/schemas/stories.schema.json",
+  "title": "Photo story posts and fact-sharing metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["posts"],
+  "properties": {
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "author_id", "caption", "asset", "known_facts"],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "author_id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "caption": {
+            "type": "string",
+            "maxLength": 1000
+          },
+          "asset": {
+            "$ref": "common.schema.json#/$defs/relativePath"
+          },
+          "visibility": {
+            "type": "string",
+            "enum": ["participants", "housemates", "public"]
+          },
+          "known_facts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["fact_id", "category"],
+              "properties": {
+                "fact_id": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "category": {
+                  "type": "string",
+                  "enum": ["mundane", "romantic", "alibi"]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

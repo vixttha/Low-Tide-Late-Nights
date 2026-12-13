@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/vixttha/Low-Tide-Late-Nights/main/schemas/character.schema.json",
+  "title": "Character data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "display_name",
+    "age",
+    "pronouns",
+    "portrait",
+    "sprite_sheet",
+    "texting_profile",
+    "starting_affinity_modifiers",
+    "incompatible_housemates",
+    "open_harem_willingness"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "display_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "age": {
+      "type": "integer",
+      "minimum": 18
+    },
+    "pronouns": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["subject", "object", "possessive", "reflexive"],
+      "properties": {
+        "subject": {"type": "string", "minLength": 1},
+        "object": {"type": "string", "minLength": 1},
+        "possessive": {"type": "string", "minLength": 1},
+        "reflexive": {"type": "string", "minLength": 1}
+      }
+    },
+    "portrait": {
+      "$ref": "common.schema.json#/$defs/relativePath"
+    },
+    "sprite_sheet": {
+      "$ref": "common.schema.json#/$defs/relativePath"
+    },
+    "texting_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "response_delay_minutes",
+        "typing_speed_wpm",
+        "double_texts_when_anxious",
+        "leaves_read_receipts_on",
+        "punctuation_style"
+      ],
+      "properties": {
+        "response_delay_minutes": {"type": "integer", "minimum": 0},
+        "typing_speed_wpm": {"type": "integer", "minimum": 1, "maximum": 300},
+        "double_texts_when_anxious": {"type": "boolean"},
+        "leaves_read_receipts_on": {"type": "boolean"},
+        "punctuation_style": {"type": "string", "minLength": 1, "maxLength": 40}
+      }
+    },
+    "starting_affinity_modifiers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": -100,
+        "maximum": 100
+      },
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      }
+    },
+    "incompatible_housemates": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "open_harem_willingness": {
+      "type": "boolean"
+    },
+    "min_trust": {
+      "$ref": "common.schema.json#/$defs/bondValue"
+    },
+    "min_affection": {
+      "$ref": "common.schema.json#/$defs/bondValue"
+    },
+    "confrontation_threshold": {
+      "$ref": "common.schema.json#/$defs/bondValue"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 4000
+    }
+  }
+}
