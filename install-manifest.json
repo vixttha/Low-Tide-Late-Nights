@@ -1,0 +1,197 @@
+{
+  "source": "vixttha/Lydite-Test-Vault-Template",
+  "source_commit": "87d25d80d3154d295052412b64b29a0f0f152c27",
+  "version": "v0.0.4",
+  "target_repository": "vixttha/Low-Tide-Late-Nights",
+  "target_branch": "Lydite-Test-Vault",
+  "profile": "catalog and selected C#, Python, Bash language fixtures; no workflows",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "path": ".gitignore",
+      "sha": "43ae0e2a6c6d8fca34872506ca0f2e64194fec7c",
+      "mode": "100644"
+    },
+    {
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "sha": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "source_path": "docs/testing.md",
+      "path": "docs/testing.md",
+      "sha": "68941b2020c6898d4f775e8a6775931a9287433f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/bash/GUIDE.md",
+      "path": "languages/bash/GUIDE.md",
+      "sha": "31e9986e1f9650e7c87891282881b2cd825fe015",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/bash/metadata.json",
+      "path": "languages/bash/metadata.json",
+      "sha": "32cd300c4fb0bc1772c5e72b6407ceaf78c10907",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/bash/tests/contract.sh",
+      "path": "languages/bash/tests/contract.sh",
+      "sha": "e24a84ff03f3d6174f85487f6ba30cd1c5ffe7ba",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/csharp/GUIDE.md",
+      "path": "languages/csharp/GUIDE.md",
+      "sha": "67c6cfc8af4679679d19d78cf66f60265a5721fe",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/csharp/global.json",
+      "path": "languages/csharp/global.json",
+      "sha": "4c4c3ae5ed709aa83aa03569d2c1f6792c553165",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/csharp/metadata.json",
+      "path": "languages/csharp/metadata.json",
+      "sha": "c770fdf32db18d2d212f8f7642bf0c5e39ae53dc",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/csharp/tests/Contracts.csproj",
+      "path": "languages/csharp/tests/Contracts.csproj",
+      "sha": "474e49ecec920639bb308e75121b25fa5a816c91",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/csharp/tests/Program.cs",
+      "path": "languages/csharp/tests/Program.cs",
+      "sha": "dc027a48e3e778b195becc56d3b39a4b7ba5343f",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/python/GUIDE.md",
+      "path": "languages/python/GUIDE.md",
+      "sha": "7444c716c76c6124f9ed7bd1fce99b35ae0af045",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/python/metadata.json",
+      "path": "languages/python/metadata.json",
+      "sha": "2c4cef741512d632532546aac868a239382535be",
+      "mode": "100644"
+    },
+    {
+      "source_path": "languages/python/tests/test_contract.py",
+      "path": "languages/python/tests/test_contract.py",
+      "sha": "bb2310a3877089f42df8227673788c6814b54eb1",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/CHANGELOG.md",
+      "path": "test-vault/CHANGELOG.md",
+      "sha": "0130479bd9e286a7c96cd0ac2f1c5dcfef246f23",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/LICENSE",
+      "path": "test-vault/LICENSE",
+      "sha": "30e65839065c0ea88ca00a2de47d65de4313e154",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/README.md",
+      "path": "test-vault/README.md",
+      "sha": "bb724b7dc82105edbfc9c21994ded675a7c885de",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/UPGRADE.md",
+      "path": "test-vault/UPGRADE.md",
+      "sha": "478431b0da3372a13e6d08c1a266cb08278c25ca",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/case-and-receipt.md",
+      "path": "test-vault/case-and-receipt.md",
+      "sha": "36b450234cb3f59d3fdcccaeaac13cf26e9572b1",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/cases.md",
+      "path": "test-vault/cases.md",
+      "sha": "2a2bf6dd95c2c3cc5cfe8d25e4e013d1d90204e4",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/evidence.md",
+      "path": "test-vault/evidence.md",
+      "sha": "a1370a5792f5fa507eb16888fd32ad2f6362f94c",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/examples/shared-evidence/README.md",
+      "path": "test-vault/examples/shared-evidence/README.md",
+      "sha": "a98dd7368688bc8acfd5e74c8eb45aa06287fba3",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/examples/shared-evidence/app.mjs",
+      "path": "test-vault/examples/shared-evidence/app.mjs",
+      "sha": "03bb4caebfe6ae728c0778bfa616306a2436ff7e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/examples/shared-evidence/app.test.mjs",
+      "path": "test-vault/examples/shared-evidence/app.test.mjs",
+      "sha": "0dad2e8adf21614012cc16703ceeae1c4e27429d",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/examples/shared-evidence/case.json",
+      "path": "test-vault/examples/shared-evidence/case.json",
+      "sha": "1260096538987ef0cc7c854afde25768b5f08ada",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/examples/shared-evidence/check.py",
+      "path": "test-vault/examples/shared-evidence/check.py",
+      "sha": "29c723aedfa6d4e97608479ea77aed00474b81f7",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/source_commit.py",
+      "path": "test-vault/source_commit.py",
+      "sha": "c42301b65e19fbcbeb14deb19595878aa1cbc99b",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/validate_catalog.py",
+      "path": "test-vault/validate_catalog.py",
+      "sha": "38d0fbc405705df142ed85987e0819963baa1728",
+      "mode": "100644"
+    },
+    {
+      "source_path": "starter/test-vault/verify_receipts.py",
+      "path": "test-vault/verify_receipts.py",
+      "sha": "4252aeee9989248c9fb36493643e8d8e961e844e",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tools/inventory.py",
+      "path": "tools/inventory.py",
+      "sha": "9772bb64448691d30707d176232b7154d5cd6d84",
+      "mode": "100644"
+    },
+    {
+      "source_path": "tools/native_outcomes.py",
+      "path": "tools/native_outcomes.py",
+      "sha": "1075856131190b3991984a52a7a3a530f84f44f1",
+      "mode": "100644"
+    }
+  ],
+  "validation": "selected upstream blob IDs and modes compared; no execution evidence"
+}
