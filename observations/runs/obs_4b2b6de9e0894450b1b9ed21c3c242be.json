@@ -1,0 +1,32 @@
+{
+  "coverage": "complete",
+  "expected_head": "9b781671363e1ff20eacac0203335edac4b86a3c",
+  "id": "obs_4b2b6de9e0894450b1b9ed21c3c242be",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-13T11:30:54.348Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "Authenticated GitHub REST branch inventory for repository ID 1494910811; two identical page reads; linked owner account vixttha has admin permission.",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-13T11:30:53.706Z"
+  },
+  "recorded_at": "2026-12-13T11:30:54.348Z",
+  "refs": {
+    "A.R.C.H": "9b781671363e1ff20eacac0203335edac4b86a3c",
+    "Brand-Identity": "f8ce919a6fc8c475f25ab45b2140a8a77b081397",
+    "Provenistem": "f9d23497d1fd917b14dc8caca06df4d18057103c",
+    "Veraphify": "aaaf4cf251da76aeea20f0c9c79d54899c049408",
+    "main": "09d1fe796df3ae08262967dd46e540c91a785e3c",
+    "readme-hq": "d25ba9550b9c16973d536b3952a17e5144303712"
+  },
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1,
+  "source": "github:rest"
+}

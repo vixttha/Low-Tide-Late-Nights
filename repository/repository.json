@@ -1,0 +1,12 @@
+{
+  "canonical_branch": "A.R.C.H",
+  "default_branch": "main",
+  "id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "installed_at": "2026-12-13T11:30:54.348Z",
+  "provider": "github",
+  "provider_id": 1494910811,
+  "repository": "vixttha/Low-Tide-Late-Nights",
+  "schema_version": 1,
+  "source_revision": "f8325416758a4b7e58fd7eb670bef5b997fd7285",
+  "workspace_id": "ws_b470fa7cb9e2436b965bf455e7fa0614"
+}

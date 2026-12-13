@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-13T11:30:54.348Z",
+  "historical_role": "Unknown",
+  "id": "br_12bf4685c2aa4914b90d6c1933652ca8",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_4b2b6de9e0894450b1b9ed21c3c242be",
+  "last_seen": "2026-12-13T11:30:54.348Z",
+  "name": "Veraphify",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "aaaf4cf251da76aeea20f0c9c79d54899c049408"
+}
