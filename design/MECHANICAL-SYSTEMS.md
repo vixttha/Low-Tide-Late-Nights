@@ -38,3 +38,7 @@ Population probabilities 25/35/25/15 for 5/6/7/8, conditional twin weight 1.25, 
 
 ## Tooling
 Code Stack and Lydite are independent workspaces; they do not become game dependencies. Public GitHub-hosted runners only for approved execution. Accidental milestone-1-foundation PR #1 is closed/unmerged; branch preserved pending formal A.R.C.H retirement. Do not resume implementation.
+
+## Detailed character intelligence
+
+[Character Intelligence Design, Revision 1](CHARACTER-INTELLIGENCE.md) specifies the three interconnected brain, emotion and relationship responsibilities, worked examples and planned verification cases. It is a paper specification; tuning defaults remain proposed.
