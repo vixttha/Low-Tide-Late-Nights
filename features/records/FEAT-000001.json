@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000001",
+  "title": "C# Microkernel Host & Priority Event Bus",
+  "summary": "Implement GameKernel, IKernelContext, ISystemModule lifecycle management, cancellable priority-ordered EventBus, and a deterministic save-seeded IRandomService in LowTide.Core.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000006"
+  ],
+  "acceptance_criteria": [
+    "LowTide.Core compiles on .NET 8 with zero references to Godot assemblies.",
+    "GameKernel initializes registered ISystemModule instances in ascending LoadOrder and shuts them down in reverse order while detaching all owner event subscriptions.",
+    "EventBus executes subscribers in descending priority order and halts dispatch immediately when an ICancellableEvent is cancelled.",
+    "Seeded IRandomService produces identical sequences across repeated headless test runs given the same seed."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

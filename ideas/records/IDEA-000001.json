@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000001",
+  "title": "90-Day Coastal Staff-House Social Sim",
+  "summary": "Set Low Tide, Late Nights over a finite 90-day summer job in a coastal resort town, blending a live smartphone OS, face-to-face visual-novel hangouts, and 2D walkable maps.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Initial game concept specification (Game_Concept_Ideas.txt) fusing Phone-First Social Circle and The 90-Day Lease"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "core-premise",
+    "world-loop",
+    "slice-of-life"
+  ],
+  "benefits": [
+    "A hard 90-day summer countdown gives every daily time slot weight and prevents cozy slice-of-life pacing from stalling.",
+    "Combining physical hangout slots with asynchronous late-night texting keeps narrative tension active between work shifts."
+  ],
+  "risks": [
+    "Requires careful pacing across 90 days (360 time slots) so mid-summer weeks neither drag nor starve the player of events."
+  ],
+  "related_ideas": [
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000008"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Approved as the foundational premise and title setting for Low Tide, Late Nights."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000013",
+  "title": "Separate Networked / Cloud Backend Server",
+  "summary": "Host the simulation state, gossip graph, and persistence layer in an external local HTTP/WebSocket daemon or remote cloud server separate from the Godot game process.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "human",
+    "source": "Frontend/backend/kernel architectural evaluation in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "rejected",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "low",
+  "complexity": "high",
+  "categories": [
+    "architecture",
+    "backend"
+  ],
+  "benefits": [
+    "Could facilitate optional cloud save syncing or a hosted mod directory in the future."
+  ],
+  "risks": [
+    "Introduces localhost port conflicts, OS firewall prompts, serialization latency, and dual-process crash states for a single-player offline game.",
+    "A mandatory cloud backend breaks offline play and incurs ongoing hosting costs."
+  ],
+  "related_ideas": [
+    "IDEA-000006",
+    "IDEA-000007"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Rejected for core gameplay in favor of an in-process C# backend library inside the Godot 4 .NET process (IDEA-000006)."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000010",
+  "title": "5-of-12 Roster Draft & Onboarding Survey Selector",
+  "summary": "Capture Day 1 player identity/pronouns and draw 5 active housemates via onboarding-weighted selection on Run 1 or player-pinned Draft Mode on Run 2+.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000003"
+  ],
+  "acceptance_criteria": [
+    "Stores player display name and pronoun tokens for dialogue substitution across DMs and Ink scenes.",
+    "Run 1 selects 5 distinct women from the loaded roster pool weighted by Day 1 onboarding choices using the seeded RNG.",
+    "Completion of a full 90-day run unlocks Draft Mode, allowing 1-2 guaranteed housemate picks while randomizing remaining house slots."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

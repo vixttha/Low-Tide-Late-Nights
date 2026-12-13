@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000007",
+  "title": "Smartphone Messaging, Read-Receipt & Stories Engine",
+  "summary": "Trigger and resolve conditional 1-on-1 DMs, house group-chat events, pack-level shared messages, expiring replies with on_ignored penalties, and photo-story receipt facts.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000004",
+    "IDEA-000009"
+  ],
+  "acceptance_criteria": [
+    "Triggered message events enqueue once when non-repeatable, track read_by_player state, and apply reply stat/fact effects when answered.",
+    "Unanswered messages expiring after remaining_slots == 0 evaluate trigger_if_read_and_unanswered and apply on_ignored penalties.",
+    "Supports character-owned DMs, multi-participant house_group_chat threads, and photo-story posts that emit known_facts to viewing housemates."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

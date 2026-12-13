@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000021",
+  "title": "Autonomous 2D NPC Walkers, Audio & Weather Shaders",
+  "summary": "Populate 2D maps with NpcWalker.gd nodes positioned by ScheduleResolver using runtime mod sprite sheets, paired with time_of_day.gdshader, rain_ripples.gdshader, and AudioManager.gd.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000006",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Active housemates spawn at their ScheduleResolver locations each time slot and animate 4-direction walk/idle cycles loaded from external base or mod PNG sprite sheets.",
+    "time_of_day.gdshader and rain_ripples.gdshader dynamically reflect morning, afternoon, golden-hour evening, late-night, and rainy/stormy world states.",
+    "AudioManager.gd crossfades coastal ambient loops, weather audio, BGM, and smartphone vibration/notification cues."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

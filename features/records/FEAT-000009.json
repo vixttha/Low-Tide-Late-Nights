@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000009",
+  "title": "JSON Schema Validator & Dogfooded Mod Loader",
+  "summary": "Load and validate both content/base/ and community mods/ against JSON Schema v2020-12 definitions and cross-file integrity rules, skipping malformed mods with actionable error reports.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000007",
+    "IDEA-000011"
+  ],
+  "acceptance_criteria": [
+    "Validates character.json, schedule.json, messages.json, stories.json, and world packs against /schemas/*.schema.json, enforcing age >= 18 and snake_case ID consistency.",
+    "Official base-game characters load through the exact same ModLoader pipeline as user-installed folders in mods/.",
+    "Malformed or duplicate-ID community mods log structured file/field diagnostics and are skipped without crashing startup."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

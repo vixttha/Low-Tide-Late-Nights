@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000006",
+  "title": "Godot 4 .NET + Pure C# Microkernel Architecture",
+  "summary": "Enforce a strict one-way split between a pure .NET 8 headless backend (LowTide.Core with GameKernel, EventBus, ISystemModule, Ink, SQLite, JSON) and a Godot 4 presentation frontend (GDScript, 2D maps, GLSL shaders) bridged exclusively through GameBridge.cs.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Blueprint 1 + in-process Microkernel architecture approved in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "architecture",
+    "microkernel",
+    "godot-dotnet"
+  ],
+  "benefits": [
+    "Zero Godot imports in LowTide.Core enable millisecond CLI unit tests and 1,000-summer balance simulations on free GitHub Actions runners.",
+    "Priority-ordered EventBus and ISystemModule contracts isolate Clock, Gossip, Schedule, Economy, and Phone systems cleanly for contributors and total-conversion mods."
+  ],
+  "risks": [
+    "Requires disciplined signal/command wiring in GameBridge.cs and careful runtime compilation setup for Ink scripts."
+  ],
+  "related_ideas": [
+    "IDEA-000007",
+    "IDEA-000012",
+    "IDEA-000013"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Approved over pure web/Electron and dual-engine setups to support native 2D walkable maps alongside a decoupled, testable C# simulation engine."
+  }
+}

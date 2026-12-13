@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000002",
+  "title": "Emergent Exclusive, Secret Harem & Earned Open Harem Routes",
+  "summary": "Allow player honesty, time allocation, and housemate boundaries to organically steer playthroughs into Exclusive, high-stakes Secret Harem, or diplomatic Open Harem dynamics without a rigid start-menu toggle.",
+  "kind": "product",
+  "origin": {
+    "created_by": "joint",
+    "source": "Initial game concept specification (Game_Concept_Ideas.txt) defining monogamous vs multi-romance progression"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "romance-routes",
+    "game-design",
+    "agency"
+  ],
+  "benefits": [
+    "Supports wildly different tonal experiences in one systemic sandbox: deep 1-on-1 intimacy, psychological alibi juggling, or honest multi-partner diplomacy.",
+    "Respects character autonomy through per-character open_harem_willingness and incompatible_housemates rules."
+  ],
+  "risks": [
+    "Route state transitions and Day 90 endings can deadlock or feel ambiguous without deterministic state-machine thresholds."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000005"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Approved so solo players can naturally choose between focusing on one woman or pursuing secret/open harem routes."
+  }
+}

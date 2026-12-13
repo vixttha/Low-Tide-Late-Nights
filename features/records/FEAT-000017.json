@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000017",
+  "title": "Smartphone OS Overlay & Shaders",
+  "summary": "Build the Godot 4 smartphone UI (PhoneShell, DmThreadView, GroupChatView, StoriesFeed, NotificationToast) with WPM-driven typing indicators, read receipts, and frosted-glass/photo shaders.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000004",
+    "IDEA-000009"
+  ],
+  "acceptance_criteria": [
+    "Renders scrollable 1-on-1 DM threads, multi-woman house group chats, and photo stories with dynamic bubble sizing and unread badge counts.",
+    "Simulates per-character typing delays from texting_profile.typing_speed_wpm and marks messages read when opened by the player.",
+    "Applies frosted_glass.gdshader behind the active phone overlay and story_filter.gdshader on in-game story photos."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

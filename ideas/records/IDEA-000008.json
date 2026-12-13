@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000008",
+  "title": "Work Shifts, Money & Energy Scarcity Loop",
+  "summary": "Define a declarative job-shift, money, and energy economy so working coastal shifts funds dates and gifts while constraining how many hangouts or late-night crises the player can attend.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Pre-Milestone-1 architecture gap audit extending world_state player_energy and player_money"
+  },
+  "lifecycle_status": "decision_ready",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "high",
+  "complexity": "medium",
+  "categories": [
+    "economy",
+    "world-loop",
+    "game-design"
+  ],
+  "benefits": [
+    "Connects the player_energy and player_money columns already in slot_schema.sql to meaningful daily scheduling trade-offs.",
+    "Creates grounded reasons why saying yes to a 2 AM pier drive can cause oversleeping or fatigue the next morning."
+  ],
+  "risks": [
+    "Overly punishing energy drain can turn a narrative social sim into repetitive stat grinding if shift/rest balance is too tight."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002"
+  ],
+  "evidence": []
+}

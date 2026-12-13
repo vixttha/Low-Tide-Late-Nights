@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000013",
+  "title": "3-Woman 7-Day Playable Vertical Slice Pack",
+  "summary": "Ship complete character profiles, autonomous schedules, conditional DMs/group chats, photo stories, and branching .ink hangout/confrontation scenes for the initial 3 contrasting women.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000003",
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Includes 3 contrasting 18+ base characters (e.g., Maya Chen, Tessa Brook, Chloe Vance) with distinct texting styles and exclusive/open/secret harem boundaries.",
+    "All character JSON and .ink files pass SchemaValidator and Ink compilation in CI with zero warnings.",
+    "Supports a complete end-to-end 7-day playable loop demonstrating honest loyalty, secret double-dating suspicion, gossip propagation, and a confrontation scene."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000012",
+  "title": "Hybrid Electron + Godot 4 Dual-Engine Runtime",
+  "summary": "Run TypeScript + Electron for the smartphone UI alongside Godot 4 for 2D walkable maps within the same desktop build.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "human",
+    "source": "Stack comparison exploration in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "rejected",
+  "implementation_status": "not_planned",
+  "testing": {
+    "status": "untested"
+  },
+  "importance": "medium",
+  "complexity": "very_high",
+  "categories": [
+    "architecture",
+    "engine-selection"
+  ],
+  "benefits": [
+    "Would allow HTML/CSS Flexbox chat layouts while still using Godot's 2D tilemap editor."
+  ],
+  "risks": [
+    "Creates a brittle cross-process IPC bridge between TypeScript and GDScript.",
+    "Doubles RAM/download footprint and complicates local setup for open-source contributors."
+  ],
+  "related_ideas": [
+    "IDEA-000006"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Rejected in favor of a unified Godot 4 .NET runtime with a pure C# backend (IDEA-000006)."
+  }
+}

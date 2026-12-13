@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000006",
+  "title": "Relationship State Machine & Finale Resolver",
+  "summary": "Manage bond stat clamping, incompatible_housemates checks, organic transitions across Exclusive, Secret Harem, and Open Harem modes, confrontation thresholds, and Day 90 ending selection.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Numeric player bond stats (affection, trust, attraction, jealousy, suspicion) clamp between 0 and 100 on all mutations.",
+    "Open-harem eligibility enforces each character's open_harem_willingness, minimum trust/affection, honesty flags, and incompatible_housemates constraints.",
+    "Crossing a character's confrontation_threshold triggers a confrontation event, and Day 90 deterministically resolves the earned ending state without deadlocks."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

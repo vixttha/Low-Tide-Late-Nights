@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000009",
+  "title": "Smartphone Photo Stories & Tagged Receipts Feed",
+  "summary": "Extend the smartphone data model beyond text DMs and group chats with a declarative photo-stories feed where location and housemate tags generate known_facts when viewed by other characters.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Pre-Milestone-1 architecture gap audit connecting StoriesFeed.gd and story_filter.gdshader to backend schemas"
+  },
+  "lifecycle_status": "decision_ready",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "medium",
+  "complexity": "medium",
+  "categories": [
+    "smartphone-os",
+    "social-simulation",
+    "modding"
+  ],
+  "benefits": [
+    "Backs the planned StoriesFeed UI and Polaroid shader with first-class JSON triggers and SQLite persistence.",
+    "Delivers organic 'receipts exist' moments when a housemate posts a photo from a hangout the player claimed not to attend."
+  ],
+  "risks": [
+    "Adds an extra optional asset/JSON surface per character mod if not kept optional with clean text/filter fallbacks."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000004",
+    "IDEA-000007"
+  ],
+  "evidence": []
+}

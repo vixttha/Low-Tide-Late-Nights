@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000007",
+  "title": "Dogfooded Zero-Code Modding & Per-Slot SQLite Saves",
+  "summary": "Load all official base characters in content/base/ through the exact same declarative JSON/Ink/PNG mod pipeline as community mods/, backed by self-contained WAL-mode SQLite save files per slot.",
+  "kind": "architecture",
+  "origin": {
+    "created_by": "joint",
+    "source": "Open-source modding and SQLite slot schema design in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "modding",
+    "persistence",
+    "sqlite",
+    "open-source"
+  ],
+  "benefits": [
+    "Dogfooding the mod loader guarantees community character mods never break silently as the engine evolves.",
+    "One SQLite .db per save slot enables instant unread-badge queries across thousands of chat lines, atomic BackupDatabase checkpoints, and mod-drift warnings."
+  ],
+  "risks": [
+    "External PNG and .ink loading in Godot requires custom runtime asset caching outside Godot's build-time .import pipeline."
+  ],
+  "related_ideas": [
+    "IDEA-000003",
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000011"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Adopted so anyone can download, play, inspect saves, and add custom characters without modifying engine code."
+  }
+}

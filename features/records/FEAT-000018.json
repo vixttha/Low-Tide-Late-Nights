@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000018",
+  "title": "Visual Novel Hangout & Confrontation Stage",
+  "summary": "Implement HangoutStage.tscn and PortraitLayer.gd in Godot 4 for face-to-face hangouts, multi-character confrontations, and Day 90 finales driven by InkRunner.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000002",
+    "IDEA-000005"
+  ],
+  "acceptance_criteria": [
+    "Displays location backdrops, smooth expression crossfades across portrait mood tags (neutral, amused, guarded, tense), dialogue log history, and branching player choices.",
+    "Allows incoming urgent phone notifications to buzz visibly during an active hangout scene, creating live tension.",
+    "Cleanly transitions back to the active world/time-slot loop and triggers an atomic auto-save checkpoint upon scene completion."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

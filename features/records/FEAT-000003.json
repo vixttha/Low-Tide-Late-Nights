@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000003",
+  "title": "Declarative Condition Evaluator",
+  "summary": "Evaluate JSON rule arrays safely without eval() across world, rel, fact, roster, and npc_bond condition scopes.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000003",
+    "IDEA-000004",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Supports ==, !=, >=, <=, >, and < comparison operators on world, rel, and npc_bond scopes without dynamic code execution.",
+    "Fact conditions accurately verify both has and lacks predicates against a target character's known_facts set.",
+    "Roster conditions verify whether a character ID is present in or absent from the current save's 5-woman active roster, safely returning false when querying non-drafted characters."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

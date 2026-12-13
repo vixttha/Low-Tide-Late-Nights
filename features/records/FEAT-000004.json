@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000004",
+  "title": "Autonomous NPC Schedule & Location Resolver",
+  "summary": "Resolve each active housemate's current location, activity, and interruptibility per time slot by evaluating priority-sorted conditional overrides before weekday/weekend defaults.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000004"
+  ],
+  "acceptance_criteria": [
+    "Overrides sort deterministically by descending priority so high-priority emotional states (such as locking a bedroom door at high suspicion) supersede weather and routine slots.",
+    "Falls back cleanly to weekday or weekend routine entries for morning, afternoon, evening, and late_night.",
+    "Resolved location IDs validate against the canonical world locations manifest."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

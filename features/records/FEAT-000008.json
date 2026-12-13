@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000008",
+  "title": "Per-Slot SQLite Save Repository & Atomic Checkpoints",
+  "summary": "Persist each save slot in a self-contained WAL-mode SQLite database with schema migrations, chat/story history, Ink snapshots, BackupDatabase checkpoints, and mod-drift detection.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Creates and migrates per-slot SQLite databases with WAL mode and foreign_keys enabled across all metadata, world, bond, fact, chat, story, pending-event, and Ink snapshot tables.",
+    "Creates crash-safe mid-summer checkpoint copies via atomic SQLite backup and maintains fast slot-card metadata summaries.",
+    "Compares save_meta.mod_manifest_json against currently loaded mods on load to surface missing-mod warnings without corrupting the save."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

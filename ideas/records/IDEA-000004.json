@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000004",
+  "title": "Asymmetric Knowledge, Phone Receipts & Autonomous Gossip",
+  "summary": "Track exactly which facts each woman knows and who told her, pairing smartphone read receipts, ignored-text penalties, and behind-the-scenes NPC gossip networks.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Asymmetric information and phone-layer design in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "critical",
+  "complexity": "high",
+  "categories": [
+    "social-simulation",
+    "smartphone-os",
+    "ai-behavior"
+  ],
+  "benefits": [
+    "Turns passive choices like leaving a DM on read while on another date into first-class gameplay consequences.",
+    "Source-tracked known_facts enable grounded confrontation dialogue based on whether a woman saw something directly or heard it from a trusted roommate."
+  ],
+  "risks": [
+    "Unfiltered gossip propagation can cause runaway suspicion cascades unless gated by gossip_trust thresholds and fact shareability tags."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000009",
+    "IDEA-000010"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Adopted as the core social-tension mechanic preventing slice-of-life gameplay from feeling passive or consequence-free."
+  }
+}

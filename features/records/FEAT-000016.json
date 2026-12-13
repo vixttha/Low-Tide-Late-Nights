@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000016",
+  "title": "InkRunner & Runtime .ink Mod Compiler",
+  "summary": "Compile raw .ink scripts from base content and community mods on boot, bind C# stat/fact external functions, stream dialogue lines and mood tags to Godot, and persist story state snapshots.",
+  "kind": "integration",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000005",
+    "IDEA-000006",
+    "IDEA-000007"
+  ],
+  "acceptance_criteria": [
+    "Modified or newly added mod .ink files compile cleanly at startup with line-accurate error reporting on syntax errors.",
+    "Ink scripts can query bond stats/known_facts and mutate stats/facts through bound C# external functions.",
+    "Mid-scene Ink runtime state serializes into and restores from the SQLite ink_snapshots table without losing branch context."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000002",
+  "title": "90-Day Clock, Weather & Economy Module",
+  "summary": "Manage the 90-day summer calendar across four daily time slots (morning, afternoon, evening, late_night), weekday/weekend transitions, weather rolls, shift payouts, energy drain/recovery, and overnight suspicion decay.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Advancing from late_night increments the day counter to morning, triggers overnight suspicion decay per active character profile, and publishes DayEndedEvent.",
+    "Weekday and weekend detection deterministically resolves across Days 1 through 90 and marks summer completion after Day 90.",
+    "Work shifts and paid activities update player_money and clamp player_energy between 0 and 100 according to declarative job/activity rules."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

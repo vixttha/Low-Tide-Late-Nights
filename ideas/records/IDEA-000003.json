@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000003",
+  "title": "Rotating 5-of-12 Summer Roster & Run 2+ Draft Mode",
+  "summary": "Populate each 90-day save with 5 active housemates drawn from a master pool of 10-12 distinct women, unlocking a targeted Draft Mode on subsequent playthroughs.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Owner roster replayability concept in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "high",
+  "complexity": "medium",
+  "categories": [
+    "replayability",
+    "cast-roster",
+    "progression"
+  ],
+  "benefits": [
+    "Keeps screen time focused on 5 housemates per run while multiplying replay value across different 5-woman combinations.",
+    "Run 2+ Draft Mode lets returning players guarantee 1-2 favorite women without making house chemistry completely static."
+  ],
+  "risks": [
+    "Cross-character messages and group-chat triggers must check active roster presence so absent characters are never referenced."
+  ],
+  "related_ideas": [
+    "IDEA-000001",
+    "IDEA-000002",
+    "IDEA-000007"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Adopted to reward multiple playthroughs and multi-slot save experimentation."
+  }
+}

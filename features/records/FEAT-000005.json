@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000005",
+  "title": "Asymmetric Knowledge & Autonomous Gossip Engine",
+  "summary": "Record source-tracked known_facts per character and propagate gossip-eligible facts overnight between active housemates whose gossip_trust meets shareability thresholds.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000004",
+    "IDEA-000010"
+  ],
+  "acceptance_criteria": [
+    "Each learned fact records learned_day, learned_slot, source_type (direct, phone, gossip, system), and optional source_char_id.",
+    "On DayEndedEvent, GossipModule shares eligible alibi/romantic facts only between active housemate pairs meeting the required gossip_trust threshold and emits FactLearnedEvent.",
+    "NPC-to-NPC friendship and gossip_trust initialize from starting_affinity_modifiers and clamp cleanly between 0 and 100."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

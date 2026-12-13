@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000010",
+  "title": "Gossip Shareability Rules & Dynamic NPC Bond Shifts",
+  "summary": "Attach shareability categories and minimum gossip_trust thresholds to known_facts while letting NPC-to-NPC friendship and gossip_trust evolve dynamically across the 90-day summer.",
+  "kind": "feature",
+  "origin": {
+    "created_by": "joint",
+    "source": "Pre-Milestone-1 architecture gap audit specifying GossipModule propagation rules"
+  },
+  "lifecycle_status": "decision_ready",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "high",
+  "complexity": "medium",
+  "categories": [
+    "social-simulation",
+    "ai-behavior",
+    "gossip"
+  ],
+  "benefits": [
+    "Prevents NPCs from gossiping trivial facts while ensuring alibi contradictions propagate reliably between close roommates.",
+    "Allows two women pursuing the player to grow closer as confidantes or drift into rivalry based on summer events."
+  ],
+  "risks": [
+    "Requires clear naming/schema conventions so community modders know how to mark custom facts as gossip-eligible."
+  ],
+  "related_ideas": [
+    "IDEA-000002",
+    "IDEA-000004"
+  ],
+  "evidence": []
+}

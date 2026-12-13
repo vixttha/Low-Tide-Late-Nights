@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "FEAT-000012",
+  "title": "Harbor Street Locations, Jobs & World Events Data",
+  "summary": "Author base-game declarative JSON manifests for Harbor Street locations, summer work shifts, weather schedules, shared group-chat packs, and milestone summer festivals.",
+  "kind": "capability",
+  "lifecycle_status": "planned",
+  "implementation_status": "planned",
+  "idea_ids": [
+    "IDEA-000001",
+    "IDEA-000008"
+  ],
+  "acceptance_criteria": [
+    "Defines canonical Harbor Street locations (Staff House rooms, Boardwalk Cafe, Marina Pier, Bookstore, Lighthouse Bar, Beach) with indoor/outdoor metadata.",
+    "Defines summer job shifts and hangout activities with balanced money payouts and energy costs.",
+    "Includes shared summer calendar events including Day 1 move-in, Day 45 Mid-Summer Bonfire, and Day 90 departure triggers."
+  ],
+  "testing": {
+    "status": "planned"
+  },
+  "evidence": [],
+  "release_membership": "NOT_ASSERTED"
+}

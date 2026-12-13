@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "IDEA-000005",
+  "title": "Mature 18+ Adult Themes with Strictly SFW Visuals",
+  "summary": "Target an 18+ mature narrative tone addressing real adult stakes, boundaries, alcohol, and emotional fallout while keeping all visual art strictly SFW (tasteful intimacy and fade-to-black).",
+  "kind": "product",
+  "origin": {
+    "created_by": "human",
+    "source": "Owner content-rating directive in Game_Concept_Ideas.txt"
+  },
+  "lifecycle_status": "adopted",
+  "implementation_status": "planned",
+  "testing": {
+    "status": "planned"
+  },
+  "importance": "high",
+  "complexity": "low",
+  "categories": [
+    "tone",
+    "narrative",
+    "content-policy"
+  ],
+  "benefits": [
+    "Allows realistic adult writing (career burnout, student debt, toxic communication, consent, honest vs deceptive relationships) without explicit NSFW content.",
+    "Keeps the open-source repository safe to host publicly, stream, and accept community contributions."
+  ],
+  "risks": [
+    "Community mod guidelines and schema validators must explicitly enforce age >= 18 and SFW visual boundaries."
+  ],
+  "related_ideas": [
+    "IDEA-000002",
+    "IDEA-000007",
+    "IDEA-000011"
+  ],
+  "evidence": [],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-13T11:24:03Z",
+    "reason": "Adopted per owner requirement that the game be 18+ mature without explicit NSFW visuals."
+  }
+}
