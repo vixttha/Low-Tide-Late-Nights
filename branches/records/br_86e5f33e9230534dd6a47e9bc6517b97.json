@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-14T11:24:38.619Z",
+  "historical_role": "Unknown",
+  "id": "br_86e5f33e9230534dd6a47e9bc6517b97",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_04bbf68ca353c59a99e019a45c401a3d",
+  "last_seen": "2026-12-14T11:24:38.619Z",
+  "name": "LTLN-Reusable-character-template-v0.0.0.1",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "38eda2ea9d38615a007ec090e2cd9b234403f74a"
+}

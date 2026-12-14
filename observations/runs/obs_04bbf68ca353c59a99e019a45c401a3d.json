@@ -1,0 +1,36 @@
+{
+  "coverage": "complete",
+  "expected_head": "61fea3c4ac391f846e997a3706e7474e3d73e677",
+  "id": "obs_04bbf68ca353c59a99e019a45c401a3d",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-14T11:24:38.619Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "Owner-requested manual synchronization; two identical GitHub connector REST branch inventory reads for repository ID 1494910811. Reserved blank LTLN character template and current Provenistem roadmap included. Canonical A.R.C.H head observed before publishing refresh.",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-14T11:24:37.652Z"
+  },
+  "recorded_at": "2026-12-14T11:24:38.619Z",
+  "refs": {
+    "A.R.C.H": "61fea3c4ac391f846e997a3706e7474e3d73e677",
+    "Brand-Identity": "f8ce919a6fc8c475f25ab45b2140a8a77b081397",
+    "Code-Stack": "7b417909b24879ced164c3a96dfe837f2499b1b8",
+    "LTLN-Reusable-character-template-v0.0.0.1": "38eda2ea9d38615a007ec090e2cd9b234403f74a",
+    "Lydite-Test-Vault": "b993c797be44ab391167033f664f793b74a5035d",
+    "Provenistem": "b0dc8e0c7d0eb08603c7b05982a2c94a5ecd8892",
+    "Veraphify": "aaaf4cf251da76aeea20f0c9c79d54899c049408",
+    "main": "09d1fe796df3ae08262967dd46e540c91a785e3c",
+    "milestone-1-foundation": "b8bb56211ae16b09124f748db445664b01512c53",
+    "readme-hq": "d25ba9550b9c16973d536b3952a17e5144303712"
+  },
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1,
+  "source": "github:rest"
+}
