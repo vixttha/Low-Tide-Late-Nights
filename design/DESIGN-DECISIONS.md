@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design Decision Register, Revision 5
+# Low Tide, Late Nights — Design Decision Register, Revision 6
 
 **Planning only.** Reconciled December 13, 2026 against all 14 idea records, all 22 feature records, three design documents at 6389ccab29b7a9f704ddb0fe54211a1b0c6062fe, and the original planning transcript (Pasted text(1).txt, user answer ranges noted below). Later owner corrections take precedence over the older transcript. No development, asset generation, new catalog IDs, release or qualification authorized.
 
@@ -218,7 +218,7 @@ Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink
 
 ## 6. Use this register
 
-When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner authorized the empty LTLN template workspace and this synchronization/audit only; development remains frozen.
+When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner authorized the current cohesive creative-direction reconsideration and paper audit; development remains frozen.
 
 
 ## 7. World design package reconciliation — Revision 2
@@ -239,3 +239,8 @@ When expanding a feature: first read its canonical record, this register and app
 ## 10. Reserved template component and whole-project design audit — Revision 5
 
 Owner confirmed the LTLN-native reusable template component will be built alongside the game later. [Reserved empty branch](https://github.com/vixttha/Low-Tide-Late-Nights/tree/LTLN-Reusable-character-template-v0.0.0.1) at 38eda2ea9d38615a007ec090e2cd9b234403f74a. No files, inherited history, release or implementation. [Design completion roadmap](DESIGN-COMPLETION-ROADMAP.md) records all 22 remaining feature deliverables, 11 unresolved decision packages (O10 resolved), and recommended paper sequence. Existing 134 decision rows, 126 planned cases and licensing policy unchanged. No protected creative workspace created.
+
+
+## 11. Cohesive creative direction — Revision 6
+
+Owner correction: do not proceed directly to individually designing the thirteen women. Warm atmosphere, town geography/culture, residence, actual gameplay and ensemble must be designed together, with the setting and playable life establishing context for the official roster. [Cohesive Creative Direction](COHESIVE-CREATIVE-DIRECTION.md) supplies researched setting candidates, residence and gameplay proposals, identity prompts and a design-level consistency review. This supersedes earlier recommendations to start individual sheets next; preserves all recorded votes and 20 headings. Race/ethnicity/nationality fields proposed explicitly; country, names, nationalities, culture mix, house/map and final activities not approved. O10 policy and all implementation/testing statuses unchanged. No new game or template implementation.

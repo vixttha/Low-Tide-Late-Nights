@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design completion roadmap, Revision 1
+# Low Tide, Late Nights — Design completion roadmap, Revision 2
 
 December 14, 2026. Paper-design inventory and synchronization only. Baseline 6ceb9407a1fe0c722abd8ac4fd3c3243ac49049b. All 14 idea records (12 adopted, 2 rejected) and 22 feature records inspected at that revision; all feature lifecycle/implementation/testing statuses planned. All ten live heads inspected; recursive file inventories for seven auxiliary/game branches, Provenistem and A.R.C.H; empty template root/contents verified previously. No runtime, native validator, source qualification, release or advanced testing. No new ideas/features, implementation authorization or new product scope. [Decision register](DESIGN-DECISIONS.md) remains canonical for owner decisions; roadmap is sequencing guidance, not a new approval gate.
 
@@ -57,11 +57,12 @@ No open PRs. Branch roles above are descriptive project planning, not new A.R.C.
 ## Decision packages still open (eleven, not another questionnaire)
 O01 player identity; O02 town; O03 residence; O04 optional player business ownership; O05 health scope; O06 debt/credit; O07 phone game catalog/rewards; O08 official roster; O09 audio/voice; O11 distribution/first release; O12 optional graphical editor. O10 resolved policy with legal release prerequisites. Do not reopen the 40 votes or 72 question dispositions; no new owner votes recorded by this audit.
 
-## Recommended order (paper only)
-A. Set creative foundation: player identity, town/residence concepts and protected creative location. Draft a roster-wide diversity/compatibility matrix in that location, then 13 actual sheets and review; town context and occupations constrain designs. Generic public placeholders only. Owner reviews creative packages rather than 260 repetitive votes.
-B. Complete content catalogs and balance: actual activity/job/food/item/venue/event options, narrative coverage, game rules, optional scope choices. Tie every entry to the shared contracts. 
-C. Complete visual, sound and UI design: town maps/layouts on paper, character production specs, pixel/anime consistency, phone/menus/interactions/accessibility, music/voice decision.
-D. Finalize technical paper architecture: core/event/conditions, template-to-game interface, save/migration, mod security, version/packaging and performance budgets. Code Stack research to pin compatible choices; implementation and tests wait.
-E. Assemble master GDD from linked authoritative documents (not duplicate versions); review all 22 features, open decisions, consistency, content production scope and 126 planned cases. Define future representative slice and development roadmap. No approval of development from this audit.
+## Recommended order (paper only; revised owner direction)
 
-The next best task is A: player and setting foundation with the 13 women as the largest creative deliverable. B–D can be elaborated on paper without building anything, under subsequent instructions. No arbitrary completion percentage, no new implementation authorization.
+A. Cohesive creative foundation: [setting and gameplay reconciliation](COHESIVE-CREATIVE-DIRECTION.md). Compare location/country/culture, emotional atmosphere, residence premise, local and visitor origins, player role, meaningful daily gameplay. Do not begin isolated individual character sheets.
+B. Design town and residence spatial relationships together with concrete activities/jobs/items/events and a small recurring gameplay library. Walk through example days, weeks and seasonal transitions; iterate setting and ensemble-level role needs. Resolve O01–O07 where relevant, propose rather than assume. No new scope or actual asset production.
+C. Once setting, residence and playable experience form a coherent reviewed foundation, design original ensemble collectively, then 13 individual sheets in authorized protected workspace. Explicit cultural identity fields and compatibility; no racial stereotypes, quotas or mechanical ethnicity effects; no premature names.
+D. Complete visual, audio, UI and technical paper contracts using the actual setting/content dependencies; research compatible stack, no code/testing. Retain O09/O11/O12 choices.
+E. Assemble master GDD referencing authoritative designs, review all 22 features and 126 planned scenarios, future representative validation scope and development roadmap. Development and reserved template branch remain frozen until explicit authorization.
+
+This sequence replaces the earlier "women next" recommendation, not the locked cast or any prior decision. Iterate A–B together; creative foundation review before C is a design dependency, not a new bureaucratic gate. No arbitrary overall percent.

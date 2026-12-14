@@ -1,4 +1,4 @@
-# Reusable character authoring sheet — Revision 1
+# Reusable character authoring sheet — Revision 2
 
 Copy this blank sheet for each featured character in an authorized creative workspace. Follow [Reusable Character Design Standard](CHARACTER-DESIGN-STANDARD.md). This is a fillable Markdown paper template, not a playable data package. Keep the exact 20 headings, replace bracketed prompts with meaningful details, refer to canonical values rather than duplicating them. Mark optional fields none with reason or unresolved; no placeholder counts as complete. Do not put unpublished official biographies, art or scripts into public branches. Generic community creators retain their chosen rights.
 
@@ -13,7 +13,7 @@ Copy this blank sheet for each featured character in an authorized creative work
 
 ## 01. Name, age and core identity
 
-**Fill in:** Stable template ID; display name/pronouns; adult age at chapter start and birthday policy; identity premise; self-image; public introduction; invariant vs generated fields.
+**Fill in:** Stable template ID; display name/pronouns; adult age at chapter start and birthday policy; identity premise; self-image; public introduction; invariant vs generated fields. Proposed explicit fields: self-identified race (multiple/unspecified), ethnicity/heritage, nationality/citizenship, birthplace, hometown.
 
 - Authored stable details: [fill]
 - Generated options or context-dependent behavior: [fill or justified not applicable]
@@ -73,7 +73,7 @@ Copy this blank sheet for each featured character in an authorized creative work
 
 ## 06. Background, family and personal history
 
-**Fill in:** Authored history chronology; important people and typed links; culture and lived context; past events and personal interpretations; source/initial audience; known versus secret facts.
+**Fill in:** Authored history chronology; important people and typed links; culture and lived context; proposed ancestry/family origins, cultural upbringing, languages, personal heritage experience and town connection; past events and personal interpretations; source/initial audience; known versus secret facts.
 
 - Authored stable details: [fill]
 - Generated options or context-dependent behavior: [fill or justified not applicable]
@@ -255,6 +255,7 @@ Copy this blank sheet for each featured character in an authorized creative work
 ## Final review (administrative)
 - [ ] All 20 exact parts complete; optional none explained; no critical placeholders.
 - [ ] Identity, chronology, goals and voice coherent; independent life and nonromantic outcomes.
+- [ ] Proposed cultural identity fields considered separately from physical appearance; no demographic stereotypes or mechanical modifiers; character belongs to the reviewed setting/residence/activity foundation.
 - [ ] Shared brain, emotion, knowledge, activity, relationship, generation and ending contracts respected.
 - [ ] Linked members independent; counterpart absence supported where optional; no hidden knowledge or forced agreement.
 - [ ] Pixel/anime identity consistent; wardrobe, expressions, fallback and asset plan present.

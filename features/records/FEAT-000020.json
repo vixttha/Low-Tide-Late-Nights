@@ -16,7 +16,8 @@
     "Homes accommodate player and assigned women, support shared/private rooms, furniture and privacy boundaries.",
     "Travel time and location state remain consistent during movement, transitions and skips.",
     "Walk-up interaction enters detailed anime presentation; phone navigation does not corrupt player position or time.",
-    "Proposed paper design: design/WORLD-SIMULATION.md §§3–4 gives capacity-aware modular residence, privacy, egress, furniture and connected town travel graph. Creative town/house identity and final map geometry remain pending."
+    "Proposed paper design: design/WORLD-SIMULATION.md §§3–4 gives capacity-aware modular residence, privacy, egress, furniture and connected town travel graph. Creative town/house identity and final map geometry remain pending.",
+    "Proposed creative reconciliation in design/COHESIVE-CREATIVE-DIRECTION.md: compare geographic/cultural candidates, design a warm recognizable town and residence together with actual activity opportunities and ensemble context; geography and final layouts remain open."
   ],
   "testing": {
     "status": "planned"
