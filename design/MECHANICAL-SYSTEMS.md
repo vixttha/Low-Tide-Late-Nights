@@ -49,12 +49,16 @@ Code Stack and Lydite are independent workspaces; they do not become game depend
 
 ## Consolidated design decisions
 
-[Design Decision Register, Revision 3](DESIGN-DECISIONS.md) preserves the confirmed categories and 40 reconciliation answers, resolves the redundant 72-question questionnaire into decisions versus design work, and maps all 22 features to remaining deliverables. Read before proposing further questions. No change to implementation or testing status.
+[Design Decision Register, Revision 4](DESIGN-DECISIONS.md) preserves the confirmed categories and 40 reconciliation answers, resolves the redundant 72-question questionnaire into decisions versus design work, and maps all 22 features to remaining deliverables. Read before proposing further questions. No change to implementation or testing status.
 
 ## World simulation
 
-[World Simulation Design, Revision 1](WORLD-SIMULATION.md) specifies generation, time, household and town/economy contracts, with proposed balancing and 24 planned cases. See [Decision Register, Revision 3](DESIGN-DECISIONS.md) for outstanding creative decisions. All implementation statuses remain planned.
+[World Simulation Design, Revision 1](WORLD-SIMULATION.md) specifies generation, time, household and town/economy contracts, with proposed balancing and 24 planned cases. See [Decision Register, Revision 4](DESIGN-DECISIONS.md) for outstanding creative decisions. All implementation statuses remain planned.
 
 ## Player experience and replayability
 
 [Player Experience and Replayability Design, Revision 1](PLAYER-EXPERIENCE-REPLAY.md) expands smartphone OS, phone games, progression, endings/continuation and actual post-game causal analysis using verified technical documentation and developer/research references. All new parameters remain proposals; O07 open, O10 policy resolved. 30 planned scenarios only.
+
+## Reusable character design
+
+[Reusable Character Design Standard](CHARACTER-DESIGN-STANDARD.md), [blank authoring sheet](CHARACTER-DESIGN-TEMPLATE.md) and [generic paper review](CHARACTER-TEMPLATE-REVIEW.md) preserve the exact 20-part contract and map it to shared simulation, narrative, asset and mod responsibilities. Template complete on paper; 13 official designs remain open (O08). No runtime schema/loader or assets created.

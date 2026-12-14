@@ -16,7 +16,8 @@
     "Validate adult age, references, required metadata, asset paths, dependency conflicts, size limits and schema versions; reject invalid content with actionable diagnostics.",
     "No arbitrary DLL or GDScript execution in standard character mods; restricted narrative operations must use authoritative commands.",
     "Only instantiate selected characters; no fixed template-library cap is asserted, subject to practical storage and resource limits.",
-    "Standard mod manifests declare attribution, source, license and dependencies; creators retain their rights, official references do not authorize copying, and loader validation does not certify ownership. See LLLN-LIC-001."
+    "Standard mod manifests declare attribution, source, license and dependencies; creators retain their rights, official references do not authorize copying, and loader validation does not certify ownership. See LLLN-LIC-001.",
+    "Paper field contract in design/CHARACTER-DESIGN-STANDARD.md separates immutable templates, generated circumstances, runtime state and scoped views; shared official/community versioned identities, references and validation stages; final executable schema and loader remain planned."
   ],
   "testing": {
     "status": "planned"

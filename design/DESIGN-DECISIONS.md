@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design Decision Register, Revision 3
+# Low Tide, Late Nights — Design Decision Register, Revision 4
 
 **Planning only.** Reconciled December 13, 2026 against all 14 idea records, all 22 feature records, three design documents at 6389ccab29b7a9f704ddb0fe54211a1b0c6062fe, and the original planning transcript (Pasted text(1).txt, user answer ranges noted below). Later owner corrections take precedence over the older transcript. No development, asset generation, new catalog IDs, release or qualification authorized.
 
@@ -193,12 +193,12 @@ These are decision packages, not claims that all future choices have been exhaus
 | FEAT-000006 | Detailed draft | Emotional and directional relationship mechanics, tuning, agreement and ending contracts. |
 | FEAT-000007 | Detailed draft | Channel lifecycle, actual text/visibility, phone integration detailed in Player Experience §1; final layouts/content remain. |
 | FEAT-000008 | Partial, replay contract detailed | Player experience design §5 proposes state+journal, conceptual tables and privacy; final SQLite schema, migration/recovery and long-run storage remain. |
-| FEAT-000009 | Partial | Shared character package schema, safe mods and dependencies. |
+| FEAT-000009 | Partial, paper character contract detailed | Reusable Character Design Standard specifies field groups, ownership, references and compatibility; final machine schema/loader and runtime security validation remain. |
 | FEAT-000010 | Detailed draft | World simulation design §1 specifies selection, links, circumstances, arrivals and onboarding; template inputs and final weights remain. |
-| FEAT-000011 | Planned | Consolidate actual future validation requirements, 106 paper scenarios; no qualification. |
+| FEAT-000011 | Planned | Consolidate actual future validation requirements, 126 paper scenarios; no qualification. |
 | FEAT-000012 | Detailed draft | World simulation design §§3–4 expands household, town, employment, economy and events; full content catalog and balancing remain. |
 | FEAT-000013 | Deferred design | Representative validation scope only after whole design; no prototype authorization. |
-| FEAT-000014 | Incomplete | All 13 full individual designs under locked standard; zero completed sheets. |
+| FEAT-000014 | Template complete on paper; roster incomplete | Reusable exact 20-part sheet, field mapping and generic examples complete; all 13 individual sheets remain unfinished (O08). |
 | FEAT-000015 | Partial | Presentation bridge, asset cache, wardrobe/expression resolution and formats. |
 | FEAT-000016 | Detailed draft | Authored intent model exists; dialogue corpus, event catalog, personal milestones and localization still open. |
 | FEAT-000017 | Detailed draft | Player experience design §§1–2 proposes native phone shell, 16 apps, 5 game sketches, NPC competition and bounded optional rewards; O07 and final UX/content remain open. |
@@ -214,11 +214,11 @@ Cross-cutting deliverables: complete master GDD; reconcile acceptance criteria w
 
 Current proposals: population weights 25/35/25/15, twin multiplier 1.25, May 25–June 15 start window, normal 24-minute real-time day, 5-minute logical idle decision cadence, background batching only with equivalent outcomes, 128 active episodic memories, 14-day ordinary recall half-life, evidence thresholds 0.35/0.65, utility weights and emotional half-lives, activity duration ranges, 48x96 sprite and 1024x1536 portrait starting dimensions. See detailed designs for exact context. None are universal owner-approved numbers; old 70/80 gossip tiers are superseded by the source-aware proposed system, not mandatory. Do not change historical owner decision records to pretend a different vote occurred.
 
-Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA + 24 WLD + 30 PXR scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory was refreshed and the foundation withdrawn/frozen in commit 2f4b94194adc3dde760648c23f282e1b9edb506d; native retirement gate remains pending. README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work.
+Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA + 24 WLD + 30 PXR + 20 CT scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory was refreshed and the foundation withdrawn/frozen in commit 2f4b94194adc3dde760648c23f282e1b9edb506d; native retirement gate remains pending. README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work.
 
 ## 6. Use this register
 
-When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner's current research request authorizes this bounded paper-design expansion only; development remains frozen.
+When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner's current template assignment authorizes this bounded paper-design expansion only; development remains frozen.
 
 
 ## 7. World design package reconciliation — Revision 2
@@ -229,3 +229,8 @@ When expanding a feature: first read its canonical record, this register and app
 ## 8. Player experience and replayability — Revision 3
 
 [Player Experience and Replayability Design](PLAYER-EXPERIENCE-REPLAY.md) reconciles five systems with existing feature IDs and primary sources S01–S15. 30 additional paper scenarios, 106 total. No new owner votes; O07 proposed game catalog/reward model remains open; O10 resolved policy preserved. Next work: 13 individual character sheets (protected creative content location must be owner-authorized), final art/audio/UX and technical contracts, master GDD. All game implementation/testing statuses remain planned.
+
+
+## 9. Reusable character design template — Revision 4
+
+[Standard](CHARACTER-DESIGN-STANDARD.md) · [Blank sheet](CHARACTER-DESIGN-TEMPLATE.md) · [Paper review](CHARACTER-TEMPLATE-REVIEW.md). Exact FEAT-000014 20-part standard preserved, shared official/community field contract mapped, 20 additional planned cases (126 total). O08 remains unresolved; no official designs, artwork, scripts, schema/loader code or runtime tests. O10 policy intact. Next: owner-authorized protected location for the 13 actual creative sheets; no new workspace created. All prior decisions and implementation statuses preserved.
