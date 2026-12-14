@@ -14,7 +14,8 @@
     "Later arrivals equal cast size minus initial count (2–7); selected cast is locked; house capacity accommodates player and assigned occupants.",
     "Rarity affects selection only; both/either/neither twins possible with configurable conditional weighting; returning preferences influence rather than guarantee ordinary selection.",
     "Onboarding stores identity/pronouns and supports settings and separate exact-cast mod-testing mode. Numerical weights and timing remain proposals.",
-    "Weighted population sizes, compatibility, variety and generated starting connections are confirmed; paired or independent twin arrivals and distinct histories must remain possible. Exact weights remain proposals."
+    "Weighted population sizes, compatibility, variety and generated starting connections are confirmed; paired or independent twin arrivals and distinct histories must remain possible. Exact weights remain proposals.",
+    "Proposed paper design: design/WORLD-SIMULATION.md §1 defines deterministic bounded generation, distinct cast/arrival states, soft weighting, linked groups, initial histories and failure handling; no new owner approval asserted."
   ],
   "testing": {
     "status": "planned"

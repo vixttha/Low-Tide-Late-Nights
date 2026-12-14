@@ -15,7 +15,8 @@
     "Shared activity definitions declare participants, location, duration, prerequisites, reservations and effects; player and NPCs can initiate/decline/reschedule.",
     "Households support furniture, shared/private rooms, privacy, chores and configurable expense arrangements; vacant beds remain consistently allocated.",
     "Seasonal traditions and emergent circumstances create events; avoid fixed mandatory Day 45/90 events or unconditional rent-free housing.",
-    "Confirmed mixed room arrangements, player and NPC room customization, autonomous invitations, group meals, individual/group dates, dynamic routines, supply/demand economy and immediate/delayed/lasting consequences. Optional player business ownership, health and debt scope remain unresolved."
+    "Confirmed mixed room arrangements, player and NPC room customization, autonomous invitations, group meals, individual/group dates, dynamic routines, supply/demand economy and immediate/delayed/lasting consequences. Optional player business ownership, health and debt scope remain unresolved.",
+    "Proposed paper design: design/WORLD-SIMULATION.md §§3–4 defines capacity/consent, room swaps, chore/expense rules, business lifecycle, staffing, stock, ledger, bounded market and events. Optional business ownership, health and debt remain open."
   ],
   "testing": {
     "status": "planned"

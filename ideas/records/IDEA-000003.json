@@ -21,7 +21,7 @@
     "progression"
   ],
   "benefits": [
-    "Rarity affects eligibility and selection probability, never character worth or quality.",
+    "Rarity affects selection probability only, never eligibility, character worth or quality; genuine eligibility constraints are independent of rarity.",
     "Returning-character preferences influence selection without guarantees in ordinary play."
   ],
   "risks": [

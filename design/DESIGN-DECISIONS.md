@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design Decision Register, Revision 1
+# Low Tide, Late Nights — Design Decision Register, Revision 2
 
 **Planning only.** Reconciled December 13, 2026 against all 14 idea records, all 22 feature records, three design documents at 6389ccab29b7a9f704ddb0fe54211a1b0c6062fe, and the original planning transcript (Pasted text(1).txt, user answer ranges noted below). Later owner corrections take precedence over the older transcript. No development, asset generation, new catalog IDs, release or qualification authorized.
 
@@ -186,7 +186,7 @@ These are decision packages, not claims that all future choices have been exhaus
 | Feature | Paper maturity | Next required deliverable |
 | --- | --- | --- |
 | FEAT-000001 | Partial | Module contracts, event ordering, deterministic randomness, fault recovery. |
-| FEAT-000002 | Partial | Calendar dates/speed, sleep, pause, fast-forward, chapter boundaries. |
+| FEAT-000002 | Detailed draft | World simulation design §2 specifies calendar, pacing, sleep, skips and boundaries; final tuning and ending UX remain. |
 | FEAT-000003 | Partial | Typed safe conditions, evaluation bounds and visibility rules. |
 | FEAT-000004 | Detailed draft | Finalize needs/goals/action catalog and tuning; see character intelligence and activity design. |
 | FEAT-000005 | Detailed draft | Evidence/recall/disclosure schema, balance and example content; see both designs. |
@@ -194,9 +194,9 @@ These are decision packages, not claims that all future choices have been exhaus
 | FEAT-000007 | Detailed draft | Channel lifecycle, actual text/visibility, phone integration and UX. |
 | FEAT-000008 | Partial | SQLite schema, save/restore, version migration, archive and review contracts. |
 | FEAT-000009 | Partial | Shared character package schema, safe mods and dependencies. |
-| FEAT-000010 | Partial | Cast generator weights, linked identities, starting history, arrivals and onboarding. |
-| FEAT-000011 | Planned | Consolidate actual future validation requirements, 52 paper scenarios; no qualification. |
-| FEAT-000012 | Partial | Detailed activity contract exists; town, household, economy and events still need specifications. |
+| FEAT-000010 | Detailed draft | World simulation design §1 specifies selection, links, circumstances, arrivals and onboarding; template inputs and final weights remain. |
+| FEAT-000011 | Planned | Consolidate actual future validation requirements, 76 paper scenarios; no qualification. |
+| FEAT-000012 | Detailed draft | World simulation design §§3–4 expands household, town, employment, economy and events; full content catalog and balancing remain. |
 | FEAT-000013 | Deferred design | Representative validation scope only after whole design; no prototype authorization. |
 | FEAT-000014 | Incomplete | All 13 full individual designs under locked standard; zero completed sheets. |
 | FEAT-000015 | Partial | Presentation bridge, asset cache, wardrobe/expression resolution and formats. |
@@ -204,7 +204,7 @@ These are decision packages, not claims that all future choices have been exhaus
 | FEAT-000017 | Partial | Smartphone UX, app list, games and rewards. |
 | FEAT-000018 | Partial | Interaction layouts, expression mappings, group scenes and timing. |
 | FEAT-000019 | Partial | Player creation, settings, progression, endings and actual post-game analysis UX. |
-| FEAT-000020 | Partial | Town map and residence layout, collision/travel, privacy. |
+| FEAT-000020 | Partial, concept specified | World simulation design §§3–4 proposes room capacity, access and town graph; final map, layouts, tile geometry and creative approval remain. |
 | FEAT-000021 | Partial | Visual/audio production specs, wardrobes, animations, lighting and weather. |
 | FEAT-000022 | Partial | Compatible stack review, packaging, content separation and distribution. |
 
@@ -214,8 +214,13 @@ Cross-cutting deliverables: complete master GDD; reconcile acceptance criteria w
 
 Current proposals: population weights 25/35/25/15, twin multiplier 1.25, May 25–June 15 start window, normal 24-minute real-time day, 5-minute logical idle decision cadence, background batching only with equivalent outcomes, 128 active episodic memories, 14-day ordinary recall half-life, evidence thresholds 0.35/0.65, utility weights and emotional half-lives, activity duration ranges, 48x96 sprite and 1024x1536 portrait starting dimensions. See detailed designs for exact context. None are universal owner-approved numbers; old 70/80 gossip tiers are superseded by the source-aware proposed system, not mandatory. Do not change historical owner decision records to pretend a different vote occurred.
 
-Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory/retirement, README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work; not part of this change.
+Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA + 24 WLD scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory/retirement, README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work; not part of this change.
 
 ## 6. Use this register
 
-When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not authorize any further work while owner has paused development/planning expansion.
+When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner's latest instruction to follow the process authorizes this bounded world-design reconciliation only; development remains frozen.
+
+
+## 7. World design package reconciliation — Revision 2
+
+[World Simulation Design, Revision 1](WORLD-SIMULATION.md) elaborates FEAT-000002/010/012/020 with 24 additional planned cases. All 10 original categories, 40 answers, 72 questionnaire dispositions and 12 open packages preserved. O02/O03 now have proposed district/residence concepts, not final creative decisions; O04/O05/O06 remain optional unresolved scopes. Corrected IDEA-000003's stale benefit wording: rarity affects selection probability only, not eligibility. No new owner answer inferred. Next detailed paper-design work: smartphone OS, progression/endings/review, then individual character sheets and technical/creative production specs. No game development authorized.
