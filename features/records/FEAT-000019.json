@@ -14,7 +14,8 @@
     "Ordinary returning-character preferences influence generation without guaranteeing a particular cast; exact picks are limited to explicit mod testing.",
     "Save cards show actual roster, chapter time and relevant world status; missing content warnings are clear and non-crashing.",
     "Support focused/relaxed play, optional objectives, adjustable pacing, journals, notifications, accessibility and appropriate guidance.",
-    "After explicit conclusion, review recorded private conversations, decisions, causes and outcomes; no omniscient leakage into continuing play."
+    "After explicit conclusion, review recorded private conversations, decisions, causes and outcomes; no omniscient leakage into continuing play.",
+    "Preserve major player decisions, optional routine automation, context-sensitive notification settings, exploration/maps/schedules and readable emotional cues without revealing private thoughts. Meaningful unlocks expand variety without repetitive grind or rarity-based quality advantages."
   ],
   "testing": {
     "status": "planned"

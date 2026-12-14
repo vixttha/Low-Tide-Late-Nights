@@ -25,7 +25,8 @@
     "Information and memories produce meaningful consequences even without player presence."
   ],
   "risks": [
-    "Avoid fixed universal thresholds and instantaneous cascades; preserve provenance and contextual uncertainty."
+    "Avoid fixed universal thresholds and instantaneous cascades; preserve provenance and contextual uncertainty.",
+    "Historical 70/80 gossip-trust tiers in the original decision reason are superseded as current design requirements; source-aware confidence, independent evidence and bounded sharing are the proposed current mechanics. Preserve decision history; see design/DESIGN-DECISIONS.md and design/MEMORY-CONVERSATION-ACTIVITIES.md."
   ],
   "related_ideas": [
     "IDEA-000002",

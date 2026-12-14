@@ -46,3 +46,7 @@ Code Stack and Lydite are independent workspaces; they do not become game depend
 ## Memory, conversations, activities and goals
 
 [Memory, Conversation, Activity and Goal Design, Revision 1](MEMORY-CONVERSATION-ACTIVITIES.md) expands the remaining character foundations, preserving the character intelligence specification and linking 28 planned scenarios to existing Lydite contracts. Numerical defaults are proposals.
+
+## Consolidated design decisions
+
+[Design Decision Register, Revision 1](DESIGN-DECISIONS.md) preserves the confirmed categories and 40 reconciliation answers, resolves the redundant 72-question questionnaire into decisions versus design work, and maps all 22 features to remaining deliverables. Read before proposing further questions. No change to implementation or testing status.

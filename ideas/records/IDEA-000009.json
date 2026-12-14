@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "IDEA-000009",
   "title": "Simulated Smartphone OS and Social Applications",
-  "summary": "Extensible in-game phone shell, private and group messages, NPC-to-NPC communications, contextual 3–5 reply choices, photo stories, notifications, planning and optional games with fictional rewards.",
+  "summary": "Extensible in-game phone shell, private and group messages, NPC-to-NPC communications, contextual 3–5 reply choices, photo stories, notifications, planning and optional games with possible fictional rewards (reward policy remains proposed).",
   "kind": "feature",
   "origin": {
     "created_by": "joint",
