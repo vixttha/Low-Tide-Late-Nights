@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design Decision Register, Revision 4
+# Low Tide, Late Nights — Design Decision Register, Revision 5
 
 **Planning only.** Reconciled December 13, 2026 against all 14 idea records, all 22 feature records, three design documents at 6389ccab29b7a9f704ddb0fe54211a1b0c6062fe, and the original planning transcript (Pasted text(1).txt, user answer ranges noted below). Later owner corrections take precedence over the older transcript. No development, asset generation, new catalog IDs, release or qualification authorized.
 
@@ -193,7 +193,7 @@ These are decision packages, not claims that all future choices have been exhaus
 | FEAT-000006 | Detailed draft | Emotional and directional relationship mechanics, tuning, agreement and ending contracts. |
 | FEAT-000007 | Detailed draft | Channel lifecycle, actual text/visibility, phone integration detailed in Player Experience §1; final layouts/content remain. |
 | FEAT-000008 | Partial, replay contract detailed | Player experience design §5 proposes state+journal, conceptual tables and privacy; final SQLite schema, migration/recovery and long-run storage remain. |
-| FEAT-000009 | Partial, paper character contract detailed | Reusable Character Design Standard specifies field groups, ownership, references and compatibility; final machine schema/loader and runtime security validation remain. |
+| FEAT-000009 | Partial, paper character contract detailed | Reusable Character Design Standard specifies field groups, ownership, references and compatibility; final paper package/interface contract and later machine schema/loader and runtime security validation remain; reserved LTLN component branch stays empty. |
 | FEAT-000010 | Detailed draft | World simulation design §1 specifies selection, links, circumstances, arrivals and onboarding; template inputs and final weights remain. |
 | FEAT-000011 | Planned | Consolidate actual future validation requirements, 126 paper scenarios; no qualification. |
 | FEAT-000012 | Detailed draft | World simulation design §§3–4 expands household, town, employment, economy and events; full content catalog and balancing remain. |
@@ -218,7 +218,7 @@ Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink
 
 ## 6. Use this register
 
-When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner's current template assignment authorizes this bounded paper-design expansion only; development remains frozen.
+When expanding a feature: first read its canonical record, this register and applicable design document; preserve confirmed decisions; distinguish design proposals; ask only for material unresolved owner choices; append source-grounded new decision and reconcile existing records when actually needed. Do not create redundant idea/feature IDs or re-open approved directions merely because specification details are missing. Keep all implementation/testing statuses planned. This register does not independently authorize further work. Owner authorized the empty LTLN template workspace and this synchronization/audit only; development remains frozen.
 
 
 ## 7. World design package reconciliation — Revision 2
@@ -234,3 +234,8 @@ When expanding a feature: first read its canonical record, this register and app
 ## 9. Reusable character design template — Revision 4
 
 [Standard](CHARACTER-DESIGN-STANDARD.md) · [Blank sheet](CHARACTER-DESIGN-TEMPLATE.md) · [Paper review](CHARACTER-TEMPLATE-REVIEW.md). Exact FEAT-000014 20-part standard preserved, shared official/community field contract mapped, 20 additional planned cases (126 total). O08 remains unresolved; no official designs, artwork, scripts, schema/loader code or runtime tests. O10 policy intact. Next: owner-authorized protected location for the 13 actual creative sheets; no new workspace created. All prior decisions and implementation statuses preserved.
+
+
+## 10. Reserved template component and whole-project design audit — Revision 5
+
+Owner confirmed the LTLN-native reusable template component will be built alongside the game later. [Reserved empty branch](https://github.com/vixttha/Low-Tide-Late-Nights/tree/LTLN-Reusable-character-template-v0.0.0.1) at 38eda2ea9d38615a007ec090e2cd9b234403f74a. No files, inherited history, release or implementation. [Design completion roadmap](DESIGN-COMPLETION-ROADMAP.md) records all 22 remaining feature deliverables, 11 unresolved decision packages (O10 resolved), and recommended paper sequence. Existing 134 decision rows, 126 planned cases and licensing policy unchanged. No protected creative workspace created.

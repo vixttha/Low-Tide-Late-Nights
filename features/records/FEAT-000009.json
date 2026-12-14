@@ -17,7 +17,8 @@
     "No arbitrary DLL or GDScript execution in standard character mods; restricted narrative operations must use authoritative commands.",
     "Only instantiate selected characters; no fixed template-library cap is asserted, subject to practical storage and resource limits.",
     "Standard mod manifests declare attribution, source, license and dependencies; creators retain their rights, official references do not authorize copying, and loader validation does not certify ownership. See LLLN-LIC-001.",
-    "Paper field contract in design/CHARACTER-DESIGN-STANDARD.md separates immutable templates, generated circumstances, runtime state and scoped views; shared official/community versioned identities, references and validation stages; final executable schema and loader remain planned."
+    "Paper field contract in design/CHARACTER-DESIGN-STANDARD.md separates immutable templates, generated circumstances, runtime state and scoped views; shared official/community versioned identities, references and validation stages; final executable schema and loader remain planned.",
+    "Owner-directed LTLN Reusable Character Template v0.0.0.1 reserved empty workspace; future declarative package contract and validator co-developed with game, runtime loader integration stays game-owned. See design/DESIGN-COMPLETION-ROADMAP.md; no installed component or implementation asserted."
   ],
   "testing": {
     "status": "planned"

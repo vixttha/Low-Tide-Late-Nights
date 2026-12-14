@@ -18,7 +18,8 @@
     "Twin and future linked-character definitions reuse the same generic rules; stable namespaced IDs distinguish templates.",
     "Official and community characters share versioned contracts; no art or game code is created until authorized.",
     "Official character creative content follows LLLN-LIC-001: protect unpublished masters and full scripts, track rights/AI-assisted human authorship, and do not publish or create assets under this planning authorization.",
-    "Reusable paper template in design/CHARACTER-DESIGN-TEMPLATE.md follows exact 20-part standard; design/CHARACTER-DESIGN-STANDARD.md maps fields to shared mechanics and design/CHARACTER-TEMPLATE-REVIEW.md exercises standalone, linked and community fixtures. Individual sheets and actual assets remain unfinished."
+    "Reusable paper template in design/CHARACTER-DESIGN-TEMPLATE.md follows exact 20-part standard; design/CHARACTER-DESIGN-STANDARD.md maps fields to shared mechanics and design/CHARACTER-TEMPLATE-REVIEW.md exercises standalone, linked and community fixtures. Individual sheets and actual assets remain unfinished.",
+    "Paper template remains in Provenistem; owner reserved separate empty LTLN-native component branch for future co-development with game. Official creative sheets stay in authorized protected workspace; no official content on public component branch."
   ],
   "testing": {
     "status": "planned"
