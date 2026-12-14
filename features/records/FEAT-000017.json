@@ -16,7 +16,8 @@
     "Use one in-game UI platform, not a real device OS, network stack or external service.",
     "Apps share time, contacts, notification and permission services; messages and hidden information respect participant visibility.",
     "Support navigation, notification control, accessibility, typing/read indicators and contextual timing during pause/skip.",
-    "Recreational and competitive game apps may grant bounded fictional currency rewards; app selection and balance remain detailed design work."
+    "Recreational and competitive game apps may grant bounded fictional currency rewards; app selection and balance remain detailed design work.",
+    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §§1–2 specifies native app shell, scoped views/commands, app lifecycle and optional original minigames with legal NPC strategies and atomic bounded rewards; O07 remains open."
   ],
   "testing": {
     "status": "planned"

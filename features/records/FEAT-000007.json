@@ -15,7 +15,8 @@
     "Support player-to-NPC, NPC-to-NPC and group channels including conversations without the player; privacy enforced per participant.",
     "Select eligible authored replies based on personality, memories, knowledge, situation and dialogue intent; no free typing required.",
     "Record actual sent text, delivery/read timestamps, source facts and contextual ignored-message consequences during simulated time and skips.",
-    "Stories and tags emit only appropriate visible information; calls and face-to-face communication share validated narrative effects."
+    "Stories and tags emit only appropriate visible information; calls and face-to-face communication share validated narrative effects.",
+    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §1 specifies shared phone shell, participant-scoped views, actual message/notification lifecycle and authored intent integration; private history remains protected during live play."
   ],
   "testing": {
     "status": "planned"
