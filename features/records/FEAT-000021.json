@@ -16,7 +16,8 @@
     "Selected characters appear only when present at valid locations; travel, departures and schedules are consistent.",
     "Characters choose context-appropriate outfits from signature wardrobes; support shared and character-specific animation and expression mappings.",
     "Weather, day/night lighting, ambient audio and notifications reflect actual world state without degrading pixel clarity.",
-    "Asset resolution, animation frame counts, color grading and audio standards remain design parameters."
+    "Asset resolution, animation frame counts, color grading and audio standards remain design parameters.",
+    "Creative Foundation Repair §8: reusable motion and layered visual assets only where compatible, unique character identity/quality preserved; illustrative asset arithmetic not production counts."
   ],
   "testing": {
     "status": "planned"

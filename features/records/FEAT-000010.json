@@ -15,7 +15,8 @@
     "Rarity affects selection only; both/either/neither twins possible with configurable conditional weighting; returning preferences influence rather than guarantee ordinary selection.",
     "Onboarding stores identity/pronouns and supports settings and separate exact-cast mod-testing mode. Numerical weights and timing remain proposals.",
     "Weighted population sizes, compatibility, variety and generated starting connections are confirmed; paired or independent twin arrivals and distinct histories must remain possible. Exact weights remain proposals.",
-    "Proposed paper design: design/WORLD-SIMULATION.md §1 defines deterministic bounded generation, distinct cast/arrival states, soft weighting, linked groups, initial histories and failure handling; no new owner approval asserted."
+    "Proposed paper design: design/WORLD-SIMULATION.md §1 defines deterministic bounded generation, distinct cast/arrival states, soft weighting, linked groups, initial histories and failure handling; no new owner approval asserted.",
+    "Apply confirmed unselected-character absence as strict world reference closure: no identifiable absent featured actor in history, contacts, photos, messages, dialogue or outcomes; solo linked history fallback, shared history only if both selected. See Creative Foundation Repair §6."
   ],
   "testing": {
     "status": "planned"

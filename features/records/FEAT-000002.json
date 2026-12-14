@@ -17,7 +17,8 @@
     "Exact speed, starting dates, sleep/skip parameters and season boundaries remain design proposals.",
     "Random starting date and variable number of events are confirmed; support individual, relationship and group events, seasonal evolution and contextual unresolved outcomes. Numerical date ranges and pacing remain proposed.",
     "Proposed paper design: design/WORLD-SIMULATION.md §2 defines absolute time, inclusive Day 90 boundary, theoretical pace table, sleep/skip policies and conditional continuation; final balancing remains open.",
-    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §4 specifies immutable chapter summary watermark, compatible authored outcomes and continuation versus sealed playthrough conclusion; no fabricated skipped history."
+    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §4 specifies immutable chapter summary watermark, compatible authored outcomes and continuation versus sealed playthrough conclusion; no fabricated skipped history.",
+    "Creative Foundation Repair §7: proposed slower exploration pace (10/20/60/360), default untimed meaningful choices and deterministic activity summary; preserve actual chronological effects and count elapsed time once. Values not locked."
   ],
   "testing": {
     "status": "planned"

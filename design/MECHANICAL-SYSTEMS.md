@@ -49,11 +49,11 @@ Code Stack and Lydite are independent workspaces; they do not become game depend
 
 ## Consolidated design decisions
 
-[Design Decision Register, Revision 6](DESIGN-DECISIONS.md) preserves the confirmed categories and 40 reconciliation answers, resolves the redundant 72-question questionnaire into decisions versus design work, and maps all 22 features to remaining deliverables. Read before proposing further questions. No change to implementation or testing status.
+[Design Decision Register, Revision 7](DESIGN-DECISIONS.md) preserves the confirmed categories and 40 reconciliation answers, resolves the redundant 72-question questionnaire into decisions versus design work, and maps all 22 features to remaining deliverables. Read before proposing further questions. No change to implementation or testing status.
 
 ## World simulation
 
-[World Simulation Design, Revision 1](WORLD-SIMULATION.md) specifies generation, time, household and town/economy contracts, with proposed balancing and 24 planned cases. See [Decision Register, Revision 6](DESIGN-DECISIONS.md) for outstanding creative decisions. All implementation statuses remain planned.
+[World Simulation Design, Revision 2](WORLD-SIMULATION.md) specifies generation, time, household and town/economy contracts, with proposed balancing and 24 planned cases. See [Decision Register, Revision 7](DESIGN-DECISIONS.md) for outstanding creative decisions. All implementation statuses remain planned.
 
 ## Player experience and replayability
 
@@ -71,3 +71,8 @@ The owner reserved an empty independent [LTLN Reusable Character Template v0.0.0
 ## Cohesive creative direction
 
 [Creative direction reconciliation](COHESIVE-CREATIVE-DIRECTION.md) establishes owner-directed priority: warm town, culture/geography, residence and playable life with ensemble fit before individual official women. Prior archetype labels are placeholders, not final character concepts. Existing mechanical systems remain shared. Explicit identity fields are proposed within the 20-part sheet; setting and demographic details remain open. No development authorization.
+
+
+## Nine creative-foundation corrections
+
+[Repair](CREATIVE-FOUNDATION-REPAIR.md) is current paper refinement for setting, residence, gameplay, ensemble, identity, strict absence, pacing and art scope. All mechanics and roster IDs remain; no state locked, no game development.

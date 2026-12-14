@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design completion roadmap, Revision 2
+# Low Tide, Late Nights — Design completion roadmap, Revision 3
 
 December 14, 2026. Paper-design inventory and synchronization only. Baseline 6ceb9407a1fe0c722abd8ac4fd3c3243ac49049b. All 14 idea records (12 adopted, 2 rejected) and 22 feature records inspected at that revision; all feature lifecycle/implementation/testing statuses planned. All ten live heads inspected; recursive file inventories for seven auxiliary/game branches, Provenistem and A.R.C.H; empty template root/contents verified previously. No runtime, native validator, source qualification, release or advanced testing. No new ideas/features, implementation authorization or new product scope. [Decision register](DESIGN-DECISIONS.md) remains canonical for owner decisions; roadmap is sequencing guidance, not a new approval gate.
 
@@ -59,10 +59,13 @@ O01 player identity; O02 town; O03 residence; O04 optional player business owner
 
 ## Recommended order (paper only; revised owner direction)
 
-A. Cohesive creative foundation: [setting and gameplay reconciliation](COHESIVE-CREATIVE-DIRECTION.md). Compare location/country/culture, emotional atmosphere, residence premise, local and visitor origins, player role, meaningful daily gameplay. Do not begin isolated individual character sheets.
+A. Cohesive creative foundation: [setting and gameplay reconciliation](COHESIVE-CREATIVE-DIRECTION.md). Use [Creative Foundation Repair](CREATIVE-FOUNDATION-REPAIR.md): real-state fictional-town candidates, emotional atmosphere, residence premise, local/visitor origins, player role, meaningful gameplay. No Carolina assumption. Do not begin isolated individual character sheets.
 B. Design town and residence spatial relationships together with concrete activities/jobs/items/events and a small recurring gameplay library. Walk through example days, weeks and seasonal transitions; iterate setting and ensemble-level role needs. Resolve O01–O07 where relevant, propose rather than assume. No new scope or actual asset production.
 C. Once setting, residence and playable experience form a coherent reviewed foundation, design original ensemble collectively, then 13 individual sheets in authorized protected workspace. Explicit cultural identity fields and compatibility; no racial stereotypes, quotas or mechanical ethnicity effects; no premature names.
 D. Complete visual, audio, UI and technical paper contracts using the actual setting/content dependencies; research compatible stack, no code/testing. Retain O09/O11/O12 choices.
 E. Assemble master GDD referencing authoritative designs, review all 22 features and 126 planned scenarios, future representative validation scope and development roadmap. Development and reserved template branch remain frozen until explicit authorization.
 
 This sequence replaces the earlier "women next" recommendation, not the locked cast or any prior decision. Iterate A–B together; creative foundation review before C is a design dependency, not a new bureaucratic gate. No arbitrary overall percent.
+
+
+Nine paper repairs are documented; refine state/town/residence/playable life before individual sheets. Proposed pace and asset scope require later tuning. No development.

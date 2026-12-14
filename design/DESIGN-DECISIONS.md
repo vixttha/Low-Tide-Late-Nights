@@ -1,4 +1,4 @@
-# Low Tide, Late Nights — Design Decision Register, Revision 6
+# Low Tide, Late Nights — Design Decision Register, Revision 7
 
 **Planning only.** Reconciled December 13, 2026 against all 14 idea records, all 22 feature records, three design documents at 6389ccab29b7a9f704ddb0fe54211a1b0c6062fe, and the original planning transcript (Pasted text(1).txt, user answer ranges noted below). Later owner corrections take precedence over the older transcript. No development, asset generation, new catalog IDs, release or qualification authorized.
 
@@ -244,3 +244,8 @@ Owner confirmed the LTLN-native reusable template component will be built alongs
 ## 11. Cohesive creative direction — Revision 6
 
 Owner correction: do not proceed directly to individually designing the thirteen women. Warm atmosphere, town geography/culture, residence, actual gameplay and ensemble must be designed together, with the setting and playable life establishing context for the official roster. [Cohesive Creative Direction](COHESIVE-CREATIVE-DIRECTION.md) supplies researched setting candidates, residence and gameplay proposals, identity prompts and a design-level consistency review. This supersedes earlier recommendations to start individual sheets next; preserves all recorded votes and 20 headings. Race/ethnicity/nationality fields proposed explicitly; country, names, nationalities, culture mix, house/map and final activities not approved. O10 policy and all implementation/testing statuses unchanged. No new game or template implementation.
+
+
+## 12. Nine creative-foundation repairs — Revision 7
+
+Owner requested all nine repairs and reconsideration of Carolina. [Repair](CREATIVE-FOUNDATION-REPAIR.md) proposes original fictional town within a real state (Rhode Island/New Jersey/Virginia comparison; no selection), explicit identity fields, fixed residence privacy brief, recurring gameplay, ensemble coverage, strict absence, revised proposed pace and modular asset brief. All 134 historical rows retained, 20 headings, 13 IDs, 126 planned cases, 14 ideas, 22 features, licensing intact. New pace proposal supersedes prior numbers where stated, not owner locked. No new geography approval or development.

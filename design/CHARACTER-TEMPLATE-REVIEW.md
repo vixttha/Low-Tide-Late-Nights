@@ -1,4 +1,4 @@
-# Character template paper review — Revision 1
+# Character template paper review — Revision 2
 
 Disposable abstract fixtures, not official cast designs or executable mods. No names, images, final dialogue, asset packages or runtime tests. Values illustrative. These stress all 20 headings and verify the structure supports standalone, optional linked pair and community content; actual full character sheets still to be written.
 
@@ -9,7 +9,7 @@ Disposable abstract fixtures, not official cast designs or executable mods. No n
 | 03 | Short dark hair, teal accent; style optional | Same brown length; A tied, B loose; different accents | Curly hair, amber accent; declared palette |
 | 04 | Reserved but helpful; values care/privacy; stress takes space | A plans carefully; B seeks novelty; both can adapt | Practical, curious, sometimes impatient |
 | 05 | Sociability .35, conscientiousness .75; hidden reluctance to ask help | A patience .8 / B .4; each independent modifiers | Curiosity .7; omitted optional axis neutral .5 proposal |
-| 06 | Authored past community class; own memory only | Shared family trip root; distinct interpretations and audience | Prior hobby class source, no existing official ties |
+| 06 | Authored past community class; own memory only | Shared family trip root only when both selected; solo history otherwise; distinct interpretations and audience | Prior hobby class source, no existing official ties |
 | 07 | Finish small project; build sustainable routine | A complete training; B finish creative project | Improve cooking; save for hobby supplies |
 | 08 | Reading, cooking; casual puzzle interest | A exercise/strategy; B music/puzzle; preferences not quotas | Cooking and games; skill refs to shared definitions |
 | 09 | Work pressure; secret none explicitly | A private worry, B none; never shared automatically | Struggle schedule conflict; secret none |
@@ -29,7 +29,7 @@ Disposable abstract fixtures, not official cast designs or executable mods. No n
 
 A. Standalone reserved actor has an accepted shift, a social invitation and critical rest. Eligibility excludes unavailable venue and contact restriction before utility. Due obligation vs urgent rest uses existing urgency hierarchy; if rest prevents shift, actual absence/communication/pay consequence recorded. Trait is not a hard script. A later valid activity can complete a goal; no romance required. Other actors only learn actual notices, not her private motivation.
 
-B. Linked twins: universe contains the two optional members plus 11 other official templates; for each N=5,6,7,8, counts k=0,1,2 selected twins are possible (need N-k non-twins, available 11). Both single-member alternatives possible, not guaranteed. If A selected alone, B's template never instantiated, shared history may be a legitimate A memory, no B conversation. If both selected, each has own actor ID, funds, beliefs, goals, decisions and independent acceptance. A witnesses event; B does not learn until eligible observation. Same face/hair invariants; A tied hair and B loose hair are compatible. Family link is nonromantic; shared event cannot force an invitation. Illustrative weights .6 each, when A selected B's draw weight becomes .75 before other modifiers, not 75% probability. No bonus if unselected counterpart not eligible; rarity cannot change eligibility.
+B. Linked twins: universe contains the two optional members plus 11 other official templates; for each N=5,6,7,8, counts k=0,1,2 selected twins are possible (need N-k non-twins, available 11). Both single-member alternatives possible, not guaranteed. If A selected alone, B has no actor or identifiable world history, memory, image, contact, dialogue or event; use coherent solo history. B-only symmetric. If both selected, each has own actor ID, funds, beliefs, goals, decisions and independent acceptance. A witnesses event; B does not learn until eligible observation. Same face/hair invariants; A tied hair and B loose hair are compatible. Family link is nonromantic; shared event cannot force an invitation. Illustrative weights .6 each, when A selected B's draw weight becomes .75 before other modifiers, not 75% probability. No bonus if unselected counterpart not eligible; rarity cannot change eligibility.
 
 C. Community fixture: namespaced ID distinct from official and other mods; generic adult profile, declared compatible version and license, optional shared assets by permitted reference, no code. Omitted optional axis proposed .5, explicit none secret valid. Missing required identity, unresolved required dependency, invalid age, prohibited paths or unsupported schema rejected by future validator; missing optional asset valid only with compatible fallback. Character can be selected into same 5–8 pool; same actions, emotions, relationships, goals and outcome contracts. Rarity weight .3 affects draw only; no lower animation quality or access. No real package or validated loader exists.
 
@@ -49,7 +49,7 @@ D. Narrative/visual stress: private claim cannot enter public greeting, absent e
 | CT-08 | Directional bonds and actual agreement/withdrawal independent; no score-based consent. |
 | CT-09 | All official twin inclusion cases, individual arrival and independent runtime state. |
 | CT-10 | Shared visual invariants and independent wardrobes/gestures preserved. |
-| CT-11 | Family link excludes family romance; no counterpart instantiation when absent. |
+| CT-11 | Family link excludes family romance; no world actor or identifiable reference when unselected. |
 | CT-12 | Contextual authored speech and storylets respect knowledge, consent, time and actual effects. |
 | CT-13 | Wardrobe/expression/animation references have compatible fallback, no identity substitution. |
 | CT-14 | Rarity changes sampling only, not eligibility, mechanics or content quality. |
@@ -61,3 +61,6 @@ D. Narrative/visual stress: private claim cannot enter public greeting, absent e
 | CT-20 | Paper completion distinct from assets, loader implementation, runtime validation and release readiness. |
 
 20 proposed cases map to existing Lydite GEN/AI/EMO/REL/PHONE/TIME/REPLAY/MOD contracts; no executed tests, no new qualification. Prior 106 + 20 = 126 planned scenarios. Paper audit: compare 20-part locked wording, map fields/feature IDs, verify fixture rows, twin feasibility and modifier arithmetic, review unselected/privacy/consent/rarity/state ownership, asset and rights boundary. Remaining: actual 13 designs, final schema, loader, package/asset formats, content and runtime testing. O08 remains open and no official creative material published.
+
+
+[Repair](CREATIVE-FOUNDATION-REPAIR.md) refines CT-09/11 absence, CT-05/14 identity and rarity, CT-10/13 visual coverage. No new case IDs or execution.

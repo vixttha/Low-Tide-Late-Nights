@@ -14,7 +14,8 @@
   "acceptance_criteria": [
     "Presentation issues commands and receives validated state/events through the bridge; no direct save or narrative state mutation.",
     "External compatible assets use validated paths, limits and fallbacks; nearest filtering for pixel world, smooth filtering for anime portraits.",
-    "Support shared and character-specific visual variants, outfit layers and lazy loading; exact asset specifications remain proposed."
+    "Support shared and character-specific visual variants, outfit layers and lazy loading; exact asset specifications remain proposed.",
+    "Creative Foundation Repair §8: identity-consistent modular portrait and sprite coverage, compatible layer/pose variants, curated fallback and no rarity-based production quality; actual asset budgets pending."
   ],
   "testing": {
     "status": "planned"

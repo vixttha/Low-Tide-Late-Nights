@@ -16,7 +16,8 @@
     "Support focused/relaxed play, optional objectives, adjustable pacing, journals, notifications, accessibility and appropriate guidance.",
     "After explicit conclusion, review recorded private conversations, decisions, causes and outcomes; no omniscient leakage into continuing play.",
     "Preserve major player decisions, optional routine automation, context-sensitive notification settings, exploration/maps/schedules and readable emotional cues without revealing private thoughts. Meaningful unlocks expand variety without repetitive grind or rarity-based quality advantages.",
-    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §§3–5 specifies world/profile progression, evidence-based unlocks, compatible authored ending components and actual post-conclusion causal review; player identity and final UI/content remain open."
+    "Proposed researched design: design/PLAYER-EXPERIENCE-REPLAY.md §§3–5 specifies world/profile progression, evidence-based unlocks, compatible authored ending components and actual post-conclusion causal review; player identity and final UI/content remain open.",
+    "Creative Foundation Repair §§4,7: recurring meaningful solo/social gameplay choices; self-paced text/meaningful choice by default, no double clock charge; actual UX and tuning remain."
   ],
   "testing": {
     "status": "planned"

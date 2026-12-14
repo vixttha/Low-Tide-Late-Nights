@@ -15,7 +15,8 @@
     "Compile and validate permitted content with clear errors; no runtime LLM or arbitrary mod script execution.",
     "Player choices ordinarily offer 3–5 meaningful context-valid replies; autonomous NPC dialogue selects eligible intents and text.",
     "Narrative effects use validated authoritative commands, not unrestricted stat/fact mutation; respect speaker knowledge and commitments.",
-    "Persist mid-scene state, actual dialogue and relevant event links; personal themes and milestones coexist with emergent stories."
+    "Persist mid-scene state, actual dialogue and relevant event links; personal themes and milestones coexist with emergent stories.",
+    "Creative Foundation Repair §§5–6,8: authored individual voice with shared content foundations; no identifiable unselected featured characters in world narrative, use eligible solo variants."
   ],
   "testing": {
     "status": "planned"
