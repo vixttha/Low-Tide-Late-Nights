@@ -80,7 +80,7 @@ Round source ranges respectively: 6534–6582, 6733–6782, 6918–6967, 7105–
 - Low-resource mechanical brains, no mandatory LLM. Speedrun and relaxed play share underlying simulation; distance and communication have context-sensitive reactions.
 - Full simulated smartphone OS, player responses ordinarily 3–5 context choices without typing; independent NPC-to-NPC conversations; actual private conversations and causes accessible in post-game analysis. Phone games requested; earning in-game money suggested but exact reward policy not approved.
 - Pixel-art walkaround -> detailed modern anime interactions. 48x48 base tiles; other art parameters proposed.
-- Open-source engine, desire to protect official art; exact art/writing/community rights and distribution terms unresolved. Do not claim CC-BY-SA adopted.
+- Owner-delegated licensing policy LLLN-LIC-001: MIT engine, separately reserved official art/writing/content with limited-use release terms, creator-selected community mod licenses, item-specific third-party rights. See [Engine and Content Rights Design](LICENSING.md); release text and rights clearance pending, no CC-BY-SA grant.
 - Owner wants entire game designed on paper before development. No new game code, assets, tests or release without separate authorization.
 
 ## 2. Reconcile the previous 72-question list
@@ -158,7 +158,7 @@ The previous questionnaire is superseded as a questionnaire, not as history. Eac
 | 67 | Mod expansion | C+D | C10.8 extensibility beyond characters; release scope to specify. |
 | 68 | Graphical creation tool | O+D | Reusable data templates confirmed; standalone editor is optional new scope, not approved. |
 | 69 | Mod distribution | D | Offline local packages proposed; distribution plan later. |
-| 70 | Content licensing | O | IDEA-000011 decision_ready; protect official content, exact terms unresolved. |
+| 70 | Content licensing | C+D | IDEA-000011 adopted at product-policy level under owner delegation; LLLN-LIC-001 specifies terms; actual release text and clearance pending. |
 | 71 | Free/paid | O | Business model unresolved. |
 | 72 | First public version | O+D | 13 official designs established; release readiness/content scope needs separate decision, not authorization. |
 
@@ -175,7 +175,7 @@ The previous questionnaire is superseded as a questionnaire, not as history. Eac
 | O07 | Phone games and rewards | Which games, whether fictional rewards and how economically important. | Offer small varied catalog; avoid grind, no real money proposal. |
 | O08 | Official character creative package | 13 actual names, identities, looks, ages, backgrounds, voices, boundaries and content. | Draft each against locked 20-part standard; review as creative work, not 260 repeated questions. |
 | O09 | Music and voices | Musical identity, voice acting scope and budget. | Combine audio decisions; no production now. |
-| O10 | Official/community content rights | Art/writing limited-use terms, redistribution and third-party rights. | Keep MIT engine; separate creative terms after appropriate legal review. |
+| O10 | Official/community content rights — resolved policy | MIT engine, reserved official content with limited use, creator-selected mod terms and third-party notices. | [LLLN-LIC-001](LICENSING.md); legal review and actual clearance before release, no new owner questionnaire. |
 | O11 | Distribution and first release | Free/paid, target platforms, first-version content scope. | Propose desktop offline plan; no release authorization implied. |
 | O12 | Optional graphical character editor | Include in game, external later tool, or only data packages. | Existing reusable templates remain mandatory; editor is not confirmed scope. |
 
@@ -206,7 +206,7 @@ These are decision packages, not claims that all future choices have been exhaus
 | FEAT-000019 | Partial | Player creation, settings, progression, endings and actual post-game analysis UX. |
 | FEAT-000020 | Partial, concept specified | World simulation design §§3–4 proposes room capacity, access and town graph; final map, layouts, tile geometry and creative approval remain. |
 | FEAT-000021 | Partial | Visual/audio production specs, wardrobes, animations, lighting and weather. |
-| FEAT-000022 | Partial | Compatible stack review, packaging, content separation and distribution. |
+| FEAT-000022 | Partial | Compatible stack review and packaging; content rights policy LLLN-LIC-001 complete on paper; release and clearance pending. |
 
 Cross-cutting deliverables: complete master GDD; reconcile acceptance criteria with final specifications; trace all existing feature/idea IDs; character art and content production plans (not assets); minimum hardware and performance targets proposed, not measured; accessibility and localization; scope and release roadmap. No arbitrary progress percentage or claim of development readiness.
 
@@ -214,7 +214,7 @@ Cross-cutting deliverables: complete master GDD; reconcile acceptance criteria w
 
 Current proposals: population weights 25/35/25/15, twin multiplier 1.25, May 25–June 15 start window, normal 24-minute real-time day, 5-minute logical idle decision cadence, background batching only with equivalent outcomes, 128 active episodic memories, 14-day ordinary recall half-life, evidence thresholds 0.35/0.65, utility weights and emotional half-lives, activity duration ranges, 48x96 sprite and 1024x1536 portrait starting dimensions. See detailed designs for exact context. None are universal owner-approved numbers; old 70/80 gossip tiers are superseded by the source-aware proposed system, not mandatory. Do not change historical owner decision records to pretend a different vote occurred.
 
-Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA + 24 WLD scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory/retirement, README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work; not part of this change.
+Existing architecture direction Godot 4 .NET, in-process pure C# simulation, Ink, SQLite and declarative JSON. Exact versions and compatibility unverified by Code Stack; no native build, test or benchmark run for current design. 24 CI + 28 MCA + 24 WLD scenarios are planned only. Previous accidental milestone branch remains unmerged. A.R.C.H inventory was refreshed and the foundation withdrawn/frozen in commit 2f4b94194adc3dde760648c23f282e1b9edb506d; native retirement gate remains pending. README HQ/Code Stack candidate distribution status and tooling qualification remain separate maintenance work.
 
 ## 6. Use this register
 

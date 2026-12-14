@@ -14,7 +14,7 @@
   "acceptance_criteria": [
     "Future supported desktop targets and Godot/.NET export matrix require Code Stack verification before implementation.",
     "Distribute clear mod schema, instructions and compatible external content without mandatory network or model service.",
-    "Keep engine MIT rights distinct from official creative content and third-party notices; official content license remains pending.",
+    "Preserve MIT engine rights, separately reserved official art/writing/data with limited-use terms, creator-selected mod licenses and item-specific third-party notices under LLLN-LIC-001; release text and actual rights clearance pending.",
     "No release, package or executed game build is asserted."
   ],
   "testing": {

@@ -10,7 +10,7 @@ Planning only. No game implementation, asset production, runtime benchmark, rele
 - Continuous 90-day chapter, meaningful personal conclusion, conditional continuation, fresh worlds separate; selected progression, discoveries, templates and unlocks persist across summers. Returning preferences influence ordinary selection, no guarantees.
 - Pixel-art topdown 48x48 tiles; detailed realistic-proportion anime portraits during conversations; varied body types, signature style, modular wardrobe, autonomous outfits, tasteful fan service, all adults, no nudity or explicit sexual content.
 - Godot 4 .NET presentation, in-process pure C# simulation, Ink, SQLite, declarative JSON; exact compatible versions subject to Code Stack review. No LLM, cloud AI or mandatory network in gameplay.
-- MIT engine remains; protected official artwork intended; writing and official content license terms pending, no CC-BY-SA adoption claimed.
+- MIT engine remains; official art/writing/content reserved under proposed limited-use terms; community creators choose explicit licenses, third-party rights remain separate. See [LLLN-LIC-001](LICENSING.md); release text and actual rights clearance pending. No CC-BY-SA grant.
 
 ## Eight interconnected systems (proposed detailed design)
 | System | Owns | Connects to |
@@ -34,10 +34,10 @@ Planning only. No game implementation, asset production, runtime benchmark, rele
 8. Phone games: optional fictional puzzles, arcade, strategy or competitive tournaments; reusable app interface, local scores and NPC participation/skill; bounded fictional rewards, one authoritative transaction per achievement. No real-money payments or gambling. Skip or avoid without blocking core experience.
 
 ## Open design choices (recommendations, not locked numbers)
-Population probabilities 25/35/25/15 for 5/6/7/8, conditional twin weight 1.25, contextual arrival windows and capacity-aware modular residence. Proposed dates May 25–June 15, adjustable time scale, activity duration defaults, private/shared rooms, autonomy and shared expenses. Sprite 48x96 canvas, 1024x1536 portrait, 16 expression tags, six-frame directional walking are starting proposals only. Round 9 C/C/C/C/C is a recommended interpretation, not a separate recorded owner vote. Final numerical rules, scheduling, economy, emotional mechanics, relationship dimensions, asset standards, official content license and mod security remain paper design work.
+Population probabilities 25/35/25/15 for 5/6/7/8, conditional twin weight 1.25, contextual arrival windows and capacity-aware modular residence. Proposed dates May 25–June 15, adjustable time scale, activity duration defaults, private/shared rooms, autonomy and shared expenses. Sprite 48x96 canvas, 1024x1536 portrait, 16 expression tags, six-frame directional walking are starting proposals only. Round 9 C/C/C/C/C is a recommended interpretation, not a separate recorded owner vote. Final numerical rules, scheduling, economy, emotional mechanics, relationship dimensions, asset standards and mod security remain paper design work; official content policy is specified in LLLN-LIC-001.
 
 ## Tooling
-Code Stack and Lydite are independent workspaces; they do not become game dependencies. Public GitHub-hosted runners only for approved execution. Accidental milestone-1-foundation PR #1 is closed/unmerged; branch preserved pending formal A.R.C.H retirement. Do not resume implementation.
+Code Stack and Lydite are independent workspaces; they do not become game dependencies. Public GitHub-hosted runners only for approved execution. Accidental milestone-1-foundation PR #1 is closed/unmerged; branch preserved, withdrawn and frozen in A.R.C.H; native retirement gate pending. Do not resume implementation.
 
 ## Detailed character intelligence
 

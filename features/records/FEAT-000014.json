@@ -16,7 +16,8 @@
     "Each of the 13 designs satisfies the exact locked creative completion standard: 1. Name, age and core identity; 2. Physical appearance and silhouette; 3. Hairstyle and individual color palette; 4. Personality, strengths and flaws; 5. Primary, secondary and hidden traits; 6. Background, family and personal history; 7. Short-term and long-term ambitions; 8. Hobbies, interests and preferences; 9. Personal struggles and optional secrets; 10. Occupation and generated circumstances; 11. Relationship tendencies and romantic boundaries; 12. Communication and texting style; 13. Daily behavior and autonomous decisions; 14. Social compatibility and group dynamics; 15. Signature style and modular wardrobes; 16. Expressions, mannerisms and animation requirements; 17. Individual events and narrative milestones; 18. Rarity and world-generation eligibility; 19. Independent progression and possible endings; 20. Pixel-art and anime portrait production specifications.",
     "Scrap all previous example names; each template can participate independently with shared emotion and relationship mechanics.",
     "Twin and future linked-character definitions reuse the same generic rules; stable namespaced IDs distinguish templates.",
-    "Official and community characters share versioned contracts; no art or game code is created until authorized."
+    "Official and community characters share versioned contracts; no art or game code is created until authorized.",
+    "Official character creative content follows LLLN-LIC-001: protect unpublished masters and full scripts, track rights/AI-assisted human authorship, and do not publish or create assets under this planning authorization."
   ],
   "testing": {
     "status": "planned"

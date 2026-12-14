@@ -2,13 +2,13 @@
   "schema_version": 1,
   "id": "IDEA-000011",
   "title": "Engine, Official Content and Community Licensing",
-  "summary": "Owner intends an open-source engine with separately protected official artwork. MIT remains the current engine license. Official writing, art and community content rights require explicit scope and distribution terms; do not apply CC-BY-SA to official assets by default.",
+  "summary": "Adopt MIT for original engine and public mod interfaces, separately reserved official art/writing/content under limited-use release terms, creator-selected community mod licenses and item-specific third-party rights. Product policy resolved; release text and actual rights clearance pending legal review.",
   "kind": "process",
   "origin": {
     "created_by": "joint",
     "source": "Open-source licensing note in Game_Concept_Ideas.txt and pre-Milestone-1 gap audit"
   },
-  "lifecycle_status": "decision_ready",
+  "lifecycle_status": "adopted",
   "implementation_status": "planned",
   "testing": {
     "status": "planned"
@@ -21,11 +21,11 @@
     "governance"
   ],
   "benefits": [
-    "Mod creators can use an open engine and retain applicable rights in their own compatible content."
+    "MIT engine rights preserved; official creative assets separated; mod creators keep applicable rights in original content and select explicit terms."
   ],
   "risks": [
-    "Earlier CC-BY-SA proposal conflicts with the clarified protection goal. Final limited-use terms, writing scope and third-party rights review remain pending; no license change is asserted.",
-    "Prior decision and its recorded reason remain in the pinned predecessor; no current adopted official-content license is asserted."
+    "Do not publish protected masters or unpublished official scripts in public forkable engine branches; existing grants cannot be retroactively withdrawn.",
+    "Actual ownership, AI-assisted human authorship, third-party terms, release license text and consumer-law compliance require clearance before publication; no CC-BY-SA grant or legal enforceability asserted."
   ],
   "related_ideas": [
     "IDEA-000005",
@@ -38,6 +38,18 @@
       "repository": "vixttha/Low-Tide-Late-Nights",
       "commit": "e9473359461bc627af9406256f5e20cb0d8eae20",
       "path": "ideas/records/IDEA-000011.json"
+    },
+    {
+      "relation": "context",
+      "claim": "Prior decision-ready state preserved before owner-delegated policy completion",
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "commit": "20e12cee897625f01921e0ed17835bee389513a4",
+      "path": "ideas/records/IDEA-000011.json"
     }
-  ]
+  ],
+  "decision": {
+    "decided_by": "owner",
+    "decided_at": "2026-12-14T00:57:45Z",
+    "reason": "Owner delegated completion of the licensing design on 2026-12-13. Selected policy implements the existing open-engine/protected-official-content intent; exact proposed release clauses are not individually owner-approved or activated."
+  }
 }

@@ -14,7 +14,7 @@
 | [IDEA-000008](records/IDEA-000008.json) | Interconnected Daily Life and Economy | adopted | planned |
 | [IDEA-000009](records/IDEA-000009.json) | Simulated Smartphone OS and Social Applications | adopted | planned |
 | [IDEA-000010](records/IDEA-000010.json) | Autonomous Relationships, Gossip and Group Dynamics | adopted | planned |
-| [IDEA-000011](records/IDEA-000011.json) | Engine, Official Content and Community Licensing | decision\_ready | planned |
+| [IDEA-000011](records/IDEA-000011.json) | Engine, Official Content and Community Licensing | adopted | planned |
 | [IDEA-000012](records/IDEA-000012.json) | Hybrid Electron + Godot 4 Dual-Engine Runtime | rejected | not\_planned |
 | [IDEA-000013](records/IDEA-000013.json) | Separate Networked / Cloud Backend Server | rejected | not\_planned |
 | [IDEA-000014](records/IDEA-000014.json) | Dual-Style Pixel Art and Detailed Anime Presentation | adopted | planned |

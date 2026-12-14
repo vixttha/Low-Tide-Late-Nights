@@ -15,7 +15,7 @@
     "Use free public GitHub-hosted runners for actual approved engineering checks; distinguish planned from executed evidence.",
     "Test generation bounds, relationships, dialogue privacy, skipped time, mod safety, save continuity, event causality and deadlock recovery.",
     "Keep tests linked to exact source revisions and actual results; no qualification, release or performance claim without evidence.",
-    "Document engine and content licensing separately; final official-content terms remain pending."
+    "Plan scoped license/notice and actual rights-manifest checks under LLLN-LIC-001; no release-text activation, qualification or actual clearance claimed."
   ],
   "testing": {
     "status": "planned"
