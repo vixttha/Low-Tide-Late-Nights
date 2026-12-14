@@ -1,0 +1,22 @@
+{
+  "activity": "Paused",
+  "completion": "Incomplete",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-14T00:56:16.929Z",
+  "historical_role": "Previous Implementation",
+  "id": "br_c1d4a37bffb3885324b4bb402f059649",
+  "identity_state": "observed",
+  "integration": "Unintegrated",
+  "last_observation": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "last_seen": "2026-12-14T00:56:16.929Z",
+  "name": "milestone-1-foundation",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Infrastructure",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "restrictions": "Frozen",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "b8bb56211ae16b09124f748db445664b01512c53"
+}

@@ -1,0 +1,35 @@
+{
+  "coverage": "complete",
+  "expected_head": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+  "id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-14T00:56:16.929Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "Two identical authenticated GitHub REST branch inventory reads for repository ID 1494910811.",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-14T00:56:16.178Z"
+  },
+  "recorded_at": "2026-12-14T00:56:16.929Z",
+  "refs": {
+    "A.R.C.H": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+    "Brand-Identity": "f8ce919a6fc8c475f25ab45b2140a8a77b081397",
+    "Code-Stack": "7b417909b24879ced164c3a96dfe837f2499b1b8",
+    "Lydite-Test-Vault": "b993c797be44ab391167033f664f793b74a5035d",
+    "Provenistem": "20e12cee897625f01921e0ed17835bee389513a4",
+    "Veraphify": "aaaf4cf251da76aeea20f0c9c79d54899c049408",
+    "main": "09d1fe796df3ae08262967dd46e540c91a785e3c",
+    "milestone-1-foundation": "b8bb56211ae16b09124f748db445664b01512c53",
+    "readme-hq": "d25ba9550b9c16973d536b3952a17e5144303712"
+  },
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1,
+  "source": "github:rest"
+}

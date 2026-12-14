@@ -1,0 +1,27 @@
+{
+  "actor": "repository owner",
+  "authorization": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+  "basis": "withdrawn",
+  "branch_id": "br_c1d4a37bffb3885324b4bb402f059649",
+  "decision_status": "accepted",
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-14T00:56:18.098Z",
+      "reference": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+      "revision": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+      "source": "repository owner"
+    }
+  ],
+  "expected_head": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+  "expected_tip": "b8bb56211ae16b09124f748db445664b01512c53",
+  "id": "mem_c6ecd73ed5f1b3d310fcf9e1a12e86b8",
+  "previous_membership_id": null,
+  "reason": "Owner withdraws premature foundation work and freezes development. PR #1 is closed and unmerged; preserve exact source ref. Native retirement remains blocked pending complete nine-category dependency review; no release, deletion, rename, or resumption authorized.",
+  "recorded_at": "2026-12-14T00:56:18.098Z",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1,
+  "scope_ids": [],
+  "state": "Not Participating",
+  "workspace_id": "ws_b470fa7cb9e2436b965bf455e7fa0614"
+}

@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "Code-Stack",
+    "presence": "present",
+    "tip": "7b417909b24879ced164c3a96dfe837f2499b1b8"
+  },
+  "before": null,
+  "branch_id": "br_b82e0af2d20f323f73dd3d341e5544af",
+  "id": "evt_f95a2a6c34178e2135afb29c25496500",
+  "kind": "discovered",
+  "observation_id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "recorded_at": "2026-12-14T00:56:16.929Z",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1
+}

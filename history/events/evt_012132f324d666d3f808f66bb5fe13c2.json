@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "milestone-1-foundation",
+    "presence": "present",
+    "tip": "b8bb56211ae16b09124f748db445664b01512c53"
+  },
+  "before": null,
+  "branch_id": "br_c1d4a37bffb3885324b4bb402f059649",
+  "id": "evt_012132f324d666d3f808f66bb5fe13c2",
+  "kind": "discovered",
+  "observation_id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "recorded_at": "2026-12-14T00:56:16.929Z",
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "schema_version": 1
+}

@@ -1,0 +1,67 @@
+{
+  "actor": "repository owner",
+  "after": {
+    "name": "milestone-1-foundation",
+    "presence": "present",
+    "tip": "b8bb56211ae16b09124f748db445664b01512c53"
+  },
+  "after_classification": {
+    "activity": "Paused",
+    "completion": "Incomplete",
+    "disposition": "Unknown",
+    "historical_role": "Previous Implementation",
+    "integration": "Unintegrated",
+    "purpose": "Infrastructure",
+    "restrictions": "Frozen"
+  },
+  "authorization": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+  "before": {
+    "name": "milestone-1-foundation",
+    "presence": "present",
+    "tip": "b8bb56211ae16b09124f748db445664b01512c53"
+  },
+  "before_classification": {
+    "activity": "Unknown",
+    "completion": "Unknown",
+    "disposition": "Unknown",
+    "historical_role": "Unknown",
+    "integration": "Unknown",
+    "purpose": "Unknown",
+    "restrictions": "Unknown"
+  },
+  "branch_id": "br_c1d4a37bffb3885324b4bb402f059649",
+  "corrects": null,
+  "dependency_review": null,
+  "evidence": [
+    {
+      "kind": "owner_declaration",
+      "recorded_at": "2026-12-14T00:56:18.098Z",
+      "reference": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+      "revision": "b8bb56211ae16b09124f748db445664b01512c53",
+      "source": "repository owner"
+    },
+    {
+      "kind": "host_evidence",
+      "recorded_at": "2026-12-14T00:56:18.098Z",
+      "reference": "https://github.com/vixttha/Low-Tide-Late-Nights/pull/1",
+      "revision": "b8bb56211ae16b09124f748db445664b01512c53",
+      "source": "github:pulls"
+    }
+  ],
+  "expected_head": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+  "id": "evt_bef6a8eb3f91535ab918996f74739564",
+  "kind": "classification",
+  "lessons": null,
+  "observation_id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "occurred_at": null,
+  "preservation_plan": null,
+  "previous_lifecycle_id": null,
+  "reason": "Owner withdraws premature foundation work and freezes development. PR #1 is closed and unmerged; preserve exact source ref. Native retirement remains blocked pending complete nine-category dependency review; no release, deletion, rename, or resumption authorized.",
+  "recorded_at": "2026-12-14T00:56:18.098Z",
+  "replacement_branch_id": null,
+  "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+  "retirement_id": null,
+  "schema_version": 1,
+  "tree": "a3233521c6b34eb5c1ead42d9fd5c7cb375179b2",
+  "workspace_membership_id": null
+}

@@ -1,38 +1,93 @@
 {
-  "canonical_digest": "b69eac8de4928bb60336a5b8acfa6f3226d68d2530b2ce371ed30c463bb22bfe",
+  "canonical_digest": "8a068183506080945c6fecb484dab2958060dd87b14e3b51c51075dac47a46e6",
   "counts": {
-    "not_participating": 0,
+    "not_participating": 1,
     "participating": 0,
-    "unresolved": 6
+    "unresolved": 8
   },
   "coverage": "complete",
   "dependency_coverage": "recorded_scope_relationships_only",
   "freshness": "fresh",
-  "generated_at": "2026-12-13T11:30:54.348Z",
-  "last_observed_at": "2026-12-13T11:30:54.348Z",
-  "last_successful_observation_at": "2026-12-13T11:30:54.348Z",
-  "last_successful_observation_id": "obs_4b2b6de9e0894450b1b9ed21c3c242be",
+  "generated_at": "2026-12-14T00:56:18.098Z",
+  "last_observed_at": "2026-12-14T00:56:16.929Z",
+  "last_successful_observation_at": "2026-12-14T00:56:16.929Z",
+  "last_successful_observation_id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
   "limitations": [],
-  "not_participating": [],
+  "not_participating": [
+    {
+      "activity": "Paused",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_c1d4a37bffb3885324b4bb402f059649",
+      "completion": "Incomplete",
+      "context_status": "not_recorded",
+      "current_presence": "present",
+      "decision": {
+        "actor": "repository owner",
+        "authorization": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+        "basis": "withdrawn",
+        "branch_id": "br_c1d4a37bffb3885324b4bb402f059649",
+        "decision_status": "accepted",
+        "evidence": [
+          {
+            "kind": "owner_declaration",
+            "recorded_at": "2026-12-14T00:56:18.098Z",
+            "reference": "Owner instruction 2026-12-13: update A.R.C.H and formally retire the foundation branch.",
+            "revision": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+            "source": "repository owner"
+          }
+        ],
+        "expected_head": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
+        "expected_tip": "b8bb56211ae16b09124f748db445664b01512c53",
+        "id": "mem_c6ecd73ed5f1b3d310fcf9e1a12e86b8",
+        "previous_membership_id": null,
+        "reason": "Owner withdraws premature foundation work and freezes development. PR #1 is closed and unmerged; preserve exact source ref. Native retirement remains blocked pending complete nine-category dependency review; no release, deletion, rename, or resumption authorized.",
+        "recorded_at": "2026-12-14T00:56:18.098Z",
+        "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
+        "schema_version": 1,
+        "scope_ids": [],
+        "state": "Not Participating",
+        "workspace_id": "ws_b470fa7cb9e2436b965bf455e7fa0614"
+      },
+      "decision_path": "workspace/memberships/mem_c6ecd73ed5f1b3d310fcf9e1a12e86b8.json",
+      "disposition": "Unknown",
+      "effective_membership": "Not Participating",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unintegrated",
+      "membership_history": [
+        "workspace/memberships/mem_c6ecd73ed5f1b3d310fcf9e1a12e86b8.json"
+      ],
+      "name": "milestone-1-foundation",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
+      "purpose": "Infrastructure",
+      "record_path": "branches/records/br_c1d4a37bffb3885324b4bb402f059649.json",
+      "recorded_membership": "Not Participating",
+      "reports": [],
+      "scopes": [],
+      "tip": "b8bb56211ae16b09124f748db445664b01512c53",
+      "uncertainty": []
+    }
+  ],
   "observation_configuration": {
     "host_schedule_activation": "unverified",
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_4b2b6de9e0894450b1b9ed21c3c242be",
-  "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+  "observation_id": "obs_36dbf94a5a0c209b196ba67a952bbd35",
+  "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
   "observation_provenance": {
     "activity": {},
-    "completed_at": "2026-12-13T11:30:54.348Z",
+    "completed_at": "2026-12-14T00:56:16.929Z",
     "metadata": {
       "activity": "not_requested",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "Authenticated GitHub REST branch inventory for repository ID 1494910811; two identical page reads; linked owner account vixttha has admin permission.",
+    "reference": "Two identical authenticated GitHub REST branch inventory reads for repository ID 1494910811.",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-13T11:30:53.706Z"
+    "started_at": "2026-12-14T00:56:16.178Z"
   },
   "observation_source": "github:rest",
   "operational_status": {
@@ -44,7 +99,7 @@
   "participating": [],
   "repository": "vixttha/Low-Tide-Late-Nights",
   "repository_id": "repo_e5a9223ab8704b04b623147592a0f2df",
-  "source_head": "9b781671363e1ff20eacac0203335edac4b86a3c",
+  "source_head": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
   "stale_after_seconds": 604800,
   "unresolved": [
     {
@@ -64,13 +119,13 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "A.R.C.H",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_1c40e21d3a814f039b670fdab9335962.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "9b781671363e1ff20eacac0203335edac4b86a3c",
+      "tip": "f8f5ea333806c8bde6907f4052e7c3c50b7040ec",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -92,13 +147,69 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Brand-Identity",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_938b42aee9d64f1d983a95d47318751e.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
       "tip": "f8ce919a6fc8c475f25ab45b2140a8a77b081397",
+      "uncertainty": [
+        "membership_not_evidenced"
+      ]
+    },
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_b82e0af2d20f323f73dd3d341e5544af",
+      "completion": "Unknown",
+      "context_status": "not_recorded",
+      "current_presence": "present",
+      "decision": null,
+      "decision_path": null,
+      "disposition": "Unknown",
+      "effective_membership": "Unresolved",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [],
+      "name": "Code-Stack",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
+      "purpose": "Unknown",
+      "record_path": "branches/records/br_b82e0af2d20f323f73dd3d341e5544af.json",
+      "recorded_membership": "Unresolved",
+      "reports": [],
+      "scopes": [],
+      "tip": "7b417909b24879ced164c3a96dfe837f2499b1b8",
+      "uncertainty": [
+        "membership_not_evidenced"
+      ]
+    },
+    {
+      "activity": "Unknown",
+      "authority_status": "external_verification_required",
+      "branch_context": null,
+      "branch_id": "br_468688f9271eb6d1ba3d11dab47ba4cc",
+      "completion": "Unknown",
+      "context_status": "not_recorded",
+      "current_presence": "present",
+      "decision": null,
+      "decision_path": null,
+      "disposition": "Unknown",
+      "effective_membership": "Unresolved",
+      "freshness": "fresh",
+      "historical_scopes": [],
+      "integration": "Unknown",
+      "membership_history": [],
+      "name": "Lydite-Test-Vault",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
+      "purpose": "Unknown",
+      "record_path": "branches/records/br_468688f9271eb6d1ba3d11dab47ba4cc.json",
+      "recorded_membership": "Unresolved",
+      "reports": [],
+      "scopes": [],
+      "tip": "b993c797be44ab391167033f664f793b74a5035d",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -120,7 +231,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "main",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_e84808d2a0f84b739de511ad64b3bc02.json",
       "recorded_membership": "Unresolved",
@@ -148,13 +259,13 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Provenistem",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_ad6c0230fdd147f4888b4a37764df6aa.json",
       "recorded_membership": "Unresolved",
       "reports": [],
       "scopes": [],
-      "tip": "f9d23497d1fd917b14dc8caca06df4d18057103c",
+      "tip": "20e12cee897625f01921e0ed17835bee389513a4",
       "uncertainty": [
         "membership_not_evidenced"
       ]
@@ -176,7 +287,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "readme-hq",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_0c18d03e99274ba3be9b6557cdb0bd6c.json",
       "recorded_membership": "Unresolved",
@@ -204,7 +315,7 @@
       "integration": "Unknown",
       "membership_history": [],
       "name": "Veraphify",
-      "observation_path": "observations/runs/obs_4b2b6de9e0894450b1b9ed21c3c242be.json",
+      "observation_path": "observations/runs/obs_36dbf94a5a0c209b196ba67a952bbd35.json",
       "purpose": "Unknown",
       "record_path": "branches/records/br_12bf4685c2aa4914b90d6c1933652ca8.json",
       "recorded_membership": "Unresolved",
