@@ -42,3 +42,7 @@ Code Stack and Lydite are independent workspaces; they do not become game depend
 ## Detailed character intelligence
 
 [Character Intelligence Design, Revision 1](CHARACTER-INTELLIGENCE.md) specifies the three interconnected brain, emotion and relationship responsibilities, worked examples and planned verification cases. It is a paper specification; tuning defaults remain proposed.
+
+## Memory, conversations, activities and goals
+
+[Memory, Conversation, Activity and Goal Design, Revision 1](MEMORY-CONVERSATION-ACTIVITIES.md) expands the remaining character foundations, preserving the character intelligence specification and linking 28 planned scenarios to existing Lydite contracts. Numerical defaults are proposals.
