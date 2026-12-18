@@ -1,0 +1,23 @@
+# Character Art Bible — design workspace
+
+This blank planning framework is not a locked art bible, roster, official character sheet or production specification.
+
+| Area | Current status | Next design output (subject to assignment) |
+|---|---|---|
+| Signature visual language | Open | Compare distinct original art treatments and select a coherent visual direction |
+| Ensemble balance | Open | Map facial anatomy, silhouettes, lifestyle, ages, personalities and cultural context at cast scale |
+| Character design | Open | Develop individual adults through the existing 20-part authoring sheet |
+| Linked characters | Open | Establish visual invariants and distinct identities for the identical twins |
+| Wardrobe & movement | Open | Define functional style, expression anchors, garment variants and body language |
+| Dual-format representation | Open | Define how identity survives portrait and gameplay sprite presentation |
+| Review & rights | Open | Review originality, consistency, portrayal, rights and permitted publication |
+
+## Established boundaries to reconcile with the current authoritative design
+
+The existing [character design standard](https://github.com/vixttha/Low-Tide-Late-Nights/blob/893c0d343faadca523a7c3c221861784fe886214/design/CHARACTER-DESIGN-STANDARD.md) establishes the reusable 20-part paper-design process, with the shared [authoring sheet](https://github.com/vixttha/Low-Tide-Late-Nights/blob/893c0d343faadca523a7c3c221861784fe886214/design/CHARACTER-DESIGN-TEMPLATE.md). Read the current design records before locking choices. The prior written design identifies 13 official packages, 5–8 active women, optional linked twins, a 48×48 base world tile and detailed anime presentation with natural proportions. These are project design observations, not new decisions. Sprite canvas and portrait export dimensions remain proposals unless separately confirmed. Rarity changes probability, never content quality.
+
+## Design and approval boundaries
+
+Visual references are not authored assets. Separate draft from accepted direction, track assumptions and provenance, and never equate polished artwork with a finished character. Do not publish original official character biographies, artwork, scripts or secrets on this public branch. The protected creative authoring workspace is not established by this initialization. Public-safe status and process records may be maintained here under scope.
+
+Read the [working procedure](WORKFLOW.md) for the quality review. The [state record](state.json) is the current planning status; no creative choices have been locked by this initialization.

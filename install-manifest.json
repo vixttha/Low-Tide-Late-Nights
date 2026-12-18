@@ -1,0 +1,111 @@
+{
+  "schema": "ltln.character-art-bible.installation",
+  "schema_version": 1,
+  "product": {
+    "id": "ltln.character-art-bible",
+    "name": "Low Tide, Late Nights Character Art Bible",
+    "version": "0.0.1",
+    "release": false,
+    "kind": "project-local planning workspace"
+  },
+  "agent": {
+    "id": "ltln.character-art-director",
+    "namespace": "github:repository:1494910811",
+    "architecture_type": "BNAI Branch Agent",
+    "functional_role": "Character artist and design director",
+    "model_identity": "session-dependent",
+    "host": "session-dependent",
+    "canonical_home": {
+      "repository": "vixttha/Low-Tide-Late-Nights",
+      "branch": "Character-Art-Bible"
+    }
+  },
+  "installation": {
+    "id": "ltln.character-art-bible.initial",
+    "namespace": "github:repository:1494910811",
+    "repository_id": 1494910811,
+    "repository": "vixttha/Low-Tide-Late-Nights",
+    "canonical_branch": "Character-Art-Bible",
+    "primary_purpose": "bnai-installation",
+    "secondary_purposes": [
+      "project-workspace",
+      "data-memory"
+    ],
+    "state": "initialized",
+    "initial_empty_baseline": "38eda2ea9d38615a007ec090e2cd9b234403f74a",
+    "head_resolution": "resolve externally from canonical ref; never embed self SHA"
+  },
+  "reference": {
+    "repository": "vixttha/BNAI-Branch-native-agent-infrastructure",
+    "commit": "07e904cde9ea4f727c9b48c854cc8c79aeaddfdb",
+    "specification_version": "v0.0.0.7.4",
+    "kind": "reference methodology; not installed product or distribution",
+    "reuse": "architectural guidance only; no upstream files copied"
+  },
+  "source": {
+    "kind": "new project-local authoring",
+    "distribution": null,
+    "package": null,
+    "provenance": "owner requested branch initialization; independently authored local records"
+  },
+  "host_repository": {
+    "id": 1494910811,
+    "visibility": "public",
+    "main_observed": "09d1fe796df3ae08262967dd46e540c91a785e3c"
+  },
+  "target": {
+    "repository": "vixttha/Low-Tide-Late-Nights",
+    "repository_id": 1494910811,
+    "branch": "Character-Art-Bible",
+    "initial_baseline": "38eda2ea9d38615a007ec090e2cd9b234403f74a",
+    "allowed_effects": [
+      "public-safe branch documentation and planning records under current assignment"
+    ],
+    "excluded": [
+      "main",
+      "other branches",
+      "game implementation",
+      "production assets",
+      "unpublished official content",
+      "license changes",
+      "release",
+      "advanced qualification"
+    ]
+  },
+  "layers": {
+    "1": "persistent independent branch, identity, state, procedures, evidence",
+    "2": "dedicated functional operating contract",
+    "3": "not selected; no portable skill installed",
+    "4": "not selected; no CLI required",
+    "5": "not selected; no MCP interface required"
+  },
+  "entrypoints": {
+    "human": "README.md",
+    "agent": "AGENTS.md",
+    "procedure": "WORKFLOW.md",
+    "workspace": "ART-BIBLE.md",
+    "state": "state.json",
+    "setup_evidence": "SETUP-EVIDENCE.md"
+  },
+  "state_binding": {
+    "path": "state.json",
+    "revision": "same exact Git revision as installation"
+  },
+  "ownership": {
+    "README.md": "adopter-controlled",
+    "AGENTS.md": "adopter-controlled",
+    "WORKFLOW.md": "adopter-controlled",
+    "ART-BIBLE.md": "adopter-controlled",
+    "install-manifest.json": "adopter-controlled",
+    "state.json": "adopter-controlled",
+    "SETUP-EVIDENCE.md": "adopter-controlled historical record"
+  },
+  "verification": {
+    "profile": "authorized GitHub repository readback, document and JSON checks; public standard GitHub-hosted runner only if future execution authorized",
+    "qualification": "not performed"
+  },
+  "lifecycle": {
+    "resume": "AGENTS.md and WORKFLOW.md",
+    "retirement": "freeze writer authority; preserve branch and history; no deletion or merge without explicit approval"
+  }
+}

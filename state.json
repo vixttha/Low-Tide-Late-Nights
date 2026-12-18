@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "installation_id": "ltln.character-art-bible.initial",
+  "status": "initialized",
+  "scope": "planning only; public-safe process and status records",
+  "assignment": {
+    "authorized": "initialize blank Character Art Bible branch and specialist environment",
+    "creative_work_authorized_by_this_setup": false
+  },
+  "creative": {
+    "art_direction": "not locked",
+    "cast_identity": "not designed",
+    "individual_packages_completed": 0,
+    "official_assets_created": 0,
+    "roster_review": "pending authoritative design reconciliation",
+    "approvals": [],
+    "proposals": [],
+    "rights_records": [],
+    "published_assets": []
+  },
+  "canonical_design_reference": {
+    "repository": "vixttha/Low-Tide-Late-Nights",
+    "branch": "Provenistem",
+    "observed_commit": "893c0d343faadca523a7c3c221861784fe886214",
+    "standard": "design/CHARACTER-DESIGN-STANDARD.md",
+    "template": "design/CHARACTER-DESIGN-TEMPLATE.md",
+    "rights": "design/LICENSING.md",
+    "refresh_before_use": true
+  },
+  "next": "Recover the latest canonical design requirements, then plan the art direction and ensemble under a new scoped owner assignment; keep protected creative content outside the public branch.",
+  "pending_effects": [],
+  "reserved": [
+    "official creative publication",
+    "production assets or game development",
+    "other branch mutations",
+    "main merge",
+    "license changes",
+    "release",
+    "formal qualification"
+  ]
+}
