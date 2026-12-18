@@ -1,16 +1,16 @@
 # Character Art Bible — design workspace
 
-This blank planning framework is not a locked art bible, roster, official character sheet or production specification.
+The selected artistic direction is A + B + C + E. The [six-area visual design standard](VISUAL-DESIGN-STANDARD.md) is established and paper-reviewed. This is not a locked roster, official character sheet or production specification.
 
 | Area | Current status | Next design output (subject to assignment) |
 |---|---|---|
-| Signature visual language | Open | Compare distinct original art treatments and select a coherent visual direction |
+| Signature visual language | Paper standard established | Apply A + B + C + E; actual art validation and final artwork approval pending |
 | Ensemble balance | Open | Map facial anatomy, silhouettes, lifestyle, ages, personalities and cultural context at cast scale |
 | Character design | Open | Develop individual adults through the existing 20-part authoring sheet |
 | Linked characters | Open | Establish visual invariants and distinct identities for the identical twins |
 | Wardrobe & movement | Open | Define functional style, expression anchors, garment variants and body language |
 | Dual-format representation | Open | Define how identity survives portrait and gameplay sprite presentation |
-| Review & rights | Open | Review originality, consistency, portrayal, rights and permitted publication |
+| Review & rights | Standard paper-reviewed; actual content rights open | Review originality, consistency, portrayal and permitted publication when actual content is authorized |
 
 ## Established boundaries to reconcile with the current authoritative design
 
@@ -20,4 +20,4 @@ The existing [character design standard](https://github.com/vixttha/Low-Tide-Lat
 
 Visual references are not authored assets. Separate draft from accepted direction, track assumptions and provenance, and never equate polished artwork with a finished character. Do not publish original official character biographies, artwork, scripts or secrets on this public branch. The protected creative authoring workspace is not established by this initialization. Public-safe status and process records may be maintained here under scope.
 
-Read the [working procedure](WORKFLOW.md) for the quality review. The [state record](state.json) is the current planning status; no creative choices have been locked by this initialization.
+Read the [working procedure](WORKFLOW.md) for the quality review. The [state record](state.json) is the current planning status; the combo selected by the owner is recorded; individual creative identities and final visuals remain unapproved.

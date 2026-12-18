@@ -85,7 +85,9 @@
     "procedure": "WORKFLOW.md",
     "workspace": "ART-BIBLE.md",
     "state": "state.json",
-    "setup_evidence": "SETUP-EVIDENCE.md"
+    "setup_evidence": "SETUP-EVIDENCE.md",
+    "visual_standard": "VISUAL-DESIGN-STANDARD.md",
+    "visual_review": "VISUAL-STANDARD-REVIEW.md"
   },
   "state_binding": {
     "path": "state.json",
@@ -98,7 +100,9 @@
     "ART-BIBLE.md": "adopter-controlled",
     "install-manifest.json": "adopter-controlled",
     "state.json": "adopter-controlled",
-    "SETUP-EVIDENCE.md": "adopter-controlled historical record"
+    "SETUP-EVIDENCE.md": "adopter-controlled historical record",
+    "VISUAL-DESIGN-STANDARD.md": "adopter-controlled",
+    "VISUAL-STANDARD-REVIEW.md": "adopter-controlled"
   },
   "verification": {
     "profile": "authorized GitHub repository readback, document and JSON checks; public standard GitHub-hosted runner only if future execution authorized",

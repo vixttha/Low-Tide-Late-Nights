@@ -4,19 +4,41 @@
   "status": "initialized",
   "scope": "planning only; public-safe process and status records",
   "assignment": {
-    "authorized": "initialize blank Character Art Bible branch and specialist environment",
-    "creative_work_authorized_by_this_setup": false
+    "authorized": "establish six-area character visual design standard; public-safe paper planning only",
+    "status": "paper standard delivered; actual remote verification recorded in linked review",
+    "creative_work_authorized_by_this_setup": false,
+    "no_asset_generation": true
   },
   "creative": {
-    "art_direction": "not locked",
+    "art_direction": "A + B + C + E selected by owner; detailed working paper standard established; final artwork not locked",
     "cast_identity": "not designed",
     "individual_packages_completed": 0,
     "official_assets_created": 0,
     "roster_review": "pending authoritative design reconciliation",
-    "approvals": [],
+    "approvals": [
+      {
+        "id": "art-direction-combination",
+        "decision": "A + B + C + E",
+        "scope": "creative direction selection only; not approval of individual art, identities or final production specifications"
+      }
+    ],
     "proposals": [],
     "rights_records": [],
-    "published_assets": []
+    "published_assets": [],
+    "visual_design_standard": {
+      "path": "VISUAL-DESIGN-STANDARD.md",
+      "status": "paper-established",
+      "areas": [
+        "facial anatomy and individuality",
+        "body proportions and diversity",
+        "hair, eyes and skin rendering",
+        "clothing and fashion construction",
+        "linework, shading and lighting",
+        "expressions, posing and body language"
+      ],
+      "paper_review": "VISUAL-STANDARD-REVIEW.md",
+      "visual_testing": "not performed; no assets"
+    }
   },
   "canonical_design_reference": {
     "repository": "vixttha/Low-Tide-Late-Nights",
@@ -27,7 +49,7 @@
     "rights": "design/LICENSING.md",
     "refresh_before_use": true
   },
-  "next": "Recover the latest canonical design requirements, then plan the art direction and ensemble under a new scoped owner assignment; keep protected creative content outside the public branch.",
+  "next": "Under a new scoped assignment, reconcile the ensemble's diversity and contrasts with the latest setting, house, activities and canonical character design before individual protected character sheets; no production implied.",
   "pending_effects": [],
   "reserved": [
     "official creative publication",
