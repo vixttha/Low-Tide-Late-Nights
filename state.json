@@ -4,8 +4,8 @@
   "status": "initialized",
   "scope": "planning only; public-safe process and status records",
   "assignment": {
-    "authorized": "establish overall physical, stylistic and personality diversity of thirteen official slots (paper planning only)",
-    "status": "ensemble proposal prepared and paper-reviewed; separate owner-facing draft; individual identities not approved",
+    "authorized": "apply four targeted corrections to the protected ensemble proposal before Woman 01 (paper planning only)",
+    "status": "all four corrections paper-complete and private revision read back; final ensemble acceptance and individual identities pending",
     "creative_work_authorized_by_this_setup": false,
     "no_asset_generation": true
   },
@@ -14,7 +14,7 @@
     "cast_identity": "13 provisional ensemble slots developed privately; final character identities and 20-part sheets unapproved/incomplete",
     "individual_packages_completed": 0,
     "official_assets_created": 0,
-    "roster_review": "ensemble paper review complete; actual visual and gameplay validation not performed",
+    "roster_review": "four targeted corrections paper-reviewed; actual visual and gameplay validation not performed",
     "approvals": [
       {
         "id": "art-direction-combination",
@@ -25,7 +25,7 @@
     "proposals": [
       {
         "id": "ensemble-diversity",
-        "status": "paper-reviewed proposal",
+        "status": "paper-reviewed revised proposal; owner acceptance pending",
         "scope": "13 slot allocations, not locked ages, physical identities, names, art, employment or behaviors; protected proposal not included in public branch"
       }
     ],
@@ -46,14 +46,20 @@
       "visual_testing": "not performed; no assets"
     },
     "ensemble": {
-      "status": "proposal established",
+      "status": "four targeted corrections completed at paper level",
       "standard": "ENSEMBLE-DIVERSITY.md",
       "review": "ENSEMBLE-REVIEW.md",
       "slots": 13,
       "protected_proposal": "owner-accessible saved file, outside public Git; no link or contents published",
       "paper_subset_cases": 6006,
       "visual_validation": "not performed",
-      "individual_approval": "pending"
+      "individual_approval": "pending",
+      "targeted_corrections": [
+        "individual fashion language",
+        "personality and charisma diversity",
+        "independent ambitions",
+        "consequential flaws and possible repair"
+      ]
     }
   },
   "canonical_design_reference": {
@@ -65,7 +71,7 @@
     "rights": "design/LICENSING.md",
     "refresh_before_use": true
   },
-  "next": "Obtain owner review of protected ensemble proposal; reconcile updated world context and individually develop each adult's 20-part character sheet in authorized protected work, without production or public creative publication.",
+  "next": "Owner review of the corrected protected ensemble proposal; before Woman 01, reconcile updated world context and retain individual creative approval boundaries. No individual sheet started.",
   "pending_effects": [],
   "reserved": [
     "official creative publication",

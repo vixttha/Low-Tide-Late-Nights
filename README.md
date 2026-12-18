@@ -2,7 +2,7 @@
 
 A dedicated, permanent planning workspace for the game's character art direction. The branch is the canonical home of the project-local Character Art Director BNAI Branch Agent.
 
-**Status:** A + B + C + E selected; six-area visual design standard established and paper-reviewed. Ensemble diversity proposal prepared and paper-reviewed in protected owner files. Official character identities and production art remain open. This is not a game implementation branch or asset distribution.
+**Status:** A + B + C + E selected; six-area visual design standard established and paper-reviewed. Ensemble diversity proposal prepared, paper-reviewed and revised across the four requested contrast areas in protected owner files; final ensemble acceptance pending. Official character identities and production art remain open. This is not a game implementation branch or asset distribution.
 
 | Start here | Purpose |
 |---|---|

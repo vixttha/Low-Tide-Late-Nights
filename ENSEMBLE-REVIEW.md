@@ -39,3 +39,17 @@ Verified candidate [`c9590f588e48a039c86f67f7b309efe5dff08a3e`](https://github.c
 | `state.json` | `00196cd734f028c48a4a095603aaf9272248615e` |
 
 This evidence-only follow-up changes only the review record. Resolve actual new head externally; no CI, visual test, external artist review, formal qualification or development authorized.
+
+## Follow-up: four targeted ensemble corrections (2026-12-18)
+
+Assignment baseline `d14ed3d40c0153b928dc553acce8f1ee27107b96`; same canonical design and pinned BNAI reference as above. Scope: protected paper refinement only, no individual sheet or assets. Same-agent Head → Worker → Validate → Internal Auditor → Head, not independent assurance.
+
+| Requested correction | Private-plan paper result |
+|---|---|
+| Fashion differentiation | 13 distinctive fashion descriptions with context-sensitive combinations |
+| Personality and charisma | 13 distinct temperament, social rhythm and charisma descriptions |
+| Independent ambitions | 13 distinct personal goals with attainable endpoint and conditional fallback |
+| Consequential individual flaws | 13 behavior-specific flaws with credible possible costs and repair |
+
+Rechecked 13 adult slots, preservation of original face, silhouette, palettes, heights, ages, body language and residence context, shared twin facial anchors, optional twin presence, and unchanged equal content treatment. Private revision was saved in place and a full text readback matched the prepared revision. All 78 unordered pairs share at least one broad activity family; 6,006 abstract active subsets of size 5–8 were re-enumerated (no isolated nodes; minimum six of seven activity families represented). This establishes paper coverage, not actual world availability, execution, chemistry, or visual differentiation. No gameplay expansion or new feature guarantees. Individual creative approval, full 20-part sheets and actual artwork remain open. No independent artist review, CI or qualification performed. No private descriptions, attachment identifiers or art published.
+

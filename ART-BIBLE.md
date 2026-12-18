@@ -5,7 +5,7 @@ The selected artistic direction is A + B + C + E. The [six-area visual design st
 | Area | Current status | Next design output (subject to assignment) |
 |---|---|---|
 | Signature visual language | Paper standard established | Apply A + B + C + E; actual art validation and final artwork approval pending |
-| Ensemble balance | Proposal established; paper-reviewed | [General ensemble standard](ENSEMBLE-DIVERSITY.md); detailed 13-slot proposal retained in owner saved files, pending creative acceptance |
+| Ensemble balance | Proposal established; four targeted corrections paper-reviewed | [General ensemble standard](ENSEMBLE-DIVERSITY.md); detailed 13-slot proposal retained in owner saved files, revised for fashion, charisma, independent ambitions and consequential flaws; pending creative acceptance |
 | Character design | Open | Develop individual adults through the existing 20-part authoring sheet |
 | Linked characters | Ensemble contrast proposed | Shared visual invariants established; detailed independent character sheets remain open |
 | Wardrobe & movement | Open | Define functional style, expression anchors, garment variants and body language |
