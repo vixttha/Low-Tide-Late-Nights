@@ -87,7 +87,9 @@
     "state": "state.json",
     "setup_evidence": "SETUP-EVIDENCE.md",
     "visual_standard": "VISUAL-DESIGN-STANDARD.md",
-    "visual_review": "VISUAL-STANDARD-REVIEW.md"
+    "visual_review": "VISUAL-STANDARD-REVIEW.md",
+    "ensemble_standard": "ENSEMBLE-DIVERSITY.md",
+    "ensemble_review": "ENSEMBLE-REVIEW.md"
   },
   "state_binding": {
     "path": "state.json",
@@ -102,7 +104,9 @@
     "state.json": "adopter-controlled",
     "SETUP-EVIDENCE.md": "adopter-controlled historical record",
     "VISUAL-DESIGN-STANDARD.md": "adopter-controlled",
-    "VISUAL-STANDARD-REVIEW.md": "adopter-controlled"
+    "VISUAL-STANDARD-REVIEW.md": "adopter-controlled",
+    "ENSEMBLE-DIVERSITY.md": "adopter-controlled",
+    "ENSEMBLE-REVIEW.md": "adopter-controlled"
   },
   "verification": {
     "profile": "authorized GitHub repository readback, document and JSON checks; public standard GitHub-hosted runner only if future execution authorized",

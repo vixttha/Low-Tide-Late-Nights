@@ -4,17 +4,17 @@
   "status": "initialized",
   "scope": "planning only; public-safe process and status records",
   "assignment": {
-    "authorized": "establish six-area character visual design standard; public-safe paper planning only",
-    "status": "paper standard delivered; actual remote verification recorded in linked review",
+    "authorized": "establish overall physical, stylistic and personality diversity of thirteen official slots (paper planning only)",
+    "status": "ensemble proposal prepared and paper-reviewed; separate owner-facing draft; individual identities not approved",
     "creative_work_authorized_by_this_setup": false,
     "no_asset_generation": true
   },
   "creative": {
     "art_direction": "A + B + C + E selected by owner; detailed working paper standard established; final artwork not locked",
-    "cast_identity": "not designed",
+    "cast_identity": "13 provisional ensemble slots developed privately; final character identities and 20-part sheets unapproved/incomplete",
     "individual_packages_completed": 0,
     "official_assets_created": 0,
-    "roster_review": "pending authoritative design reconciliation",
+    "roster_review": "ensemble paper review complete; actual visual and gameplay validation not performed",
     "approvals": [
       {
         "id": "art-direction-combination",
@@ -22,7 +22,13 @@
         "scope": "creative direction selection only; not approval of individual art, identities or final production specifications"
       }
     ],
-    "proposals": [],
+    "proposals": [
+      {
+        "id": "ensemble-diversity",
+        "status": "paper-reviewed proposal",
+        "scope": "13 slot allocations, not locked ages, physical identities, names, art, employment or behaviors; protected proposal not included in public branch"
+      }
+    ],
     "rights_records": [],
     "published_assets": [],
     "visual_design_standard": {
@@ -38,6 +44,16 @@
       ],
       "paper_review": "VISUAL-STANDARD-REVIEW.md",
       "visual_testing": "not performed; no assets"
+    },
+    "ensemble": {
+      "status": "proposal established",
+      "standard": "ENSEMBLE-DIVERSITY.md",
+      "review": "ENSEMBLE-REVIEW.md",
+      "slots": 13,
+      "protected_proposal": "owner-accessible saved file, outside public Git; no link or contents published",
+      "paper_subset_cases": 6006,
+      "visual_validation": "not performed",
+      "individual_approval": "pending"
     }
   },
   "canonical_design_reference": {
@@ -49,7 +65,7 @@
     "rights": "design/LICENSING.md",
     "refresh_before_use": true
   },
-  "next": "Under a new scoped assignment, reconcile the ensemble's diversity and contrasts with the latest setting, house, activities and canonical character design before individual protected character sheets; no production implied.",
+  "next": "Obtain owner review of protected ensemble proposal; reconcile updated world context and individually develop each adult's 20-part character sheet in authorized protected work, without production or public creative publication.",
   "pending_effects": [],
   "reserved": [
     "official creative publication",

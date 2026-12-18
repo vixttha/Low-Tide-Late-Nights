@@ -10,7 +10,7 @@ One agent carries out Head → Worker → Validate → Internal Auditor → Head
 
 ## Creative acceptance criteria
 
-Apply the six-area [Character Visual Design Standard](VISUAL-DESIGN-STANDARD.md) in addition to these criteria. A paper review is not a visual/asset review; use actual reviewed images for the latter when specifically authorized.
+Apply the six-area [Character Visual Design Standard](VISUAL-DESIGN-STANDARD.md) and [ensemble contrast standard](ENSEMBLE-DIVERSITY.md) in addition to these criteria. A paper review is not a visual/asset review; use actual reviewed images for the latter when specifically authorized.
 
 - Traceable and original creative intent, rather than reliance on generic image generation.
 - Each character has recognizable facial landmarks, silhouette, purposeful personal style, believable proportion and purposeful details.

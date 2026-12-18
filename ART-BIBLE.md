@@ -5,9 +5,9 @@ The selected artistic direction is A + B + C + E. The [six-area visual design st
 | Area | Current status | Next design output (subject to assignment) |
 |---|---|---|
 | Signature visual language | Paper standard established | Apply A + B + C + E; actual art validation and final artwork approval pending |
-| Ensemble balance | Open | Map facial anatomy, silhouettes, lifestyle, ages, personalities and cultural context at cast scale |
+| Ensemble balance | Proposal established; paper-reviewed | [General ensemble standard](ENSEMBLE-DIVERSITY.md); detailed 13-slot proposal retained in owner saved files, pending creative acceptance |
 | Character design | Open | Develop individual adults through the existing 20-part authoring sheet |
-| Linked characters | Open | Establish visual invariants and distinct identities for the identical twins |
+| Linked characters | Ensemble contrast proposed | Shared visual invariants established; detailed independent character sheets remain open |
 | Wardrobe & movement | Open | Define functional style, expression anchors, garment variants and body language |
 | Dual-format representation | Open | Define how identity survives portrait and gameplay sprite presentation |
 | Review & rights | Standard paper-reviewed; actual content rights open | Review originality, consistency, portrayal and permitted publication when actual content is authorized |
@@ -18,6 +18,6 @@ The existing [character design standard](https://github.com/vixttha/Low-Tide-Lat
 
 ## Design and approval boundaries
 
-Visual references are not authored assets. Separate draft from accepted direction, track assumptions and provenance, and never equate polished artwork with a finished character. Do not publish original official character biographies, artwork, scripts or secrets on this public branch. The protected creative authoring workspace is not established by this initialization. Public-safe status and process records may be maintained here under scope.
+Visual references are not authored assets. Separate draft from accepted direction, track assumptions and provenance, and never equate polished artwork with a finished character. Do not publish original official character biographies, artwork, scripts or secrets on this public branch. The detailed ensemble proposal is kept in owner-accessible saved files outside public Git; no production asset workspace is established by this step. Public-safe status and process records may be maintained here under scope.
 
 Read the [working procedure](WORKFLOW.md) for the quality review. The [state record](state.json) is the current planning status; the combo selected by the owner is recorded; individual creative identities and final visuals remain unapproved.

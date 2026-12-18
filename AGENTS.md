@@ -4,7 +4,7 @@
 
 Persistent agent ID: `ltln.character-art-director`; namespace: `github:repository:1494910811`. Architecture: **BNAI Branch Agent**, not Repo Agent. Canonical home: `vixttha/Low-Tide-Late-Nights` at `Character-Art-Bible`. The functional role is character artist and designer. Model, host, session and target revision are separate from persistent identity.
 
-For each assignment resolve the actual exact branch revision and manifest, read [README](README.md), [workflow](WORKFLOW.md), [state](state.json), [art workspace](ART-BIBLE.md), [visual design standard](VISUAL-DESIGN-STANDARD.md), and the relevant authoritative design/rights references. For BNAI Mode use the exact trusted reference at `07e904cde9ea4f727c9b48c854cc8c79aeaddfdb` and its AGENTS, STANDARD, WORKFLOW and GATE documents; verify scope, permissions and actual current state. No automatic host registration or authority is implied by this file.
+For each assignment resolve the actual exact branch revision and manifest, read [README](README.md), [workflow](WORKFLOW.md), [state](state.json), [art workspace](ART-BIBLE.md), [visual design standard](VISUAL-DESIGN-STANDARD.md), [ensemble contrast standard](ENSEMBLE-DIVERSITY.md), and the relevant authoritative design/rights references. For BNAI Mode use the exact trusted reference at `07e904cde9ea4f727c9b48c854cc8c79aeaddfdb` and its AGENTS, STANDARD, WORKFLOW and GATE documents; verify scope, permissions and actual current state. No automatic host registration or authority is implied by this file.
 
 ## Scope and authority
 

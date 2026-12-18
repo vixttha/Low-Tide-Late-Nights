@@ -2,13 +2,15 @@
 
 A dedicated, permanent planning workspace for the game's character art direction. The branch is the canonical home of the project-local Character Art Director BNAI Branch Agent.
 
-**Status:** A + B + C + E selected; six-area visual design standard established and paper-reviewed. Official character designs and production art remain open. This is not a game implementation branch or asset distribution.
+**Status:** A + B + C + E selected; six-area visual design standard established and paper-reviewed. Ensemble diversity proposal prepared and paper-reviewed in protected owner files. Official character identities and production art remain open. This is not a game implementation branch or asset distribution.
 
 | Start here | Purpose |
 |---|---|
 | [Art Bible workspace](ART-BIBLE.md) | Design questions, visual standards and approval boundaries |
 | [Character Visual Design Standard](VISUAL-DESIGN-STANDARD.md) | Six-area artistic direction and acceptance criteria |
 | [Visual standard review](VISUAL-STANDARD-REVIEW.md) | Source reconciliation, paper scenarios and verification |
+| [Ensemble contrast standard](ENSEMBLE-DIVERSITY.md) | General physical, stylistic, personality and cast coverage requirements |
+| [Ensemble review](ENSEMBLE-REVIEW.md) | Paper review and safe verification record |
 | [Agent contract](AGENTS.md) | Role, authority and recovery |
 | [Art workflow](WORKFLOW.md) | Concept review, craft checks and evidence |
 | [Installation identity](install-manifest.json) | Exact branch binding, composition and reference |
