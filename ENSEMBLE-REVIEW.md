@@ -19,3 +19,23 @@ Reviewed ten paper counterexamples: uniform-like style, similar bodies, stereoty
 A private owner-facing design document was saved to the user's saved files. Exact saved text readback matched the prepared complete 244-line Markdown draft, including all thirteen slots. It is not reproduced or linked from this public repository. Public branch changes only generic rules, navigation, working state and evidence. Validate exact candidate, JSON/entrypoint and other branch refs before/after non-force guarded publication. Preserve observed readback in a receipt. This section does not claim a yet-unperformed Git update.
 
 No visual assets, actual artwork comparison, game code, production work, private character data on public refs, CI, license changes, release, behavioral tests or independent artist review. Actual roster identity approval, individual 20-part sheets and final visual proof remain open.
+
+## Actual publication readback
+
+Verified candidate [`c9590f588e48a039c86f67f7b309efe5dff08a3e`](https://github.com/vixttha/Low-Tide-Late-Nights/commit/c9590f588e48a039c86f67f7b309efe5dff08a3e) with tree `58cf707c171b5a5497003d82c9ff12deec69e197`. Pre/post checks used GitHub connector and in-memory comparisons. All eleven expected regular documentation/JSON files matched prepared contents and blob SHAs. Eight intended paths changed (six modified, two added); original visual standard, visual review and setup evidence were unchanged. Both JSON files parsed; installation, namespace, canonical branch, entrypoint paths and ownership matched; previous art-direction approval preserved; individual packages and assets still zero. Checked prepared public changes for absence of private attachment ID, filename and exact private facial, style, personality and goal descriptions. No contents of the detailed proposal were copied to Git. All ten other branch refs preserved, including main `09d1fe796df3ae08262967dd46e540c91a785e3c`. Triple review complete at paper and readback level.
+
+| Verified path | Blob SHA |
+|---|---|
+| `AGENTS.md` | `4cbb135202b2b258e4c20a8ca9b842c9804a0639` |
+| `ART-BIBLE.md` | `7f92c3a9130ccdbcb9cd01d43cffe4f234e367cf` |
+| `ENSEMBLE-DIVERSITY.md` | `a0dbbd95a3e1ea40cdf75597958231b5cc095c33` |
+| `ENSEMBLE-REVIEW.md` | `963ad8725bc717466df2f7f68507ab03a2fc1eb5` |
+| `README.md` | `9e437492908c8ac7160fd5fc56ab9e72f54cfbe2` |
+| `SETUP-EVIDENCE.md` | `0c2f5831a59763921b8e19404747a98af2696743` |
+| `VISUAL-DESIGN-STANDARD.md` | `1ccdd023ddbf49ec534f4aec82d9b28b47d3a814` |
+| `VISUAL-STANDARD-REVIEW.md` | `c264f8699e7b55057c6fa9c6ef56ce3e90c529a1` |
+| `WORKFLOW.md` | `7852e37c67d4d3ce14785c0c1547cff800a116f9` |
+| `install-manifest.json` | `98b8906ea34172db81dc4c41a317d578552f80ec` |
+| `state.json` | `00196cd734f028c48a4a095603aaf9272248615e` |
+
+This evidence-only follow-up changes only the review record. Resolve actual new head externally; no CI, visual test, external artist review, formal qualification or development authorized.
